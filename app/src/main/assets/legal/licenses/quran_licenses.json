@@ -100,7 +100,11 @@
           "attribution": "Quran text and the compatible IndoPak Nastaleeq font are used as integrated Quran reading resources in Sirat Companion."
         }
       ],
-      "notice": "Regional script selection changes presentation only. Quran Foundation resources are integrated into the application and are not offered as standalone downloads. Quran Foundation is not responsible for Sirat Companion or for the application’s interpretation or use of Quran Foundation content."
+      "notice": "Regional script selection changes presentation only. Quran Foundation resources are integrated into the Android application and are not offered as standalone downloads. Quran Foundation is not responsible for Sirat Companion or for the Android application’s interpretation or use of Quran Foundation content."
     }
-  ]
+  ],
+  "platform": "Android",
+  "application": "Sirat Companion for Android",
+  "applicationVersion": "4.1.4",
+  "integration": "Integrated into the Sirat Companion Android application; not offered as standalone downloads."
 }

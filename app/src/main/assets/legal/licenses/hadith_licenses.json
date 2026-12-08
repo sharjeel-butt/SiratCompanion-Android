@@ -22,11 +22,14 @@
         {
           "name": "Ontology & Metadata",
           "source": "Sirat Companion Data Pipeline v2",
-          "sourceUrl": "https://github.com/sharjeel-butt/SiratCompanion-HOS",
+          "sourceUrl": "https://github.com/sharjeel-butt/SiratCompanion-Android",
           "license": "MIT License",
           "attribution": "Context mapping and recommendation indexes built by the Sirat Companion team."
         }
       ]
     }
-  ]
+  ],
+  "platform": "Android",
+  "application": "Sirat Companion for Android",
+  "applicationVersion": "4.1.4"
 }

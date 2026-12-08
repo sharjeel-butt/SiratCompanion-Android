@@ -72,6 +72,7 @@ import com.siratcompanion.android.ui.screens.HadithBrowseScreen
 import com.siratcompanion.android.ui.screens.HadithDetailsScreen
 import com.siratcompanion.android.ui.screens.HadithHomeScreen
 import com.siratcompanion.android.ui.screens.HomeScreen
+import com.siratcompanion.android.ui.screens.LicensesScreen
 import com.siratcompanion.android.ui.screens.MosqueFinderScreen
 import com.siratcompanion.android.ui.screens.NotificationCenterScreen
 import com.siratcompanion.android.ui.screens.PrayersScreen
@@ -480,6 +481,15 @@ composable("progress") {
                     }
                     composable("customize") {
                         SecondaryPage("category_ui_customization", onBack = { navController.popBackStack() }) { CustomizeScreen() }
+                    }
+                    composable("licenses") {
+                        SecondaryPage(
+                            titleKey = "licenses_title",
+                            title = "Licenses",
+                            onBack = { navController.popBackStack() }
+                        ) {
+                            LicensesScreen()
+                        }
                     }
                 }
             }

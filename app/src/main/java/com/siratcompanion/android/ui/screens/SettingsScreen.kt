@@ -789,10 +789,21 @@ private fun SettingsAboutContent(onNavigate: (String) -> Unit) {
         AboutInfoLine("Platform", "Android")
 
         Box(Modifier.fillMaxWidth().padding(vertical = 10.dp).height(1.dp).background(colors.borderSoft))
-        AboutActionLine("Feature requests and issues") { onNavigate("feature_issues") }
-        AboutActionLine("Telegram channel") { onNavigate("telegram") }
+        AboutActionLine("Feature requests and issues") {
+            openExternalUrl(
+                context,
+                "https://github.com/sharjeel-butt/SiratCompanion-Android/issues"
+            )
+        }
+
+        AboutActionLine("Telegram channel") {
+            openExternalUrl(
+                context,
+                "https://t.me/siratcompanionhos"
+            )
+        }
         AboutActionLine("Privacy Policy") { onNavigate("privacy") }
-        AboutActionLine("Open-source licenses") { onNavigate("licenses") }
+        AboutActionLine("Data Sources & Licenses") { onNavigate("licenses") }
     }
 }
 
@@ -819,6 +830,20 @@ private fun AboutInfoLine(label: String, value: String) {
             maxLines = 2,
             overflow = TextOverflow.Ellipsis
         )
+    }
+}
+
+private fun openExternalUrl(
+    context: android.content.Context,
+    url: String
+) {
+    val intent = android.content.Intent(
+        android.content.Intent.ACTION_VIEW,
+        android.net.Uri.parse(url)
+    )
+
+    runCatching {
+        context.startActivity(intent)
     }
 }
 

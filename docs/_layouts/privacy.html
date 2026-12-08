@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html dir="{% if page.lang == 'ar' or page.lang == 'ur' %}rtl{% else %}ltr{% endif %}"
+      lang="{{ page.lang }}">
+<head>
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1" name="viewport">
+
+    <title>{{ site.title }}</title>
+    <meta content="{{ site.description }}" name="description">
+
+    <link href="{{ '/assets/css/privacy.css' | relative_url }}" rel="stylesheet">
+
+    {% case page.lang %}
+    {% when 'ar' %}
+    <link href="https://fonts.googleapis.com" rel="preconnect">
+    <link crossorigin href="https://fonts.gstatic.com" rel="preconnect">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Naskh+Arabic:wght@400;600;700&display=swap"
+          rel="stylesheet">
+
+    {% when 'ur' %}
+    <link href="https://fonts.googleapis.com" rel="preconnect">
+    <link crossorigin href="https://fonts.gstatic.com" rel="preconnect">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400;600;700&display=swap"
+          rel="stylesheet">
+
+    {% when 'bn' %}
+    <link href="https://fonts.googleapis.com" rel="preconnect">
+    <link crossorigin href="https://fonts.gstatic.com" rel="preconnect">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali:wght@400;600;700&display=swap"
+          rel="stylesheet">
+    {% endcase %}
+</head>
+
+<body class="privacy-page lang-{{ page.lang }}">
+
+<nav aria-label="Language" class="lang-nav">
+    {% for l in site.languages %}
+    {% if l.code == page.lang %}
+    <a class="active"
+       href="{{ l.permalink | relative_url }}"
+       lang="{{ l.code }}">
+        {{ l.name }}
+    </a>
+    {% else %}
+    <a href="{{ l.permalink | relative_url }}"
+       lang="{{ l.code }}">
+        {{ l.name }}
+    </a>
+    {% endif %}
+    {% endfor %}
+</nav>
+
+<main class="container">
+
+    <header class="policy-header">
+        <h1 id="page-title">{{ site.title }}</h1>
+    </header>
+
+    <div aria-live="polite"
+         class="loader"
+         id="loader"
+         role="status">
+        <span aria-hidden="true" class="spinner"></span>
+        <span>Loading...</span>
+    </div>
+
+    <div class="error" hidden id="error">
+        <p><strong>Could not load the privacy policy.</strong></p>
+        <p>You can still view the raw source file.</p>
+        <p>
+            <a href="#"
+               id="raw-link"
+               rel="noopener"
+               target="_blank">
+                Open Privacy JSON
+            </a>
+        </p>
+    </div>
+
+    <article aria-live="polite"
+             class="policy"
+             id="policy">
+    </article>
+
+    <footer class="policy-footer">
+        <p>
+            <a href="https://github.com/sharjeel-butt/SiratCompanion-Android"
+               rel="noopener"
+               target="_blank">
+                Sirat Companion on GitHub
+            </a>
+        </p>
+    </footer>
+
+</main>
+
+<noscript>
+    <div class="error">
+        This page requires JavaScript.
+
+        <br>
+
+        <a href="https://raw.githubusercontent.com/sharjeel-butt/SiratCompanion-Android/master/app/src/main/assets/legal/privacy/privacy_{{ page.lang }}.json">
+            Open raw privacy policy
+        </a>
+    </div>
+</noscript>
+
+<script>
+    (function () {
+        const RAW_BASE =
+            'https://raw.githubusercontent.com/sharjeel-butt/SiratCompanion-Android/master/app/src/main/assets/legal/privacy/privacy';
+
+        const LANG = '{{ page.lang }}';
+        const URL = `${RAW_BASE}/privacy_${LANG}.json`;
+
+        const loader = document.getElementById('loader');
+        const errorEl = document.getElementById('error');
+        const rawLink = document.getElementById('raw-link');
+        const article = document.getElementById('policy');
+        const titleEl = document.getElementById('page-title');
+
+        rawLink.href = URL;
+
+        function renderPolicy(body) {
+            article.innerHTML = '';
+
+            const sections = body.split(/\n\s*\n/);
+
+            sections.forEach((section, index) => {
+                const text = section.trim();
+
+                if (!text) {
+                    return;
+                }
+
+                if (index === 0) {
+                    titleEl.textContent = text;
+                    document.title = text;
+                    return;
+                }
+
+                if (text.startsWith('- ')) {
+                    const ul = document.createElement('ul');
+
+                    text.split('\n').forEach(line => {
+                        const li = document.createElement('li');
+                        li.textContent = line.replace(/^- /, '');
+                        ul.appendChild(li);
+                    });
+
+                    article.appendChild(ul);
+                    return;
+                }
+
+                const lines = text.split('\n');
+
+                if (lines.length === 1 && text.length < 120) {
+                    const h2 = document.createElement('h2');
+                    h2.textContent = text;
+                    article.appendChild(h2);
+                    return;
+                }
+
+                const p = document.createElement('p');
+
+                lines.forEach((line, idx) => {
+                    if (idx > 0) {
+                        p.appendChild(document.createElement('br'));
+                    }
+
+                    p.appendChild(document.createTextNode(line));
+                });
+
+                article.appendChild(p);
+            });
+        }
+
+        fetch(URL)
+            .then(response => {
+                if (!response.ok) {
+                    throw new Error(`HTTP ${response.status}`);
+                }
+
+                return response.json();
+            })
+            .then(data => {
+                const metadata = data.metadata || {};
+
+                if (metadata.title) {
+                    document.title = metadata.title;
+                    titleEl.textContent = metadata.title;
+                }
+
+                renderPolicy(data.body || '');
+                loader.hidden = true;
+            })
+            .catch(error => {
+                console.error('[privacy]', error);
+                loader.hidden = true;
+                errorEl.hidden = false;
+            });
+    })();
+</script>
+
+</body>
+</html>
