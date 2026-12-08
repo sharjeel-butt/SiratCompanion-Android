@@ -1,0 +1,1619 @@
+{
+  "dua_sayyidul_istighfar": {
+    "name": "سيد الاستغفار",
+    "translation": "اللَّهُمَّ أَنْتَ رَبِّي لَا إِلَهَ إِلَّا أَنْتَ، خَلَقْتَنِي وَأَنَا عَبْدُكَ، وَأَنَا عَلَى عَهْدِكَ وَوَعْدِكَ مَا اسْتَطَعْتُ، أَعُوذُ بِكَ مِنْ شَرِّ مَا صَنَعْتُ، أَبُوءُ لَكَ بِنِعْمَتِكَ عَلَيَّ، وَأَبُوءُ بِذَنْبِي فَاغْفِرْ لِي فَإِنَّهُ لَا يَغْفِرُ الذُّنُوبَ إِلَّا أَنْتَ",
+    "reference": "صحيح البخاري 6306",
+    "reference_display": "صحيح البخاري 6306",
+    "sources": [
+      {
+        "type": "hadith",
+        "id": "bukhari:6306",
+        "role": "primary"
+      }
+    ],
+    "migration_status": "ok",
+    "category": "forgiveness"
+  },
+  "dua_anxiety": {
+    "name": "دعاء الهم والحزن",
+    "translation": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْهَمِّ وَالْحَزَنِ، وَالْعَجْزِ وَالْكَسَلِ، وَالْبُخْلِ وَالْجُبْنِ، وَضَلَعِ الدَّيْنِ وَغَلَبَةِ الرِّجَالِ",
+    "reference": "صحيح البخاري 2893",
+    "reference_display": "صحيح البخاري 2893",
+    "sources": [
+      {
+        "type": "hadith",
+        "id": "bukhari:2893",
+        "role": "primary"
+      }
+    ],
+    "migration_status": "ok",
+    "category": "distress"
+  },
+  "dua_travel": {
+    "name": "دعاء السفر",
+    "translation": "سُبْحَانَ الَّذِي سَخَّرَ لَنَا هَذَا وَمَا كُنَّا لَهُ مُقْرِنِينَ وَإِنَّا إِلَى رَبِّنَا لَمُنْقَلِبُونَ",
+    "reference": "صحيح مسلم 1342",
+    "reference_display": "صحيح مسلم 1342",
+    "sources": [
+      {
+        "type": "hadith",
+        "id": "muslim:1342",
+        "role": "primary"
+      }
+    ],
+    "migration_status": "ok",
+    "category": "travel"
+  },
+  "dua_waking_up": {
+    "name": "دعاء الاستيقاظ من النوم",
+    "translation": "الْحَمْدُ لِلَّهِ الَّذِي أَحْيَانَا بَعْدَ مَا أَمَاتَنَا وَإِلَيْهِ النُّشُورُ",
+    "reference": "صحيح البخاري 6312",
+    "reference_display": "صحيح البخاري 6312",
+    "sources": [
+      {
+        "type": "hadith",
+        "id": "bukhari:6312",
+        "role": "primary"
+      }
+    ],
+    "migration_status": "ok",
+    "category": "morning_evening"
+  },
+  "dua_morning": {
+    "name": "أذكار الصباح",
+    "translation": "أَصْبَحْنَا وَأَصْبَحَ الْمُلْكُ لِلَّهِ، وَالْحَمْدُ لِلَّهِ، لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ",
+    "reference": "صحيح مسلم 2723",
+    "reference_display": "صحيح مسلم 2723",
+    "sources": [
+      {
+        "type": "hadith",
+        "id": "muslim:2723",
+        "role": "primary"
+      }
+    ],
+    "migration_status": "ok",
+    "category": "morning_evening"
+  },
+  "dua_after_fajr": {
+    "name": "دعاء بعد صلاة الفجر",
+    "translation": "اللَّهُمَّ أَجِرْنِي مِنَ النَّارِ",
+    "reference": "سنن أبي داود 5079",
+    "reference_display": "سنن أبي داود 5079",
+    "sources": [
+      {
+        "type": "hadith",
+        "id": "abudawud:5079",
+        "role": "primary"
+      }
+    ],
+    "migration_status": "ok",
+    "category": "prayer"
+  },
+  "dua_protection": {
+    "name": "دعاء الوقاية من كل سوء",
+    "translation": "بِسْمِ اللَّهِ الَّذِي لَا يَضُرُّ مَعَ اسْمِهِ شَيْءٌ فِي الْأَرْضِ وَلَا فِي السَّمَاءِ وَهُوَ السَّمِيعُ الْعَلِيمُ",
+    "reference": "سنن أبي داود 5088",
+    "reference_display": "سنن أبي داود 5088",
+    "sources": [
+      {
+        "type": "hadith",
+        "id": "abudawud:5088",
+        "role": "primary"
+      }
+    ],
+    "migration_status": "ok",
+    "category": "protection"
+  },
+  "dua_suhoor": {
+    "name": "نية الصيام",
+    "translation": "وبصوم غدٍ نويت من شهر رمضان.",
+    "reference": "نية صيام تقليدية",
+    "reference_display": "نية صيام تقليدية",
+    "sources": [],
+    "migration_status": "needs_curation",
+    "category": "fasting",
+    "transliteration": "Wa bisawmi ghadinn nawaiytu min shahri Ramadan."
+  },
+  "dua_guidance_to_the_straight_path": {
+    "name": "طلب الهداية إلى الصراط المستقيم",
+    "translation": "اهْدِنَا الصِّرَاطَ الْمُسْتَقِيمَ",
+    "reference": "القرآن الكريم 1:6",
+    "reference_display": "القرآن الكريم 1:6",
+    "sources": [
+      {
+        "type": "quran",
+        "surah": 1,
+        "ayah": 6,
+        "role": "primary"
+      }
+    ],
+    "migration_status": "ok",
+    "category": "guidance"
+  },
+  "dua_good_in_this_world_and_the_hereafter": {
+    "name": "طلب خير الدنيا والآخرة",
+    "translation": "رَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً وَفِي الْآخِرَةِ حَسَنَةً وَقِنَا عَذَابَ النَّارِ",
+    "reference": "القرآن الكريم 2:201",
+    "reference_display": "القرآن الكريم 2:201",
+    "sources": [
+      {
+        "type": "quran",
+        "surah": 2,
+        "ayah": 201,
+        "role": "primary"
+      }
+    ],
+    "migration_status": "ok",
+    "category": "general"
+  },
+  "dua_acceptance_of_good_deeds": {
+    "name": "طلب قبول العمل الصالح",
+    "translation": "رَبَّنَا تَقَبَّلْ مِنَّا إِنَّكَ أَنْتَ السَّمِيعُ الْعَلِيمُ",
+    "reference": "القرآن الكريم 2:127",
+    "reference_display": "القرآن الكريم 2:127",
+    "sources": [
+      {
+        "type": "quran",
+        "surah": 2,
+        "ayah": 127,
+        "role": "primary"
+      }
+    ],
+    "migration_status": "ok",
+    "category": "worship"
+  },
+  "dua_submission_and_repentance": {
+    "name": "الإسلام والتوبة",
+    "translation": "رَبَّنَا وَاجْعَلْنَا مُسْلِمَيْنِ لَكَ وَمِنْ ذُرِّيَّتِنَا أُمَّةً مُسْلِمَةً لَكَ وَأَرِنَا مَنَاسِكَنَا وَتُبْ عَلَيْنَا إِنَّكَ أَنْتَ التَّوَّابُ الرَّحِيمُ",
+    "reference": "القرآن الكريم 2:128",
+    "reference_display": "القرآن الكريم 2:128",
+    "sources": [
+      {
+        "type": "quran",
+        "surah": 2,
+        "ayah": 128,
+        "role": "primary"
+      }
+    ],
+    "migration_status": "ok",
+    "category": "repentance"
+  },
+  "dua_patience_and_firmness": {
+    "name": "الصبر والثبات",
+    "translation": "رَبَّنَا أَفْرِغْ عَلَيْنَا صَبْرًا وَثَبِّتْ أَقْدَامَنَا وَانْصُرْنَا عَلَى الْقَوْمِ الْكَافِرِينَ",
+    "reference": "القرآن الكريم 2:250",
+    "reference_display": "القرآن الكريم 2:250",
+    "sources": [
+      {
+        "type": "quran",
+        "surah": 2,
+        "ayah": 250,
+        "role": "primary"
+      }
+    ],
+    "migration_status": "ok",
+    "category": "steadfastness"
+  },
+  "dua_no_burden_beyond_capacity": {
+    "name": "طلب رفع الحرج والمشقة",
+    "translation": "رَبَّنَا لَا تُؤَاخِذْنَا إِنْ نَسِينَا أَوْ أَخْطَأْنَا رَبَّنَا وَلَا تَحْمِلْ عَلَيْنَا إِصْرًا كَمَا حَمَلْتَهُ عَلَى الَّذِينَ مِنْ قَبْلِنَا رَبَّنَا وَلَا تُحَمِّلْنَا مَا لَا طَاقَةَ لَنَا بِهِ وَاعْفُ عَنَّا وَاغْفِرْ لَنَا وَارْحَمْنَا",
+    "reference": "القرآن الكريم 2:286",
+    "reference_display": "القرآن الكريم 2:286",
+    "sources": [
+      {
+        "type": "quran",
+        "surah": 2,
+        "ayah": 286,
+        "role": "primary"
+      }
+    ],
+    "migration_status": "ok",
+    "category": "mercy"
+  },
+  "dua_steadfast_hearts": {
+    "name": "ثبات القلب",
+    "translation": "رَبَّنَا لَا تُزِغْ قُلُوبَنَا بَعْدَ إِذْ هَدَيْتَنَا وَهَبْ لَنَا مِنْ لَدُنْكَ رَحْمَةً إِنَّكَ أَنْتَ الْوَهَّابُ",
+    "reference": "القرآن الكريم 3:8",
+    "reference_display": "القرآن الكريم 3:8",
+    "sources": [
+      {
+        "type": "quran",
+        "surah": 3,
+        "ayah": 8,
+        "role": "primary"
+      }
+    ],
+    "migration_status": "ok",
+    "category": "guidance"
+  },
+  "dua_forgiveness_and_protection_from_fire": {
+    "name": "المغفرة والوقاية من النار",
+    "translation": "رَبَّنَا إِنَّنَا آمَنَّا فَاغْفِرْ لَنَا ذُنُوبَنَا وَقِنَا عَذَابَ النَّارِ",
+    "reference": "القرآن الكريم 3:16",
+    "reference_display": "القرآن الكريم 3:16",
+    "sources": [
+      {
+        "type": "quran",
+        "surah": 3,
+        "ayah": 16,
+        "role": "primary"
+      }
+    ],
+    "migration_status": "ok",
+    "category": "forgiveness"
+  },
+  "dua_forgiveness_and_steadfastness": {
+    "name": "المغفرة والثبات",
+    "translation": "رَبَّنَا اغْفِرْ لَنَا ذُنُوبَنَا وَإِسْرَافَنَا فِي أَمْرِنَا وَثَبِّتْ أَقْدَامَنَا وَانْصُرْنَا عَلَى الْقَوْمِ الْكَافِرِينَ",
+    "reference": "القرآن الكريم 3:147",
+    "reference_display": "القرآن الكريم 3:147",
+    "sources": [
+      {
+        "type": "quran",
+        "surah": 3,
+        "ayah": 147,
+        "role": "primary"
+      }
+    ],
+    "migration_status": "ok",
+    "category": "forgiveness"
+  },
+  "dua_creation_and_protection_from_fire": {
+    "name": "التفكر في الخلق والوقاية من النار",
+    "translation": "رَبَّنَا مَا خَلَقْتَ هَذَا بَاطِلًا سُبْحَانَكَ فَقِنَا عَذَابَ النَّارِ",
+    "reference": "القرآن الكريم 3:191",
+    "reference_display": "القرآن الكريم 3:191",
+    "sources": [
+      {
+        "type": "quran",
+        "surah": 3,
+        "ayah": 191,
+        "role": "primary"
+      }
+    ],
+    "migration_status": "ok",
+    "category": "reflection"
+  },
+  "dua_forgiveness_and_a_righteous_death": {
+    "name": "المغفرة وحسن الخاتمة",
+    "translation": "رَبَّنَا فَاغْفِرْ لَنَا ذُنُوبَنَا وَكَفِّرْ عَنَّا سَيِّئَاتِنَا وَتَوَفَّنَا مَعَ الْأَبْرَارِ",
+    "reference": "القرآن الكريم 3:193",
+    "reference_display": "القرآن الكريم 3:193",
+    "sources": [
+      {
+        "type": "quran",
+        "surah": 3,
+        "ayah": 193,
+        "role": "primary"
+      }
+    ],
+    "migration_status": "ok",
+    "category": "forgiveness"
+  },
+  "dua_promise_of_the_hereafter": {
+    "name": "طلب وعد الآخرة",
+    "translation": "رَبَّنَا وَآتِنَا مَا وَعَدْتَنَا عَلَى رُسُلِكَ وَلَا تُخْزِنَا يَوْمَ الْقِيَامَةِ إِنَّكَ لَا تُخْلِفُ الْمِيعَادَ",
+    "reference": "القرآن الكريم 3:194",
+    "reference_display": "القرآن الكريم 3:194",
+    "sources": [
+      {
+        "type": "quran",
+        "surah": 3,
+        "ayah": 194,
+        "role": "primary"
+      }
+    ],
+    "migration_status": "ok",
+    "category": "hereafter"
+  },
+  "dua_dua_of_adam_and_hawwa": {
+    "name": "دعاء آدم وحواء",
+    "translation": "رَبَّنَا ظَلَمْنَا أَنْفُسَنَا وَإِنْ لَمْ تَغْفِرْ لَنَا وَتَرْحَمْنَا لَنَكُونَنَّ مِنَ الْخَاسِرِينَ",
+    "reference": "القرآن الكريم 7:23",
+    "reference_display": "القرآن الكريم 7:23",
+    "sources": [
+      {
+        "type": "quran",
+        "surah": 7,
+        "ayah": 23,
+        "role": "primary"
+      }
+    ],
+    "migration_status": "ok",
+    "category": "forgiveness"
+  },
+  "dua_patience_and_a_muslim_death": {
+    "name": "الصبر والوفاة على الإسلام",
+    "translation": "رَبَّنَا أَفْرِغْ عَلَيْنَا صَبْرًا وَتَوَفَّنَا مُسْلِمِينَ",
+    "reference": "القرآن الكريم 7:126",
+    "reference_display": "القرآن الكريم 7:126",
+    "sources": [
+      {
+        "type": "quran",
+        "surah": 7,
+        "ayah": 126,
+        "role": "primary"
+      }
+    ],
+    "migration_status": "ok",
+    "category": "steadfastness"
+  },
+  "dua_dua_of_nuh_for_forgiveness": {
+    "name": "دعاء نوح عليه السلام",
+    "translation": "رَبِّ إِنِّي أَعُوذُ بِكَ أَنْ أَسْأَلَكَ مَا لَيْسَ لِي بِهِ عِلْمٌ وَإِلَّا تَغْفِرْ لِي وَتَرْحَمْنِي أَكُنْ مِنَ الْخَاسِرِينَ",
+    "reference": "القرآن الكريم 11:47",
+    "reference_display": "القرآن الكريم 11:47",
+    "sources": [
+      {
+        "type": "quran",
+        "surah": 11,
+        "ayah": 47,
+        "role": "primary"
+      }
+    ],
+    "migration_status": "ok",
+    "category": "forgiveness"
+  },
+  "dua_dua_of_yusuf_for_a_muslim_death": {
+    "name": "دعاء يوسف عليه السلام",
+    "translation": "رَبِّ قَدْ آتَيْتَنِي مِنَ الْمُلْكِ وَعَلَّمْتَنِي مِنْ تَأْوِيلِ الْأَحَادِيثِ فَاطِرَ السَّمَاوَاتِ وَالْأَرْضِ أَنْتَ وَلِيِّي فِي الدُّنْيَا وَالْآخِرَةِ تَوَفَّنِي مُسْلِمًا وَأَلْحِقْنِي بِالصَّالِحِينَ",
+    "reference": "القرآن الكريم 12:101",
+    "reference_display": "القرآن الكريم 12:101",
+    "sources": [
+      {
+        "type": "quran",
+        "surah": 12,
+        "ayah": 101,
+        "role": "primary"
+      }
+    ],
+    "migration_status": "ok",
+    "category": "hereafter"
+  },
+  "dua_dua_of_ibrahim_for_a_secure_city": {
+    "name": "دعاء إبراهيم لأمن البلد",
+    "translation": "رَبِّ اجْعَلْ هَذَا الْبَلَدَ آمِنًا وَاجْنُبْنِي وَبَنِيَّ أَنْ نَعْبُدَ الْأَصْنَامَ",
+    "reference": "القرآن الكريم 14:35",
+    "reference_display": "القرآن الكريم 14:35",
+    "sources": [
+      {
+        "type": "quran",
+        "surah": 14,
+        "ayah": 35,
+        "role": "primary"
+      }
+    ],
+    "migration_status": "ok",
+    "category": "protection"
+  },
+  "dua_dua_of_ibrahim_for_prayer": {
+    "name": "دعاء إبراهيم لإقامة الصلاة",
+    "translation": "رَبِّ اجْعَلْنِي مُقِيمَ الصَّلَاةِ وَمِنْ ذُرِّيَّتِي رَبَّنَا وَتَقَبَّلْ دُعَاءِ",
+    "reference": "القرآن الكريم 14:40",
+    "reference_display": "القرآن الكريم 14:40",
+    "sources": [
+      {
+        "type": "quran",
+        "surah": 14,
+        "ayah": 40,
+        "role": "primary"
+      }
+    ],
+    "migration_status": "ok",
+    "category": "family"
+  },
+  "dua_forgiveness_for_parents_and_believers": {
+    "name": "الدعاء للوالدين والمؤمنين",
+    "translation": "رَبَّنَا اغْفِرْ لِي وَلِوَالِدَيَّ وَلِلْمُؤْمِنِينَ يَوْمَ يَقُومُ الْحِسَابُ",
+    "reference": "القرآن الكريم 14:41",
+    "reference_display": "القرآن الكريم 14:41",
+    "sources": [
+      {
+        "type": "quran",
+        "surah": 14,
+        "ayah": 41,
+        "role": "primary"
+      }
+    ],
+    "migration_status": "ok",
+    "category": "forgiveness"
+  },
+  "dua_mercy_for_parents": {
+    "name": "الدعاء للوالدين بالرحمة",
+    "translation": "رَبِّ ارْحَمْهُمَا كَمَا رَبَّيَانِي صَغِيرًا",
+    "reference": "القرآن الكريم 17:24",
+    "reference_display": "القرآن الكريم 17:24",
+    "sources": [
+      {
+        "type": "quran",
+        "surah": 17,
+        "ayah": 24,
+        "role": "primary"
+      }
+    ],
+    "migration_status": "ok",
+    "category": "family"
+  },
+  "dua_dua_of_the_young_believers": {
+    "name": "دعاء فتية الكهف",
+    "translation": "رَبَّنَا آتِنَا مِنْ لَدُنْكَ رَحْمَةً وَهَيِّئْ لَنَا مِنْ أَمْرِنَا رَشَدًا",
+    "reference": "القرآن الكريم 18:10",
+    "reference_display": "القرآن الكريم 18:10",
+    "sources": [
+      {
+        "type": "quran",
+        "surah": 18,
+        "ayah": 10,
+        "role": "primary"
+      }
+    ],
+    "migration_status": "ok",
+    "category": "guidance"
+  },
+  "dua_dua_of_musa_for_ease_and_eloquence": {
+    "name": "دعاء موسى لشرح الصدر",
+    "translation": "رَبِّ اشْرَحْ لِي صَدْرِي وَيَسِّرْ لِي أَمْرِي وَاحْلُلْ عُقْدَةً مِنْ لِسَانِي يَفْقَهُوا قَوْلِي",
+    "reference": "القرآن الكريم 20:25-28",
+    "reference_display": "القرآن الكريم 20:25-28",
+    "sources": [
+      {
+        "type": "quran",
+        "surah": 20,
+        "ayah": 25,
+        "role": "primary"
+      }
+    ],
+    "migration_status": "ok",
+    "category": "guidance"
+  },
+  "dua_increase_me_in_knowledge": {
+    "name": "طلب الزيادة في العلم",
+    "translation": "رَبِّ زِدْنِي عِلْمًا",
+    "reference": "القرآن الكريم 20:114",
+    "reference_display": "القرآن الكريم 20:114",
+    "sources": [
+      {
+        "type": "quran",
+        "surah": 20,
+        "ayah": 114,
+        "role": "primary"
+      }
+    ],
+    "migration_status": "ok",
+    "category": "knowledge"
+  },
+  "dua_dua_of_ayyub_in_illness": {
+    "name": "دعاء أيوب في المرض",
+    "translation": "أَنِّي مَسَّنِيَ الضُّرُّ وَأَنْتَ أَرْحَمُ الرَّاحِمِينَ",
+    "reference": "القرآن الكريم 21:83",
+    "reference_display": "القرآن الكريم 21:83",
+    "sources": [
+      {
+        "type": "quran",
+        "surah": 21,
+        "ayah": 83,
+        "role": "primary"
+      }
+    ],
+    "migration_status": "ok",
+    "category": "healing"
+  },
+  "dua_dua_of_yunus_in_distress": {
+    "name": "دعاء يونس في الكرب",
+    "translation": "لَا إِلَهَ إِلَّا أَنْتَ سُبْحَانَكَ إِنِّي كُنْتُ مِنَ الظَّالِمِينَ",
+    "reference": "القرآن الكريم 21:87",
+    "reference_display": "القرآن الكريم 21:87",
+    "sources": [
+      {
+        "type": "quran",
+        "surah": 21,
+        "ayah": 87,
+        "role": "primary"
+      }
+    ],
+    "migration_status": "ok",
+    "category": "distress"
+  },
+  "dua_dua_of_zakariyya_for_an_heir": {
+    "name": "دعاء زكريا طلبًا للذرية",
+    "translation": "رَبِّ لَا تَذَرْنِي فَرْدًا وَأَنْتَ خَيْرُ الْوَارِثِينَ",
+    "reference": "القرآن الكريم 21:89",
+    "reference_display": "القرآن الكريم 21:89",
+    "sources": [
+      {
+        "type": "quran",
+        "surah": 21,
+        "ayah": 89,
+        "role": "primary"
+      }
+    ],
+    "migration_status": "ok",
+    "category": "family"
+  },
+  "dua_protection_from_devils": {
+    "name": "التعوذ من الشياطين",
+    "translation": "رَبِّ أَعُوذُ بِكَ مِنْ هَمَزَاتِ الشَّيَاطِينِ وَأَعُوذُ بِكَ رَبِّ أَنْ يَحْضُرُونِ",
+    "reference": "القرآن الكريم 23:97-98",
+    "reference_display": "القرآن الكريم 23:97-98",
+    "sources": [
+      {
+        "type": "quran",
+        "surah": 23,
+        "ayah": 97,
+        "role": "primary"
+      }
+    ],
+    "migration_status": "ok",
+    "category": "protection"
+  },
+  "dua_forgiveness_and_mercy": {
+    "name": "المغفرة والرحمة",
+    "translation": "رَبِّ اغْفِرْ وَارْحَمْ وَأَنْتَ خَيْرُ الرَّاحِمِينَ",
+    "reference": "القرآن الكريم 23:118",
+    "reference_display": "القرآن الكريم 23:118",
+    "sources": [
+      {
+        "type": "quran",
+        "surah": 23,
+        "ayah": 118,
+        "role": "primary"
+      }
+    ],
+    "migration_status": "ok",
+    "category": "forgiveness"
+  },
+  "dua_righteous_spouses_and_children": {
+    "name": "الزوج الصالح والذرية الصالحة",
+    "translation": "رَبَّنَا هَبْ لَنَا مِنْ أَزْوَاجِنَا وَذُرِّيَّاتِنَا قُرَّةَ أَعْيُنٍ وَاجْعَلْنَا لِلْمُتَّقِينَ إِمَامًا",
+    "reference": "القرآن الكريم 25:74",
+    "reference_display": "القرآن الكريم 25:74",
+    "sources": [
+      {
+        "type": "quran",
+        "surah": 25,
+        "ayah": 74,
+        "role": "primary"
+      }
+    ],
+    "migration_status": "ok",
+    "category": "family"
+  },
+  "dua_dua_of_musa_for_help": {
+    "name": "دعاء موسى طلبًا للعون",
+    "translation": "رَبِّ إِنِّي لِمَا أَنْزَلْتَ إِلَيَّ مِنْ خَيْرٍ فَقِيرٌ",
+    "reference": "القرآن الكريم 28:24",
+    "reference_display": "القرآن الكريم 28:24",
+    "sources": [
+      {
+        "type": "quran",
+        "surah": 28,
+        "ayah": 24,
+        "role": "primary"
+      }
+    ],
+    "migration_status": "ok",
+    "category": "need"
+  },
+  "dua_dua_of_sulayman_for_gratitude": {
+    "name": "دعاء سليمان شكرًا",
+    "translation": "رَبِّ أَوْزِعْنِي أَنْ أَشْكُرَ نِعْمَتَكَ الَّتِي أَنْعَمْتَ عَلَيَّ وَعَلَى وَالِدَيَّ وَأَنْ أَعْمَلَ صَالِحًا تَرْضَاهُ",
+    "reference": "القرآن الكريم 27:19",
+    "reference_display": "القرآن الكريم 27:19",
+    "sources": [
+      {
+        "type": "quran",
+        "surah": 27,
+        "ayah": 19,
+        "role": "primary"
+      }
+    ],
+    "migration_status": "ok",
+    "category": "gratitude"
+  },
+  "dua_dua_of_ibrahim_for_wisdom": {
+    "name": "دعاء إبراهيم طلبًا للحكمة",
+    "translation": "رَبِّ هَبْ لِي حُكْمًا وَأَلْحِقْنِي بِالصَّالِحِينَ",
+    "reference": "القرآن الكريم 26:83",
+    "reference_display": "القرآن الكريم 26:83",
+    "sources": [
+      {
+        "type": "quran",
+        "surah": 26,
+        "ayah": 83,
+        "role": "primary"
+      }
+    ],
+    "migration_status": "ok",
+    "category": "guidance"
+  },
+  "dua_trust_in_allah": {
+    "name": "التوكل على الله",
+    "translation": "رَبَّنَا عَلَيْكَ تَوَكَّلْنَا وَإِلَيْكَ أَنَبْنَا وَإِلَيْكَ الْمَصِيرُ",
+    "reference": "القرآن الكريم 60:4",
+    "reference_display": "القرآن الكريم 60:4",
+    "sources": [
+      {
+        "type": "quran",
+        "surah": 60,
+        "ayah": 4,
+        "role": "primary"
+      }
+    ],
+    "migration_status": "ok",
+    "category": "reliance"
+  },
+  "dua_light_and_forgiveness": {
+    "name": "النور والمغفرة",
+    "translation": "رَبَّنَا أَتْمِمْ لَنَا نُورَنَا وَاغْفِرْ لَنَا إِنَّكَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ",
+    "reference": "القرآن الكريم 66:8",
+    "reference_display": "القرآن الكريم 66:8",
+    "sources": [
+      {
+        "type": "quran",
+        "surah": 66,
+        "ayah": 8,
+        "role": "primary"
+      }
+    ],
+    "migration_status": "ok",
+    "category": "hereafter"
+  },
+  "dua_dua_of_nuh_for_believers": {
+    "name": "دعاء نوح للمؤمنين",
+    "translation": "رَبِّ اغْفِرْ لِي وَلِوَالِدَيَّ وَلِمَنْ دَخَلَ بَيْتِيَ مُؤْمِنًا وَلِلْمُؤْمِنِينَ وَالْمُؤْمِنَاتِ",
+    "reference": "القرآن الكريم 71:28",
+    "reference_display": "القرآن الكريم 71:28",
+    "sources": [
+      {
+        "type": "quran",
+        "surah": 71,
+        "ayah": 28,
+        "role": "primary"
+      }
+    ],
+    "migration_status": "ok",
+    "category": "forgiveness"
+  },
+  "dua_before_sleeping": {
+    "name": "دعاء النوم",
+    "translation": "بِاسْمِكَ اللَّهُمَّ أَمُوتُ وَأَحْيَا",
+    "reference": "صحيح البخاري 6324",
+    "reference_display": "صحيح البخاري 6324",
+    "sources": [
+      {
+        "type": "hadith",
+        "id": "bukhari:6324",
+        "role": "primary"
+      }
+    ],
+    "migration_status": "ok",
+    "category": "daily"
+  },
+  "dua_before_entering_the_restroom": {
+    "name": "دعاء دخول الخلاء",
+    "translation": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْخُبُثِ وَالْخَبَائِثِ",
+    "reference": "صحيح البخاري 142; صحيح مسلم 375",
+    "reference_display": "صحيح البخاري 142; صحيح مسلم 375",
+    "sources": [
+      {
+        "type": "hadith",
+        "id": "bukhari:142",
+        "role": "primary"
+      },
+      {
+        "type": "hadith",
+        "id": "muslim:375",
+        "role": "supporting"
+      }
+    ],
+    "migration_status": "ok",
+    "category": "daily"
+  },
+  "dua_after_leaving_the_restroom": {
+    "name": "دعاء الخروج من الخلاء",
+    "translation": "غُفْرَانَكَ",
+    "reference": "سنن أبي داود 30; جامع الترمذي 7",
+    "reference_display": "سنن أبي داود 30; جامع الترمذي 7",
+    "sources": [
+      {
+        "type": "hadith",
+        "id": "abudawud:30",
+        "role": "primary"
+      },
+      {
+        "type": "hadith",
+        "id": "tirmidhi:7",
+        "role": "supporting"
+      }
+    ],
+    "migration_status": "ok",
+    "category": "daily"
+  },
+  "dua_leaving_the_home": {
+    "name": "دعاء الخروج من المنزل",
+    "translation": "بِسْمِ اللَّهِ تَوَكَّلْتُ عَلَى اللَّهِ وَلَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ",
+    "reference": "سنن أبي داود 5095; جامع الترمذي 3426",
+    "reference_display": "سنن أبي داود 5095; جامع الترمذي 3426",
+    "sources": [
+      {
+        "type": "hadith",
+        "id": "abudawud:5095",
+        "role": "primary"
+      },
+      {
+        "type": "hadith",
+        "id": "tirmidhi:3426",
+        "role": "supporting"
+      }
+    ],
+    "migration_status": "ok",
+    "category": "protection"
+  },
+  "dua_entering_the_mosque": {
+    "name": "دعاء دخول المسجد",
+    "translation": "اللَّهُمَّ افْتَحْ لِي أَبْوَابَ رَحْمَتِكَ",
+    "reference": "صحيح مسلم 713",
+    "reference_display": "صحيح مسلم 713",
+    "sources": [
+      {
+        "type": "hadith",
+        "id": "muslim:713",
+        "role": "primary"
+      }
+    ],
+    "migration_status": "ok",
+    "category": "prayer"
+  },
+  "dua_leaving_the_mosque": {
+    "name": "دعاء الخروج من المسجد",
+    "translation": "اللَّهُمَّ إِنِّي أَسْأَلُكَ مِنْ فَضْلِكَ",
+    "reference": "صحيح مسلم 713",
+    "reference_display": "صحيح مسلم 713",
+    "sources": [
+      {
+        "type": "hadith",
+        "id": "muslim:713",
+        "role": "primary"
+      }
+    ],
+    "migration_status": "ok",
+    "category": "prayer"
+  },
+  "dua_after_the_adhan": {
+    "name": "دعاء بعد الأذان",
+    "translation": "اللَّهُمَّ رَبَّ هَذِهِ الدَّعْوَةِ التَّامَّةِ وَالصَّلَاةِ الْقَائِمَةِ آتِ مُحَمَّدًا الْوَسِيلَةَ وَالْفَضِيلَةَ وَابْعَثْهُ مَقَامًا مَحْمُودًا الَّذِي وَعَدْتَهُ",
+    "reference": "صحيح البخاري 614",
+    "reference_display": "صحيح البخاري 614",
+    "sources": [
+      {
+        "type": "hadith",
+        "id": "bukhari:614",
+        "role": "primary"
+      }
+    ],
+    "migration_status": "ok",
+    "category": "prayer"
+  },
+  "dua_opening_supplication_in_prayer": {
+    "name": "دعاء الاستفتاح في الصلاة",
+    "translation": "اللَّهُمَّ بَاعِدْ بَيْنِي وَبَيْنَ خَطَايَايَ كَمَا بَاعَدْتَ بَيْنَ الْمَشْرِقِ وَالْمَغْرِبِ اللَّهُمَّ نَقِّنِي مِنْ خَطَايَايَ كَمَا يُنَقَّى الثَّوْبُ الْأَبْيَضُ مِنَ الدَّنَسِ اللَّهُمَّ اغْسِلْنِي مِنْ خَطَايَايَ بِالثَّلْجِ وَالْمَاءِ وَالْبَرَدِ",
+    "reference": "صحيح البخاري 744; صحيح مسلم 598",
+    "reference_display": "صحيح البخاري 744; صحيح مسلم 598",
+    "sources": [
+      {
+        "type": "hadith",
+        "id": "bukhari:744",
+        "role": "primary"
+      },
+      {
+        "type": "hadith",
+        "id": "muslim:598",
+        "role": "supporting"
+      }
+    ],
+    "migration_status": "ok",
+    "category": "prayer"
+  },
+  "dua_between_the_two_prostrations": {
+    "name": "الدعاء بين السجدتين",
+    "translation": "رَبِّ اغْفِرْ لِي رَبِّ اغْفِرْ لِي",
+    "reference": "سنن أبي داود 874",
+    "reference_display": "سنن أبي داود 874",
+    "sources": [
+      {
+        "type": "hadith",
+        "id": "abudawud:874",
+        "role": "primary"
+      }
+    ],
+    "migration_status": "ok",
+    "category": "prayer"
+  },
+  "dua_help_me_worship_you_well": {
+    "name": "دعاء العون على العبادة",
+    "translation": "اللَّهُمَّ أَعِنِّي عَلَى ذِكْرِكَ وَشُكْرِكَ وَحُسْنِ عِبَادَتِكَ",
+    "reference": "سنن أبي داود 1522; سنن النسائي 1303",
+    "reference_display": "سنن أبي داود 1522; سنن النسائي 1303",
+    "sources": [
+      {
+        "type": "hadith",
+        "id": "abudawud:1522",
+        "role": "primary"
+      },
+      {
+        "type": "hadith",
+        "id": "nasai:1303",
+        "role": "supporting"
+      }
+    ],
+    "migration_status": "ok",
+    "category": "worship"
+  },
+  "dua_protection_from_four_trials": {
+    "name": "التعوذ من الفتن الأربع",
+    "translation": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ عَذَابِ الْقَبْرِ وَمِنْ عَذَابِ جَهَنَّمَ وَمِنْ فِتْنَةِ الْمَحْيَا وَالْمَمَاتِ وَمِنْ شَرِّ فِتْنَةِ الْمَسِيحِ الدَّجَّالِ",
+    "reference": "صحيح البخاري 1377; صحيح مسلم 588",
+    "reference_display": "صحيح البخاري 1377; صحيح مسلم 588",
+    "sources": [
+      {
+        "type": "hadith",
+        "id": "bukhari:1377",
+        "role": "primary"
+      },
+      {
+        "type": "hadith",
+        "id": "muslim:588",
+        "role": "supporting"
+      }
+    ],
+    "migration_status": "ok",
+    "category": "protection"
+  },
+  "dua_for_guidance_piety_chastity_and_sufficiency": {
+    "name": "طلب الهدى والتقى والعفاف والغنى",
+    "translation": "اللَّهُمَّ إِنِّي أَسْأَلُكَ الْهُدَى وَالتُّقَى وَالْعَفَافَ وَالْغِنَى",
+    "reference": "صحيح مسلم 2721",
+    "reference_display": "صحيح مسلم 2721",
+    "sources": [
+      {
+        "type": "hadith",
+        "id": "muslim:2721",
+        "role": "primary"
+      }
+    ],
+    "migration_status": "ok",
+    "category": "guidance"
+  },
+  "dua_for_forgiveness_mercy_guidance_health_and_provision": {
+    "name": "طلب المغفرة والرحمة والعافية والرزق",
+    "translation": "اللَّهُمَّ اغْفِرْ لِي وَارْحَمْنِي وَاهْدِنِي وَعَافِنِي وَارْزُقْنِي",
+    "reference": "صحيح مسلم 2697",
+    "reference_display": "صحيح مسلم 2697",
+    "sources": [
+      {
+        "type": "hadith",
+        "id": "muslim:2697",
+        "role": "primary"
+      }
+    ],
+    "migration_status": "ok",
+    "category": "general"
+  },
+  "dua_for_beneficial_knowledge_and_accepted_deeds": {
+    "name": "طلب العلم النافع والرزق الطيب",
+    "translation": "اللَّهُمَّ إِنِّي أَسْأَلُكَ عِلْمًا نَافِعًا وَرِزْقًا طَيِّبًا وَعَمَلًا مُتَقَبَّلًا",
+    "reference": "سنن ابن ماجه 925",
+    "reference_display": "سنن ابن ماجه 925",
+    "sources": [
+      {
+        "type": "hadith",
+        "id": "ibnmajah:925",
+        "role": "primary"
+      }
+    ],
+    "migration_status": "ok",
+    "category": "knowledge"
+  },
+  "dua_the_quran_as_spring_of_the_heart": {
+    "name": "دعاء جعل القرآن ربيع القلب",
+    "translation": "اللَّهُمَّ إِنِّي عَبْدُكَ ابْنُ عَبْدِكَ ابْنُ أَمَتِكَ نَاصِيَتِي بِيَدِكَ مَاضٍ فِيَّ حُكْمُكَ عَدْلٌ فِيَّ قَضَاؤُكَ أَسْأَلُكَ بِكُلِّ اسْمٍ هُوَ لَكَ أَنْ تَجْعَلَ الْقُرْآنَ رَبِيعَ قَلْبِي وَنُورَ صَدْرِي وَجَلَاءَ حُزْنِي وَذَهَابَ هَمِّي",
+    "reference": "مسند أحمد 3712; صححه الألباني",
+    "reference_display": "مسند أحمد 3712; صححه الألباني",
+    "sources": [
+      {
+        "type": "external",
+        "display": "مسند أحمد 3712",
+        "role": "primary"
+      }
+    ],
+    "migration_status": "partial",
+    "category": "distress"
+  },
+  "dua_protection_for_children_from_evil_eye": {
+    "name": "تعويذ الأبناء من العين",
+    "translation": "أُعِيذُكُمَا بِكَلِمَاتِ اللَّهِ التَّامَّةِ مِنْ كُلِّ شَيْطَانٍ وَهَامَّةٍ وَمِنْ كُلِّ عَيْنٍ لَامَّةٍ",
+    "reference": "صحيح البخاري 3371",
+    "reference_display": "صحيح البخاري 3371",
+    "sources": [
+      {
+        "type": "hadith",
+        "id": "bukhari:3371",
+        "role": "primary"
+      }
+    ],
+    "migration_status": "ok",
+    "category": "protection"
+  },
+  "dua_visiting_the_sick": {
+    "name": "دعاء عيادة المريض",
+    "translation": "أَسْأَلُ اللَّهَ الْعَظِيمَ رَبَّ الْعَرْشِ الْعَظِيمِ أَنْ يَشْفِيَكَ",
+    "reference": "سنن أبي داود 3106; جامع الترمذي 2083",
+    "reference_display": "سنن أبي داود 3106; جامع الترمذي 2083",
+    "sources": [
+      {
+        "type": "hadith",
+        "id": "abudawud:3106",
+        "role": "primary"
+      },
+      {
+        "type": "hadith",
+        "id": "tirmidhi:2083",
+        "role": "supporting"
+      }
+    ],
+    "migration_status": "ok",
+    "category": "healing"
+  },
+  "dua_for_healing": {
+    "name": "دعاء الشفاء",
+    "translation": "اللَّهُمَّ رَبَّ النَّاسِ أَذْهِبِ الْبَأْسَ اشْفِ أَنْتَ الشَّافِي لَا شِفَاءَ إِلَّا شِفَاؤُكَ شِفَاءً لَا يُغَادِرُ سَقَمًا",
+    "reference": "صحيح البخاري 5743; صحيح مسلم 2191",
+    "reference_display": "صحيح البخاري 5743; صحيح مسلم 2191",
+    "sources": [
+      {
+        "type": "hadith",
+        "id": "bukhari:5743",
+        "role": "primary"
+      },
+      {
+        "type": "hadith",
+        "id": "muslim:2191",
+        "role": "supporting"
+      }
+    ],
+    "migration_status": "ok",
+    "category": "healing"
+  },
+  "dua_when_afflicted_by_calamity": {
+    "name": "دعاء عند المصيبة",
+    "translation": "إِنَّا لِلَّهِ وَإِنَّا إِلَيْهِ رَاجِعُونَ اللَّهُمَّ أْجُرْنِي فِي مُصِيبَتِي وَأَخْلِفْ لِي خَيْرًا مِنْهَا",
+    "reference": "صحيح مسلم 918",
+    "reference_display": "صحيح مسلم 918",
+    "sources": [
+      {
+        "type": "hadith",
+        "id": "muslim:918",
+        "role": "primary"
+      }
+    ],
+    "migration_status": "ok",
+    "category": "distress"
+  },
+  "dua_before_eating": {
+    "name": "دعاء قبل الطعام",
+    "translation": "بِسْمِ اللَّهِ",
+    "reference": "سنن أبي داود 3767; جامع الترمذي 1858",
+    "reference_display": "سنن أبي داود 3767; جامع الترمذي 1858",
+    "sources": [
+      {
+        "type": "hadith",
+        "id": "abudawud:3767",
+        "role": "primary"
+      },
+      {
+        "type": "hadith",
+        "id": "tirmidhi:1858",
+        "role": "supporting"
+      }
+    ],
+    "migration_status": "ok",
+    "category": "daily"
+  },
+  "dua_after_eating": {
+    "name": "دعاء بعد الطعام",
+    "translation": "الْحَمْدُ لِلَّهِ الَّذِي أَطْعَمَنِي هَذَا وَرَزَقَنِيهِ مِنْ غَيْرِ حَوْلٍ مِنِّي وَلَا قُوَّةٍ",
+    "reference": "سنن أبي داود 4023; جامع الترمذي 3458",
+    "reference_display": "سنن أبي داود 4023; جامع الترمذي 3458",
+    "sources": [
+      {
+        "type": "hadith",
+        "id": "abudawud:4023",
+        "role": "primary"
+      },
+      {
+        "type": "hadith",
+        "id": "tirmidhi:3458",
+        "role": "supporting"
+      }
+    ],
+    "migration_status": "ok",
+    "category": "gratitude"
+  },
+  "dua_breaking_the_fast": {
+    "name": "دعاء الإفطار",
+    "translation": "ذَهَبَ الظَّمَأُ وَابْتَلَّتِ الْعُرُوقُ وَثَبَتَ الْأَجْرُ إِنْ شَاءَ اللَّهُ",
+    "reference": "سنن أبي داود 2357",
+    "reference_display": "سنن أبي داود 2357",
+    "sources": [
+      {
+        "type": "hadith",
+        "id": "abudawud:2357",
+        "role": "primary"
+      }
+    ],
+    "migration_status": "ok",
+    "category": "fasting",
+    "transliteration": "Dhahaba adh-dhama'u wabtallatil-'urooqu wa thabata al-ajru in sha Allah."
+  },
+  "dua_upon_seeing_the_new_moon": {
+    "name": "دعاء رؤية الهلال",
+    "translation": "اللَّهُمَّ أَهِلَّهُ عَلَيْنَا بِالْأَمْنِ وَالْإِيمَانِ وَالسَّلَامَةِ وَالْإِسْلَامِ رَبِّي وَرَبُّكَ اللَّهُ",
+    "reference": "جامع الترمذي 3451",
+    "reference_display": "جامع الترمذي 3451",
+    "sources": [
+      {
+        "type": "hadith",
+        "id": "tirmidhi:3451",
+        "role": "primary"
+      }
+    ],
+    "migration_status": "ok",
+    "category": "daily"
+  },
+  "dua_during_strong_wind": {
+    "name": "دعاء عند الريح الشديدة",
+    "translation": "اللَّهُمَّ إِنِّي أَسْأَلُكَ خَيْرَهَا وَخَيْرَ مَا فِيهَا وَخَيْرَ مَا أُرْسِلَتْ بِهِ وَأَعُوذُ بِكَ مِنْ شَرِّهَا وَشَرِّ مَا فِيهَا وَشَرِّ مَا أُرْسِلَتْ بِهِ",
+    "reference": "صحيح مسلم 899",
+    "reference_display": "صحيح مسلم 899",
+    "sources": [
+      {
+        "type": "hadith",
+        "id": "muslim:899",
+        "role": "primary"
+      }
+    ],
+    "migration_status": "ok",
+    "category": "weather"
+  },
+  "dua_for_rain": {
+    "name": "دعاء الاستسقاء",
+    "translation": "اللَّهُمَّ صَيِّبًا نَافِعًا",
+    "reference": "صحيح البخاري 1032",
+    "reference_display": "صحيح البخاري 1032",
+    "sources": [
+      {
+        "type": "hadith",
+        "id": "bukhari:1032",
+        "role": "primary"
+      }
+    ],
+    "migration_status": "ok",
+    "category": "weather"
+  },
+  "dua_entering_a_marketplace": {
+    "name": "دعاء دخول السوق",
+    "translation": "لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ يُحْيِي وَيُمِيتُ وَهُوَ حَيٌّ لَا يَمُوتُ بِيَدِهِ الْخَيْرُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ",
+    "reference": "جامع الترمذي 3428",
+    "reference_display": "جامع الترمذي 3428",
+    "sources": [
+      {
+        "type": "hadith",
+        "id": "tirmidhi:3428",
+        "role": "primary"
+      }
+    ],
+    "migration_status": "ok",
+    "category": "daily"
+  },
+  "dua_expiation_of_a_gathering": {
+    "name": "كفارة المجلس",
+    "translation": "سُبْحَانَكَ اللَّهُمَّ وَبِحَمْدِكَ أَشْهَدُ أَنْ لَا إِلَهَ إِلَّا أَنْتَ أَسْتَغْفِرُكَ وَأَتُوبُ إِلَيْكَ",
+    "reference": "سنن أبي داود 4859; جامع الترمذي 3433",
+    "reference_display": "سنن أبي داود 4859; جامع الترمذي 3433",
+    "sources": [
+      {
+        "type": "hadith",
+        "id": "abudawud:4859",
+        "role": "primary"
+      },
+      {
+        "type": "hadith",
+        "id": "tirmidhi:3433",
+        "role": "supporting"
+      }
+    ],
+    "migration_status": "ok",
+    "category": "forgiveness"
+  },
+  "dua_for_protection_from_harm": {
+    "name": "التعوذ من الأذى",
+    "translation": "أَعُوذُ بِكَلِمَاتِ اللَّهِ التَّامَّاتِ مِنْ شَرِّ مَا خَلَقَ",
+    "reference": "صحيح مسلم 2708",
+    "reference_display": "صحيح مسلم 2708",
+    "sources": [
+      {
+        "type": "hadith",
+        "id": "muslim:2708",
+        "role": "primary"
+      }
+    ],
+    "migration_status": "ok",
+    "category": "protection"
+  },
+  "dua_contentment_with_allah_islam_and_muhammad": {
+    "name": "الرضا بالله والإسلام ومحمد",
+    "translation": "رَضِيتُ بِاللَّهِ رَبًّا وَبِالْإِسْلَامِ دِينًا وَبِمُحَمَّدٍ نَبِيًّا",
+    "reference": "سنن أبي داود 5072; جامع الترمذي 3389",
+    "reference_display": "سنن أبي داود 5072; جامع الترمذي 3389",
+    "sources": [
+      {
+        "type": "hadith",
+        "id": "abudawud:5072",
+        "role": "primary"
+      },
+      {
+        "type": "hadith",
+        "id": "tirmidhi:3389",
+        "role": "supporting"
+      }
+    ],
+    "migration_status": "ok",
+    "category": "faith"
+  },
+  "dua_for_well_being_in_both_worlds": {
+    "name": "طلب العفو والعافية",
+    "translation": "اللَّهُمَّ إِنِّي أَسْأَلُكَ الْعَفْوَ وَالْعَافِيَةَ فِي الدُّنْيَا وَالْآخِرَةِ",
+    "reference": "سنن ابن ماجه 3871; سنن أبي داود 5074",
+    "reference_display": "سنن ابن ماجه 3871; سنن أبي داود 5074",
+    "sources": [
+      {
+        "type": "hadith",
+        "id": "ibnmajah:3871",
+        "role": "primary"
+      },
+      {
+        "type": "hadith",
+        "id": "abudawud:5074",
+        "role": "supporting"
+      }
+    ],
+    "migration_status": "ok",
+    "category": "protection"
+  },
+  "dua_do_not_leave_me_to_myself": {
+    "name": "دعاء لا تكلني إلى نفسي",
+    "translation": "يَا حَيُّ يَا قَيُّومُ بِرَحْمَتِكَ أَسْتَغِيثُ أَصْلِحْ لِي شَأْنِي كُلَّهُ وَلَا تَكِلْنِي إِلَى نَفْسِي طَرْفَةَ عَيْنٍ",
+    "reference": "المستدرك للحاكم 1/545; صححه الألباني",
+    "reference_display": "المستدرك للحاكم 1/545; صححه الألباني",
+    "sources": [
+      {
+        "type": "external",
+        "display": "المستدرك للحاكم 545",
+        "role": "primary"
+      }
+    ],
+    "migration_status": "partial",
+    "category": "guidance"
+  },
+  "dua_for_paradise_and_protection_from_fire": {
+    "name": "طلب الجنة والنجاة من النار",
+    "translation": "اللَّهُمَّ إِنِّي أَسْأَلُكَ الْجَنَّةَ وَأَعُوذُ بِكَ مِنَ النَّارِ",
+    "reference": "سنن أبي داود 792; سنن ابن ماجه 910",
+    "reference_display": "سنن أبي داود 792; سنن ابن ماجه 910",
+    "sources": [
+      {
+        "type": "hadith",
+        "id": "abudawud:792",
+        "role": "primary"
+      },
+      {
+        "type": "hadith",
+        "id": "ibnmajah:910",
+        "role": "supporting"
+      }
+    ],
+    "migration_status": "ok",
+    "category": "hereafter"
+  },
+  "dua_istikhara": {
+    "name": "دعاء الاستخارة",
+    "translation": "اللَّهُمَّ إِنِّي أَسْتَخِيرُكَ بِعِلْمِكَ، وَأَسْتَقْدِرُكَ بِقُدْرَتِكَ، وَأَسْأَلُكَ مِنْ فَضْلِكَ الْعَظِيمِ، فَإِنَّكَ تَقْدِرُ وَلَا أَقْدِرُ، وَتَعْلَمُ وَلَا أَعْلَمُ، وَأَنْتَ عَلَّامُ الْغُيُوبِ، اللَّهُمَّ إِنْ كُنْتَ تَعْلَمُ أَنَّ هَذَا الْأَمْرَ خَيْرٌ لِي فِي دِينِي وَمَعَاشِي وَعَاقِبَةِ أَمْرِي، فَاقْدُرْهُ لِي وَيَسِّرْهُ لِي، ثُمَّ بَارِكْ لِي فِيهِ، وَإِنْ كُنْتَ تَعْلَمُ أَنَّ هَذَا الْأَمْرَ شَرٌّ لِي فِي دِينِي وَمَعَاشِي وَعَاقِبَةِ أَمْرِي، فَاصْرِفْهُ عَنِّي وَاصْرِفْنِي عَنْهُ، وَاقْدُرْ لِيَ الْخَيْرَ حَيْثُ كَانَ، ثُمَّ أَرْضِنِي بِهِ",
+    "reference": "صحيح البخاري 6382",
+    "reference_display": "صحيح البخاري 6382",
+    "sources": [
+      {
+        "type": "hadith",
+        "id": "bukhari:6382",
+        "role": "primary"
+      }
+    ],
+    "migration_status": "ok",
+    "category": "guidance"
+  },
+  "dua_laylatul_qadr": {
+    "name": "دعاء ليلة القدر",
+    "translation": "اللَّهُمَّ إِنَّكَ عَفُوٌّ تُحِبُّ الْعَفْوَ فَاعْفُ عَنِّي",
+    "reference": "جامع الترمذي 3513; سنن ابن ماجه 3850",
+    "reference_display": "جامع الترمذي 3513; سنن ابن ماجه 3850",
+    "sources": [
+      {
+        "type": "hadith",
+        "id": "tirmidhi:3513",
+        "role": "primary"
+      },
+      {
+        "type": "hadith",
+        "id": "ibnmajah:3850",
+        "role": "supporting"
+      }
+    ],
+    "migration_status": "ok",
+    "category": "forgiveness"
+  },
+  "dua_qunut_witr": {
+    "name": "دعاء قنوت الوتر",
+    "translation": "اللَّهُمَّ اهْدِنِي فِيمَنْ هَدَيْتَ، وَعَافِنِي فِيمَنْ عَافَيْتَ، وَتَوَلَّنِي فِيمَنْ تَوَلَّيْتَ، وَبَارِكْ لِي فِيمَا أَعْطَيْتَ، وَقِنِي شَرَّ مَا قَضَيْتَ، فَإِنَّكَ تَقْضِي وَلَا يُقْضَى عَلَيْكَ، إِنَّهُ لَا يَذِلُّ مَنْ وَالَيْتَ، تَبَارَكْتَ رَبَّنَا وَتَعَالَيْتَ",
+    "reference": "سنن أبي داود 1425; جامع الترمذي 464",
+    "reference_display": "سنن أبي داود 1425; جامع الترمذي 464",
+    "sources": [
+      {
+        "type": "hadith",
+        "id": "abudawud:1425",
+        "role": "primary"
+      },
+      {
+        "type": "hadith",
+        "id": "tirmidhi:464",
+        "role": "supporting"
+      }
+    ],
+    "migration_status": "ok",
+    "category": "prayer"
+  },
+  "dua_after_wudu": {
+    "name": "الذكر بعد الوضوء",
+    "translation": "أَشْهَدُ أَنْ لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ",
+    "reference": "صحيح مسلم 234",
+    "reference_display": "صحيح مسلم 234",
+    "sources": [
+      {
+        "type": "hadith",
+        "id": "muslim:234",
+        "role": "primary"
+      }
+    ],
+    "migration_status": "ok",
+    "category": "purification"
+  },
+  "dua_entering_home": {
+    "name": "دعاء دخول المنزل",
+    "translation": "بِسْمِ اللَّهِ وَلَجْنَا، وَبِسْمِ اللَّهِ خَرَجْنَا، وَعَلَى رَبِّنَا تَوَكَّلْنَا",
+    "reference": "سنن أبي داود 5096",
+    "reference_display": "سنن أبي داود 5096",
+    "sources": [
+      {
+        "type": "hadith",
+        "id": "abudawud:5096",
+        "role": "primary"
+      }
+    ],
+    "migration_status": "ok",
+    "category": "daily"
+  },
+  "dua_wearing_garment": {
+    "name": "دعاء لبس الثوب",
+    "translation": "الْحَمْدُ لِلَّهِ الَّذِي كَسَانِي هَذَا الثَّوْبَ وَرَزَقَنِيهِ مِنْ غَيْرِ حَوْلٍ مِنِّي وَلَا قُوَّةٍ",
+    "reference": "سنن أبي داود 4023; جامع الترمذي 3458",
+    "reference_display": "سنن أبي داود 4023; جامع الترمذي 3458",
+    "sources": [
+      {
+        "type": "hadith",
+        "id": "abudawud:4023",
+        "role": "primary"
+      },
+      {
+        "type": "hadith",
+        "id": "tirmidhi:3458",
+        "role": "supporting"
+      }
+    ],
+    "migration_status": "ok",
+    "category": "daily"
+  },
+  "dua_new_garment": {
+    "name": "دعاء لبس الثوب الجديد",
+    "translation": "اللَّهُمَّ لَكَ الْحَمْدُ أَنْتَ كَسَوْتَنِيهِ، أَسْأَلُكَ مِنْ خَيْرِهِ وَخَيْرِ مَا صُنِعَ لَهُ، وَأَعُوذُ بِكَ مِنْ شَرِّهِ وَشَرِّ مَا صُنِعَ لَهُ",
+    "reference": "سنن أبي داود 4020; جامع الترمذي 1767",
+    "reference_display": "سنن أبي داود 4020; جامع الترمذي 1767",
+    "sources": [
+      {
+        "type": "hadith",
+        "id": "abudawud:4020",
+        "role": "primary"
+      },
+      {
+        "type": "hadith",
+        "id": "tirmidhi:1767",
+        "role": "supporting"
+      }
+    ],
+    "migration_status": "ok",
+    "category": "daily"
+  },
+  "dua_before_intimacy": {
+    "name": "الدعاء قبل إتيان الزوجة",
+    "translation": "بِسْمِ اللَّهِ، اللَّهُمَّ جَنِّبْنَا الشَّيْطَانَ وَجَنِّبِ الشَّيْطَانَ مَا رَزَقْتَنَا",
+    "reference": "صحيح البخاري 141; صحيح مسلم 1434",
+    "reference_display": "صحيح البخاري 141; صحيح مسلم 1434",
+    "sources": [
+      {
+        "type": "hadith",
+        "id": "bukhari:141",
+        "role": "primary"
+      },
+      {
+        "type": "hadith",
+        "id": "muslim:1434",
+        "role": "supporting"
+      }
+    ],
+    "migration_status": "ok",
+    "category": "family"
+  },
+  "dua_for_righteous_child": {
+    "name": "دعاء طلب الذرية الصالحة",
+    "translation": "رَبِّ هَبْ لِي مِنَ الصَّالِحِينَ",
+    "reference": "القرآن الكريم 37:100",
+    "reference_display": "القرآن الكريم 37:100",
+    "sources": [
+      {
+        "type": "quran",
+        "surah": 37,
+        "ayah": 100,
+        "role": "primary"
+      }
+    ],
+    "migration_status": "ok",
+    "category": "family"
+  },
+  "dua_debt_sufficiency": {
+    "name": "دعاء الكفاية وقضاء الدين",
+    "translation": "اللَّهُمَّ اكْفِنِي بِحَلَالِكَ عَنْ حَرَامِكَ، وَأَغْنِنِي بِفَضْلِكَ عَمَّنْ سِوَاكَ",
+    "reference": "جامع الترمذي 3563",
+    "reference_display": "جامع الترمذي 3563",
+    "sources": [
+      {
+        "type": "hadith",
+        "id": "tirmidhi:3563",
+        "role": "primary"
+      }
+    ],
+    "migration_status": "ok",
+    "category": "provision"
+  },
+  "dua_difficult_matter": {
+    "name": "دعاء تيسير الأمور",
+    "translation": "اللَّهُمَّ لَا سَهْلَ إِلَّا مَا جَعَلْتَهُ سَهْلًا، وَأَنْتَ تَجْعَلُ الْحَزْنَ إِذَا شِئْتَ سَهْلًا",
+    "reference": "صحيح ابن حبان 974; صححه الألباني",
+    "reference_display": "صحيح ابن حبان 974; صححه الألباني",
+    "sources": [
+      {
+        "type": "external",
+        "display": "صحيح ابن حبان 974",
+        "role": "primary"
+      }
+    ],
+    "migration_status": "partial",
+    "category": "distress"
+  },
+  "dua_anger": {
+    "name": "دعاء الغضب",
+    "translation": "أَعُوذُ بِاللَّهِ مِنَ الشَّيْطَانِ الرَّجِيمِ",
+    "reference": "صحيح البخاري 3282; صحيح مسلم 2610",
+    "reference_display": "صحيح البخاري 3282; صحيح مسلم 2610",
+    "sources": [
+      {
+        "type": "hadith",
+        "id": "bukhari:3282",
+        "role": "primary"
+      },
+      {
+        "type": "hadith",
+        "id": "muslim:2610",
+        "role": "supporting"
+      }
+    ],
+    "migration_status": "ok",
+    "category": "protection"
+  },
+  "dua_bad_dream": {
+    "name": "دعاء الرؤيا المكروهة",
+    "translation": "أَعُوذُ بِاللَّهِ مِنَ الشَّيْطَانِ وَمِنْ شَرِّ مَا رَأَيْتُ",
+    "reference": "صحيح مسلم 2261",
+    "reference_display": "صحيح مسلم 2261",
+    "sources": [
+      {
+        "type": "hadith",
+        "id": "muslim:2261",
+        "role": "primary"
+      }
+    ],
+    "migration_status": "ok",
+    "category": "protection"
+  },
+  "dua_visiting_graves": {
+    "name": "دعاء زيارة القبور",
+    "translation": "السَّلَامُ عَلَيْكُمْ أَهْلَ الدِّيَارِ مِنَ الْمُؤْمِنِينَ وَالْمُسْلِمِينَ، وَإِنَّا إِنْ شَاءَ اللَّهُ بِكُمْ لَاحِقُونَ، أَسْأَلُ اللَّهَ لَنَا وَلَكُمُ الْعَافِيَةَ",
+    "reference": "صحيح مسلم 975",
+    "reference_display": "صحيح مسلم 975",
+    "sources": [
+      {
+        "type": "hadith",
+        "id": "muslim:975",
+        "role": "primary"
+      }
+    ],
+    "migration_status": "ok",
+    "category": "funeral"
+  },
+  "dua_funeral_deceased": {
+    "name": "الدعاء للميت",
+    "translation": "اللَّهُمَّ اغْفِرْ لَهُ وَارْحَمْهُ، وَعَافِهِ وَاعْفُ عَنْهُ، وَأَكْرِمْ نُزُلَهُ، وَوَسِّعْ مُدْخَلَهُ، وَاغْسِلْهُ بِالْمَاءِ وَالثَّلْجِ وَالْبَرَدِ، وَنَقِّهِ مِنَ الْخَطَايَا كَمَا نَقَّيْتَ الثَّوْبَ الْأَبْيَضَ مِنَ الدَّنَسِ",
+    "reference": "صحيح مسلم 963",
+    "reference_display": "صحيح مسلم 963",
+    "sources": [
+      {
+        "type": "hadith",
+        "id": "muslim:963",
+        "role": "primary"
+      }
+    ],
+    "migration_status": "ok",
+    "category": "funeral"
+  },
+  "dua_condolence": {
+    "name": "دعاء تعزية المصاب",
+    "translation": "إِنَّ لِلَّهِ مَا أَخَذَ، وَلَهُ مَا أَعْطَى، وَكُلُّ شَيْءٍ عِنْدَهُ بِأَجَلٍ مُسَمًّى، فَلْتَصْبِرْ وَلْتَحْتَسِبْ",
+    "reference": "صحيح البخاري 1284; صحيح مسلم 923",
+    "reference_display": "صحيح البخاري 1284; صحيح مسلم 923",
+    "sources": [
+      {
+        "type": "hadith",
+        "id": "bukhari:1284",
+        "role": "primary"
+      },
+      {
+        "type": "hadith",
+        "id": "muslim:923",
+        "role": "supporting"
+      }
+    ],
+    "migration_status": "ok",
+    "category": "funeral"
+  },
+  "dua_thunder": {
+    "name": "ذكر سماع الرعد",
+    "translation": "سُبْحَانَ الَّذِي يُسَبِّحُ الرَّعْدُ بِحَمْدِهِ وَالْمَلَائِكَةُ مِنْ خِيفَتِهِ",
+    "reference": "الموطأ 2/992; صح موقوفاً على عبد الله بن الزبير",
+    "reference_display": "الموطأ 2/992; صح موقوفاً على عبد الله بن الزبير",
+    "sources": [
+      {
+        "type": "hadith",
+        "id": "malik:992",
+        "role": "primary"
+      }
+    ],
+    "migration_status": "ok",
+    "category": "weather"
+  },
+  "dua_rain_around_us": {
+    "name": "دعاء عند كثرة المطر",
+    "translation": "اللَّهُمَّ حَوَالَيْنَا وَلَا عَلَيْنَا، اللَّهُمَّ عَلَى الْآكَامِ وَالظِّرَابِ وَبُطُونِ الْأَوْدِيَةِ وَمَنَابِتِ الشَّجَرِ",
+    "reference": "صحيح البخاري 1014; صحيح مسلم 897",
+    "reference_display": "صحيح البخاري 1014; صحيح مسلم 897",
+    "sources": [
+      {
+        "type": "hadith",
+        "id": "bukhari:1014",
+        "role": "primary"
+      },
+      {
+        "type": "hadith",
+        "id": "muslim:897",
+        "role": "supporting"
+      }
+    ],
+    "migration_status": "ok",
+    "category": "weather"
+  },
+  "dua_protection_dajjal": {
+    "name": "دعاء الاستعاذة من الدجال والفتن",
+    "translation": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ عَذَابِ جَهَنَّمَ، وَمِنْ عَذَابِ الْقَبْرِ، وَمِنْ فِتْنَةِ الْمَحْيَا وَالْمَمَاتِ، وَمِنْ شَرِّ فِتْنَةِ الْمَسِيحِ الدَّجَّالِ",
+    "reference": "صحيح مسلم 588",
+    "reference_display": "صحيح مسلم 588",
+    "sources": [
+      {
+        "type": "hadith",
+        "id": "muslim:588",
+        "role": "primary"
+      }
+    ],
+    "migration_status": "ok",
+    "category": "protection"
+  },
+  "dua_all_good": {
+    "name": "دعاء جامع لخيري الدنيا والآخرة",
+    "translation": "اللَّهُمَّ إِنِّي أَسْأَلُكَ مِنَ الْخَيْرِ كُلِّهِ عَاجِلِهِ وَآجِلِهِ، مَا عَلِمْتُ مِنْهُ وَمَا لَمْ أَعْلَمْ، وَأَعُوذُ بِكَ مِنَ الشَّرِّ كُلِّهِ عَاجِلِهِ وَآجِلِهِ، مَا عَلِمْتُ مِنْهُ وَمَا لَمْ أَعْلَمْ",
+    "reference": "سنن ابن ماجه 3846; صححه الألباني",
+    "reference_display": "سنن ابن ماجه 3846; صححه الألباني",
+    "sources": [
+      {
+        "type": "hadith",
+        "id": "ibnmajah:3846",
+        "role": "primary"
+      }
+    ],
+    "migration_status": "ok",
+    "category": "general"
+  },
+  "dua_steadfast_heart": {
+    "name": "دعاء ثبات القلب",
+    "translation": "يَا مُقَلِّبَ الْقُلُوبِ ثَبِّتْ قَلْبِي عَلَى دِينِكَ",
+    "reference": "جامع الترمذي 2140",
+    "reference_display": "جامع الترمذي 2140",
+    "sources": [
+      {
+        "type": "hadith",
+        "id": "tirmidhi:2140",
+        "role": "primary"
+      }
+    ],
+    "migration_status": "ok",
+    "category": "guidance"
+  },
+  "dua_good_character": {
+    "name": "دعاء حسن الخلق",
+    "translation": "اللَّهُمَّ اهْدِنِي لِأَحْسَنِ الْأَخْلَاقِ لَا يَهْدِي لِأَحْسَنِهَا إِلَّا أَنْتَ، وَاصْرِفْ عَنِّي سَيِّئَهَا لَا يَصْرِفُ عَنِّي سَيِّئَهَا إِلَّا أَنْتَ",
+    "reference": "صحيح مسلم 771",
+    "reference_display": "صحيح مسلم 771",
+    "sources": [
+      {
+        "type": "hadith",
+        "id": "muslim:771",
+        "role": "primary"
+      }
+    ],
+    "migration_status": "ok",
+    "category": "guidance"
+  },
+  "dua_light": {
+    "name": "دعاء النور",
+    "translation": "اللَّهُمَّ اجْعَلْ فِي قَلْبِي نُورًا، وَفِي بَصَرِي نُورًا، وَفِي سَمْعِي نُورًا، وَعَنْ يَمِينِي نُورًا، وَعَنْ يَسَارِي نُورًا، وَفَوْقِي نُورًا، وَتَحْتِي نُورًا، وَأَمَامِي نُورًا، وَخَلْفِي نُورًا، وَاجْعَلْ لِي نُورًا",
+    "reference": "صحيح البخاري 6316; صحيح مسلم 763",
+    "reference_display": "صحيح البخاري 6316; صحيح مسلم 763",
+    "sources": [
+      {
+        "type": "hadith",
+        "id": "bukhari:6316",
+        "role": "primary"
+      },
+      {
+        "type": "hadith",
+        "id": "muslim:763",
+        "role": "supporting"
+      }
+    ],
+    "migration_status": "ok",
+    "category": "guidance"
+  }
+}

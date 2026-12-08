@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Resource-shrinking keep list.
+
+  The app resolves most of its UI text at runtime rather than through
+  `R.string.*`: `L.get(key)` calls `Resources.getIdentifier(key, "string", ...)`
+  so that the language can change without recreating the Activity. The resource
+  shrinker cannot see those references and would delete the strings — silently
+  degrading every lookup to its key (e.g. the UI would render "tab_home").
+
+  Keeping the whole generated string/array/icon surface is cheap (a few hundred
+  KB) and is the only correct option while dynamic lookup is in use.
+-->
+<resources xmlns:tools="http://schemas.android.com/tools"
+    tools:keep="@string/*,@array/*,@drawable/*,@mipmap/*"
+    tools:shrinkMode="safe" />

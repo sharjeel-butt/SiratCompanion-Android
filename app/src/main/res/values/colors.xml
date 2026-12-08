@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Splash / window background, matching resources/base/element/color.json -->
+    <color name="start_window_background">#F0F4FA</color>
+    <color name="start_window_background_dark">#0A0D14</color>
+    <color name="ic_launcher_background">#F0F4FA</color>
+
+    <color name="sirat_blue">#2A6BF2</color>
+    <color name="sirat_gold">#C9A227</color>
+</resources>

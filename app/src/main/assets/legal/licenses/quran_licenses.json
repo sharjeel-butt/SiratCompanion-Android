@@ -1,0 +1,106 @@
+{
+  "datasetVersion": "2026-QuranCom-v4",
+  "generator": "Sirat Companion Quran Pipeline",
+  "generatedFrom": "Quran Foundation Content API v4",
+  "generatedAt": "2026-11-22",
+  "sections": [
+    {
+      "id": "dataset",
+      "items": [
+        {
+          "name": "Quran Foundation Content API v4",
+          "source": "Quran Foundation",
+          "sourceUrl": "https://api.quran.com/api/v4",
+          "documentationUrl": "https://api-docs.quran.foundation",
+          "license": "Quran Foundation Developer Terms of Service",
+          "attribution": "Quran text and translations retrieved through Quran Foundation Content APIs.",
+          "termsUrl": "https://api-docs.quran.foundation/legal/developer-terms/"
+        }
+      ]
+    },
+    {
+      "id": "arabic",
+      "items": [
+        {
+          "name": "Arabic Quran Text",
+          "source": "Quran Foundation",
+          "sourceUrl": "https://quran.com",
+          "license": "Quran Foundation Developer Terms of Service",
+          "attribution": "Arabic Quran text distributed through Quran Foundation APIs.",
+          "termsUrl": "https://api-docs.quran.foundation/legal/developer-terms/"
+        }
+      ]
+    },
+    {
+      "id": "translations",
+      "items": [
+        {
+          "language": "en",
+          "name": "Saheeh International",
+          "translationId": 20,
+          "source": "Quran Foundation API",
+          "license": "Quran Foundation Developer Terms of Service",
+          "termsUrl": "https://api-docs.quran.foundation/legal/developer-terms/"
+        },
+        {
+          "language": "ur",
+          "name": "Tafheem-ul-Quran (Syed Abu Ala Maududi)",
+          "translationId": 97,
+          "source": "Quran Foundation API",
+          "license": "Quran Foundation Developer Terms of Service",
+          "termsUrl": "https://api-docs.quran.foundation/legal/developer-terms/"
+        },
+        {
+          "language": "bn",
+          "name": "Taisirul Quran",
+          "translationId": 161,
+          "source": "Quran Foundation API",
+          "license": "Quran Foundation Developer Terms of Service",
+          "termsUrl": "https://api-docs.quran.foundation/legal/developer-terms/"
+        },
+        {
+          "language": "id",
+          "name": "Indonesian Islamic Affairs Ministry",
+          "translationId": 33,
+          "source": "Quran Foundation API",
+          "license": "Quran Foundation Developer Terms of Service",
+          "termsUrl": "https://api-docs.quran.foundation/legal/developer-terms/"
+        },
+        {
+          "language": "tr",
+          "name": "Turkish Translation (Diyanet)",
+          "translationId": 77,
+          "source": "Quran Foundation API",
+          "license": "Quran Foundation Developer Terms of Service",
+          "termsUrl": "https://api-docs.quran.foundation/legal/developer-terms/"
+        }
+      ]
+    },
+    {
+      "id": "regional_rendering",
+      "items": [
+        {
+          "name": "Uthmani Hafs Quran Rendering",
+          "source": "Quran Foundation",
+          "scriptId": "uthmani",
+          "fontAsset": "uthmani_hafs.woff2",
+          "license": "Quran Foundation Developer Terms of Service",
+          "termsUrl": "https://api-docs.quran.foundation/legal/developer-terms/",
+          "documentationUrl": "https://api-docs.quran.foundation/docs/tutorials/fonts/font-rendering/",
+          "attribution": "Quran text and the compatible Uthmani Hafs font are used as integrated Quran reading resources in Sirat Companion."
+        },
+        {
+          "name": "IndoPak Nastaleeq Quran Rendering",
+          "source": "Quran Foundation",
+          "scriptId": "indopak_nastaleeq",
+          "fontAsset": "indopak_nastaleeq.woff2",
+          "license": "Quran Foundation Developer Terms of Service",
+          "termsUrl": "https://api-docs.quran.foundation/legal/developer-terms/",
+          "documentationUrl": "https://api-docs.quran.foundation/docs/tutorials/fonts/font-rendering/",
+          "attribution": "Quran text and the compatible IndoPak Nastaleeq font are used as integrated Quran reading resources in Sirat Companion."
+        }
+      ],
+      "notice": "Regional script selection changes presentation only. Quran Foundation resources are integrated into the application and are not offered as standalone downloads. Quran Foundation is not responsible for Sirat Companion or for the application’s interpretation or use of Quran Foundation content."
+    }
+  ]
+}

@@ -1,0 +1,1619 @@
+{
+  "dua_acceptance_of_good_deeds": {
+    "name": "নেক আমল কবুল হওয়ার দোয়া",
+    "translation": "হে আমাদের রব, আমাদের পক্ষ থেকে কবুল করুন। নিশ্চয়ই আপনি সর্বশ্রোতা, সর্বজ্ঞ।",
+    "reference": "Quran 2:127",
+    "reference_display": "Quran 2:127",
+    "sources": [
+      {
+        "type": "quran",
+        "surah": 2,
+        "ayah": 127,
+        "role": "primary"
+      }
+    ],
+    "migration_status": "machine_translated",
+    "category": "worship"
+  },
+  "dua_after_eating": {
+    "name": "খাওয়ার পরের দোয়া",
+    "translation": "সমস্ত প্রশংসা আল্লাহর, যিনি আমাকে এই খাবার খাইয়েছেন এবং আমার কোনো শক্তি-সামর্থ্য ছাড়াই আমাকে এটি দিয়েছেন।",
+    "reference": "সুনান আবু দাউদ ৪০২৩; জামি আত-তিরমিজি ৩৪৫৮",
+    "reference_display": "সুনান আবু দাউদ ৪০২৩; জামি আত-তিরমিজি ৩৪৫৮",
+    "sources": [
+      {
+        "type": "hadith",
+        "id": "abudawud:4023",
+        "role": "primary"
+      },
+      {
+        "type": "hadith",
+        "id": "tirmidhi:3458",
+        "role": "supporting"
+      }
+    ],
+    "migration_status": "ok",
+    "category": "gratitude"
+  },
+  "dua_after_fajr": {
+    "name": "ফজরের পরের দোয়া",
+    "translation": "হে আল্লাহ! আমাকে জাহান্নামের আগুন থেকে রক্ষা করুন।",
+    "reference": "সুনান আবু দাউদ ৫০৭৯",
+    "reference_display": "সুনান আবু দাউদ ৫০৭৯",
+    "sources": [
+      {
+        "type": "hadith",
+        "id": "abudawud:5079",
+        "role": "primary"
+      }
+    ],
+    "migration_status": "ok",
+    "category": "prayer"
+  },
+  "dua_after_leaving_the_restroom": {
+    "name": "টয়লেট থেকে বের হওয়ার পরের দোয়া",
+    "translation": "আমি আপনার ক্ষমা প্রার্থনা করছি।",
+    "reference": "Sunan Abi Dawud 30; Jami at-Tirmidhi 7",
+    "reference_display": "Sunan Abi Dawud 30; Jami at-Tirmidhi 7",
+    "sources": [
+      {
+        "type": "hadith",
+        "id": "abudawud:30",
+        "role": "primary"
+      },
+      {
+        "type": "hadith",
+        "id": "tirmidhi:7",
+        "role": "supporting"
+      }
+    ],
+    "migration_status": "machine_translated",
+    "category": "daily"
+  },
+  "dua_after_the_adhan": {
+    "name": "আজানের পরের দোয়া",
+    "translation": "হে আল্লাহ! এই পূর্ণ আহ্বান ও প্রতিষ্ঠিত নামাজের রব! মুহাম্মদ ﷺ-কে ওসিলা ও ফজিলত দান করুন এবং তাঁকে সেই প্রশংসিত স্থানে পৌঁছান, যার ওয়াদা আপনি তাঁকে দিয়েছেন।",
+    "reference": "সহিহ বুখারি ৬১৪",
+    "reference_display": "সহিহ বুখারি ৬১৪",
+    "sources": [
+      {
+        "type": "hadith",
+        "id": "bukhari:614",
+        "role": "primary"
+      }
+    ],
+    "migration_status": "ok",
+    "category": "prayer"
+  },
+  "dua_after_wudu": {
+    "name": "অজুর পরের দোয়া",
+    "translation": "আমি সাক্ষ্য দিচ্ছি যে, আল্লাহ ছাড়া কোনো ইলাহ নেই, তিনি এক, তাঁর কোনো শরিক নেই; এবং আমি সাক্ষ্য দিচ্ছি যে, মুহাম্মদ ﷺ তাঁর বান্দা ও রাসূল।",
+    "reference": "সহিহ মুসলিম ২৩৪",
+    "reference_display": "সহিহ মুসলিম ২৩৪",
+    "sources": [
+      {
+        "type": "hadith",
+        "id": "muslim:234",
+        "role": "primary"
+      }
+    ],
+    "migration_status": "ok",
+    "category": "purification"
+  },
+  "dua_all_good": {
+    "name": "সকল কল্যাণের সার্বজনীন দোয়া",
+    "translation": "হে আল্লাহ! আমি আপনার কাছে সমস্ত কল্যাণ প্রার্থনা করি, তা তাৎক্ষণিক বা বিলম্বিত, যা আমি জানি বা জানি না; এবং আমি আপনার আশ্রয় চাই সমস্ত অনিষ্ট থেকে, তা তাৎক্ষণিক বা বিলম্বিত, যা আমি জানি বা জানি না।",
+    "reference": "সুনান ইবনে মাজাহ ৩৮৪৬; আলবানি সহিহ বলেছেন",
+    "reference_display": "সুনান ইবনে মাজাহ ৩৮৪৬; আলবানি সহিহ বলেছেন",
+    "sources": [
+      {
+        "type": "hadith",
+        "id": "ibnmajah:3846",
+        "role": "primary"
+      }
+    ],
+    "migration_status": "ok",
+    "category": "general"
+  },
+  "dua_anger": {
+    "name": "রাগের সময় দোয়া",
+    "translation": "বিতাড়িত শয়তান থেকে আমি আল্লাহর কাছে আশ্রয় চাই।",
+    "reference": "Sahih al-Bukhari 3282; Sahih Muslim 2610",
+    "reference_display": "Sahih al-Bukhari 3282; Sahih Muslim 2610",
+    "sources": [
+      {
+        "type": "hadith",
+        "id": "bukhari:3282",
+        "role": "primary"
+      },
+      {
+        "type": "hadith",
+        "id": "muslim:2610",
+        "role": "supporting"
+      }
+    ],
+    "migration_status": "machine_translated",
+    "category": "protection"
+  },
+  "dua_anxiety": {
+    "name": "দুশ্চিন্তা ও দুঃখের দোয়া",
+    "translation": "হে আল্লাহ! আমি দুশ্চিন্তা ও দুঃখ, অক্ষমতা ও অলসতা, কৃপণতা ও ভীরুতা, ঋণের বোঝা এবং মানুষের আধিপত্য থেকে আপনার আশ্রয় চাই।",
+    "reference": "সহিহ বুখারি ২৮৯৩",
+    "reference_display": "সহিহ বুখারি ২৮৯৩",
+    "sources": [
+      {
+        "type": "hadith",
+        "id": "bukhari:2893",
+        "role": "primary"
+      }
+    ],
+    "migration_status": "ok",
+    "category": "distress"
+  },
+  "dua_bad_dream": {
+    "name": "দুঃস্বপ্ন দেখার পর দোয়া",
+    "translation": "শয়তান থেকে এবং আমি যা দেখেছি তার অনিষ্ট থেকে আমি আল্লাহর কাছে আশ্রয় চাই।",
+    "reference": "Sahih Muslim 2261",
+    "reference_display": "Sahih Muslim 2261",
+    "sources": [
+      {
+        "type": "hadith",
+        "id": "muslim:2261",
+        "role": "primary"
+      }
+    ],
+    "migration_status": "machine_translated",
+    "category": "protection"
+  },
+  "dua_before_eating": {
+    "name": "খাওয়ার আগের দোয়া",
+    "translation": "আল্লাহর নামে।",
+    "reference": "সুনান আবু দাউদ ৩৭৬৭; জামি আত-তিরমিজি ১৮৫৮",
+    "reference_display": "সুনান আবু দাউদ ৩৭৬৭; জামি আত-তিরমিজি ১৮৫৮",
+    "sources": [
+      {
+        "type": "hadith",
+        "id": "abudawud:3767",
+        "role": "primary"
+      },
+      {
+        "type": "hadith",
+        "id": "tirmidhi:1858",
+        "role": "supporting"
+      }
+    ],
+    "migration_status": "ok",
+    "category": "daily"
+  },
+  "dua_before_entering_the_restroom": {
+    "name": "টয়লেটে প্রবেশের আগের দোয়া",
+    "translation": "হে আল্লাহ, আমি পুরুষ ও নারী শয়তানদের থেকে আপনার আশ্রয় চাই।",
+    "reference": "Sahih al-Bukhari 142; Sahih Muslim 375",
+    "reference_display": "Sahih al-Bukhari 142; Sahih Muslim 375",
+    "sources": [
+      {
+        "type": "hadith",
+        "id": "bukhari:142",
+        "role": "primary"
+      },
+      {
+        "type": "hadith",
+        "id": "muslim:375",
+        "role": "supporting"
+      }
+    ],
+    "migration_status": "machine_translated",
+    "category": "daily"
+  },
+  "dua_before_intimacy": {
+    "name": "দাম্পত্য মিলনের আগের দোয়া",
+    "translation": "আল্লাহর নামে। হে আল্লাহ, আমাদের থেকে শয়তানকে দূরে রাখুন এবং আপনি আমাদের যা দান করবেন তা থেকেও শয়তানকে দূরে রাখুন।",
+    "reference": "Sahih al-Bukhari 141; Sahih Muslim 1434",
+    "reference_display": "Sahih al-Bukhari 141; Sahih Muslim 1434",
+    "sources": [
+      {
+        "type": "hadith",
+        "id": "bukhari:141",
+        "role": "primary"
+      },
+      {
+        "type": "hadith",
+        "id": "muslim:1434",
+        "role": "supporting"
+      }
+    ],
+    "migration_status": "machine_translated",
+    "category": "family"
+  },
+  "dua_before_sleeping": {
+    "name": "ঘুমানোর আগের দোয়া",
+    "translation": "হে আল্লাহ! আপনার নামে আমি মরি ও বাঁচি।",
+    "reference": "সহিহ বুখারি ৬৩২৪",
+    "reference_display": "সহিহ বুখারি ৬৩২৪",
+    "sources": [
+      {
+        "type": "hadith",
+        "id": "bukhari:6324",
+        "role": "primary"
+      }
+    ],
+    "migration_status": "ok",
+    "category": "daily"
+  },
+  "dua_between_the_two_prostrations": {
+    "name": "দুই সিজদার মাঝের দোয়া",
+    "translation": "হে আমার রব! আমাকে ক্ষমা করুন; হে আমার রব! আমাকে ক্ষমা করুন।",
+    "reference": "সুনান আবু দাউদ ৮৭৪",
+    "reference_display": "সুনান আবু দাউদ ৮৭৪",
+    "sources": [
+      {
+        "type": "hadith",
+        "id": "abudawud:874",
+        "role": "primary"
+      }
+    ],
+    "migration_status": "ok",
+    "category": "prayer"
+  },
+  "dua_breaking_the_fast": {
+    "name": "ইফতারের দোয়া",
+    "translation": "পিপাসা দূর হয়েছে, শিরাগুলো সিক্ত হয়েছে এবং আল্লাহ চাইলে প্রতিদান নিশ্চিত হয়েছে।",
+    "reference": "সুনান আবু দাউদ ২৩৫৭",
+    "reference_display": "সুনান আবু দাউদ ২৩৫৭",
+    "sources": [
+      {
+        "type": "hadith",
+        "id": "abudawud:2357",
+        "role": "primary"
+      }
+    ],
+    "migration_status": "ok",
+    "category": "fasting",
+    "transliteration": "Dhahaba adh-dhama'u wabtallatil-'urooqu wa thabata al-ajru in sha Allah."
+  },
+  "dua_condolence": {
+    "name": "সান্ত্বনার বাণী",
+    "translation": "আল্লাহ যা নিয়েছেন তা তাঁরই, আর যা দিয়েছেন তাও তাঁরই; আর তাঁর কাছে সবকিছুর একটি নির্ধারিত সময় আছে। অতএব ধৈর্য ধরো এবং আল্লাহর কাছ থেকে সওয়াবের আশা করো।",
+    "reference": "Sahih al-Bukhari 1284; Sahih Muslim 923",
+    "reference_display": "Sahih al-Bukhari 1284; Sahih Muslim 923",
+    "sources": [
+      {
+        "type": "hadith",
+        "id": "bukhari:1284",
+        "role": "primary"
+      },
+      {
+        "type": "hadith",
+        "id": "muslim:923",
+        "role": "supporting"
+      }
+    ],
+    "migration_status": "machine_translated",
+    "category": "funeral"
+  },
+  "dua_contentment_with_allah_islam_and_muhammad": {
+    "name": "আল্লাহ, ইসলাম ও মুহাম্মাদ (সা.)-এর প্রতি সন্তুষ্টি",
+    "translation": "আমি রব হিসেবে আল্লাহকে, দ্বীন হিসেবে ইসলামকে এবং নবী হিসেবে মুহাম্মাদ (সা.)-কে পেয়ে সন্তুষ্ট।",
+    "reference": "Sunan Abi Dawud 5072; Jami at-Tirmidhi 3389",
+    "reference_display": "Sunan Abi Dawud 5072; Jami at-Tirmidhi 3389",
+    "sources": [
+      {
+        "type": "hadith",
+        "id": "abudawud:5072",
+        "role": "primary"
+      },
+      {
+        "type": "hadith",
+        "id": "tirmidhi:3389",
+        "role": "supporting"
+      }
+    ],
+    "migration_status": "machine_translated",
+    "category": "faith"
+  },
+  "dua_creation_and_protection_from_fire": {
+    "name": "সৃষ্টি নিয়ে চিন্তা ও আগুন থেকে রক্ষার দোয়া",
+    "translation": "হে আমাদের রব, আপনি এসব অনর্থক সৃষ্টি করেননি। আপনি পবিত্র; অতএব আমাদেরকে আগুনের শাস্তি থেকে রক্ষা করুন।",
+    "reference": "Quran 3:191",
+    "reference_display": "Quran 3:191",
+    "sources": [
+      {
+        "type": "quran",
+        "surah": 3,
+        "ayah": 191,
+        "role": "primary"
+      }
+    ],
+    "migration_status": "machine_translated",
+    "category": "reflection"
+  },
+  "dua_debt_sufficiency": {
+    "name": "হালাল রিজিকে স্বয়ংসম্পূর্ণতা ও ঋণমুক্তির দোয়া",
+    "translation": "হে আল্লাহ, আপনি যা হারাম করেছেন তার পরিবর্তে যা হালাল করেছেন তা দিয়েই আমার জন্য যথেষ্ট করে দিন এবং আপনার অনুগ্রহে আপনি ছাড়া অন্য সবার থেকে আমাকে অমুখাপেক্ষী করে দিন।",
+    "reference": "Jami at-Tirmidhi 3563",
+    "reference_display": "Jami at-Tirmidhi 3563",
+    "sources": [
+      {
+        "type": "hadith",
+        "id": "tirmidhi:3563",
+        "role": "primary"
+      }
+    ],
+    "migration_status": "machine_translated",
+    "category": "provision"
+  },
+  "dua_difficult_matter": {
+    "name": "কঠিন সময়ের দোয়া",
+    "translation": "হে আল্লাহ! আপনি যা সহজ করেন তা ছাড়া কোনো কিছু সহজ নয়; আপনি চাইলে দুঃখ-কষ্টকেও সহজ করে দেন।",
+    "reference": "সহিহ ইবনে হিব্বান ৯৭৪; আলবানি সহিহ বলেছেন",
+    "reference_display": "সহিহ ইবনে হিব্বান ৯৭৪; আলবানি সহিহ বলেছেন",
+    "sources": [
+      {
+        "type": "external",
+        "display": "সহিহ ইবনে হিব্বান 974",
+        "role": "primary"
+      }
+    ],
+    "migration_status": "partial",
+    "category": "distress"
+  },
+  "dua_do_not_leave_me_to_myself": {
+    "name": "নিজের উপর ছেড়ে না দেওয়ার দোয়া",
+    "translation": "হে চিরঞ্জীব, হে স্বয়ংসম্পূর্ণ! আপনার রহমতের মাধ্যমে সাহায্য চাই। আমার সমস্ত কাজ সংশোধন করুন এবং পলক পরিমাণও আমাকে আমার নিজের কাছে ছেড়ে দেবেন না।",
+    "reference": "আল-মুস্তাদরাক লিল হাকিম ১/৫৪৫; আলবানি সহিহ বলেছেন",
+    "reference_display": "আল-মুস্তাদরাক লিল হাকিম ১/৫৪৫; আলবানি সহিহ বলেছেন",
+    "sources": [
+      {
+        "type": "external",
+        "display": "আল-মুস্তাদরাক লিল হাকিম 545",
+        "role": "primary"
+      }
+    ],
+    "migration_status": "partial",
+    "category": "guidance"
+  },
+  "dua_dua_of_adam_and_hawwa": {
+    "name": "আদম (আ.) ও হাওয়া (আ.)-এর দোয়া",
+    "translation": "হে আমাদের রব, আমরা নিজেদের উপর জুলুম করেছি। যদি আপনি আমাদের ক্ষমা না করেন এবং আমাদের প্রতি দয়া না করেন, তবে অবশ্যই আমরা ক্ষতিগ্রস্তদের অন্তর্ভুক্ত হব।",
+    "reference": "Quran 7:23",
+    "reference_display": "Quran 7:23",
+    "sources": [
+      {
+        "type": "quran",
+        "surah": 7,
+        "ayah": 23,
+        "role": "primary"
+      }
+    ],
+    "migration_status": "machine_translated",
+    "category": "forgiveness"
+  },
+  "dua_dua_of_ayyub_in_illness": {
+    "name": "অসুস্থতায় আইয়ুব (আ.)-এর দোয়া",
+    "translation": "আমি কষ্টে আক্রান্ত হয়েছি, আর আপনি দয়ালুদের মধ্যে সর্বশ্রেষ্ঠ দয়ালু।",
+    "reference": "Quran 21:83",
+    "reference_display": "Quran 21:83",
+    "sources": [
+      {
+        "type": "quran",
+        "surah": 21,
+        "ayah": 83,
+        "role": "primary"
+      }
+    ],
+    "migration_status": "machine_translated",
+    "category": "healing"
+  },
+  "dua_dua_of_ibrahim_for_a_secure_city": {
+    "name": "নিরাপদ শহরের জন্য ইবরাহিম (আ.)-এর দোয়া",
+    "translation": "হে আমার রব, এই শহরকে নিরাপদ করুন এবং আমাকে ও আমার সন্তানদেরকে মূর্তিপূজা থেকে দূরে রাখুন।",
+    "reference": "Quran 14:35",
+    "reference_display": "Quran 14:35",
+    "sources": [
+      {
+        "type": "quran",
+        "surah": 14,
+        "ayah": 35,
+        "role": "primary"
+      }
+    ],
+    "migration_status": "machine_translated",
+    "category": "protection"
+  },
+  "dua_dua_of_ibrahim_for_prayer": {
+    "name": "নামাজের জন্য ইবরাহিম (আ.)-এর দোয়া",
+    "translation": "হে আমার রব, আমাকে নামাজ কায়েমকারী করুন এবং আমার বংশধরদের মধ্য থেকেও। হে আমাদের রব, আমার দোয়া কবুল করুন।",
+    "reference": "Quran 14:40",
+    "reference_display": "Quran 14:40",
+    "sources": [
+      {
+        "type": "quran",
+        "surah": 14,
+        "ayah": 40,
+        "role": "primary"
+      }
+    ],
+    "migration_status": "machine_translated",
+    "category": "family"
+  },
+  "dua_dua_of_ibrahim_for_wisdom": {
+    "name": "প্রজ্ঞার জন্য ইবরাহিম (আ.)-এর দোয়া",
+    "translation": "হে আমার রব, আমাকে প্রজ্ঞা দান করুন এবং নেককারদের সঙ্গে আমাকে মিলিত করুন।",
+    "reference": "Quran 26:83",
+    "reference_display": "Quran 26:83",
+    "sources": [
+      {
+        "type": "quran",
+        "surah": 26,
+        "ayah": 83,
+        "role": "primary"
+      }
+    ],
+    "migration_status": "machine_translated",
+    "category": "guidance"
+  },
+  "dua_dua_of_musa_for_ease_and_eloquence": {
+    "name": "সহজতা ও বাকপটুতার জন্য মূসা (আ.)-এর দোয়া",
+    "translation": "হে আমার রব, আমার বক্ষ প্রশস্ত করে দিন, আমার কাজ সহজ করে দিন এবং আমার জিহ্বার জড়তা দূর করে দিন, যাতে তারা আমার কথা বুঝতে পারে।",
+    "reference": "Quran 20:25-28",
+    "reference_display": "Quran 20:25-28",
+    "sources": [
+      {
+        "type": "quran",
+        "surah": 20,
+        "ayah": 25,
+        "role": "primary"
+      }
+    ],
+    "migration_status": "machine_translated",
+    "category": "guidance"
+  },
+  "dua_dua_of_musa_for_help": {
+    "name": "সাহায্যের জন্য মূসা (আ.)-এর দোয়া",
+    "translation": "হে আমার রব, আপনি আমার প্রতি যে কল্যাণই নাজিল করবেন, আমি অবশ্যই তার মুখাপেক্ষী।",
+    "reference": "Quran 28:24",
+    "reference_display": "Quran 28:24",
+    "sources": [
+      {
+        "type": "quran",
+        "surah": 28,
+        "ayah": 24,
+        "role": "primary"
+      }
+    ],
+    "migration_status": "machine_translated",
+    "category": "need"
+  },
+  "dua_dua_of_nuh_for_believers": {
+    "name": "মুমিনদের জন্য নূহ (আ.)-এর দোয়া",
+    "translation": "হে আমার রব, আমাকে, আমার পিতামাতাকে, মুমিন অবস্থায় যে আমার ঘরে প্রবেশ করে তাকে এবং সব মুমিন নারী-পুরুষকে ক্ষমা করুন।",
+    "reference": "Quran 71:28",
+    "reference_display": "Quran 71:28",
+    "sources": [
+      {
+        "type": "quran",
+        "surah": 71,
+        "ayah": 28,
+        "role": "primary"
+      }
+    ],
+    "migration_status": "machine_translated",
+    "category": "forgiveness"
+  },
+  "dua_dua_of_nuh_for_forgiveness": {
+    "name": "ক্ষমা প্রার্থনায় নূহ (আ.)-এর দোয়া",
+    "translation": "হে আমার রব, যে বিষয়ে আমার কোনো জ্ঞান নেই, তা আপনার কাছে চাওয়া থেকে আমি আপনার আশ্রয় চাই। আপনি যদি আমাকে ক্ষমা না করেন এবং আমার প্রতি দয়া না করেন, তবে আমি ক্ষতিগ্রস্তদের অন্তর্ভুক্ত হব।",
+    "reference": "Quran 11:47",
+    "reference_display": "Quran 11:47",
+    "sources": [
+      {
+        "type": "quran",
+        "surah": 11,
+        "ayah": 47,
+        "role": "primary"
+      }
+    ],
+    "migration_status": "machine_translated",
+    "category": "forgiveness"
+  },
+  "dua_dua_of_sulayman_for_gratitude": {
+    "name": "কৃতজ্ঞতার জন্য সুলাইমান (আ.)-এর দোয়া",
+    "translation": "হে আমার রব, আমাকে ও আমার পিতামাতাকে আপনি যে নিয়ামত দিয়েছেন তার শুকরিয়া আদায় করার এবং আপনি যে নেক আমলে সন্তুষ্ট হন তা করার তাওফিক দিন।",
+    "reference": "Quran 27:19",
+    "reference_display": "Quran 27:19",
+    "sources": [
+      {
+        "type": "quran",
+        "surah": 27,
+        "ayah": 19,
+        "role": "primary"
+      }
+    ],
+    "migration_status": "machine_translated",
+    "category": "gratitude"
+  },
+  "dua_dua_of_the_young_believers": {
+    "name": "যুবক মুমিনদের দোয়া",
+    "translation": "হে আমাদের রব, আপনার পক্ষ থেকে আমাদেরকে রহমত দান করুন এবং আমাদের বিষয়ে সঠিক পথের ব্যবস্থা করে দিন।",
+    "reference": "Quran 18:10",
+    "reference_display": "Quran 18:10",
+    "sources": [
+      {
+        "type": "quran",
+        "surah": 18,
+        "ayah": 10,
+        "role": "primary"
+      }
+    ],
+    "migration_status": "machine_translated",
+    "category": "guidance"
+  },
+  "dua_dua_of_yunus_in_distress": {
+    "name": "ইউনুস (আ.)-এর দুঃসময়ের দোয়া",
+    "translation": "আপনি ছাড়া কোনো ইলাহ নেই, আপনি পবিত্র; নিশ্চয়ই আমি জালিমদের অন্তর্ভুক্ত ছিলাম।",
+    "reference": "আল-কুরআন ২১:৮৭",
+    "reference_display": "আল-কুরআন ২১:৮৭",
+    "sources": [
+      {
+        "type": "quran",
+        "surah": 21,
+        "ayah": 87,
+        "role": "primary"
+      }
+    ],
+    "migration_status": "ok",
+    "category": "distress"
+  },
+  "dua_dua_of_yusuf_for_a_muslim_death": {
+    "name": "মুসলিম অবস্থায় মৃত্যুর জন্য ইউসুফ (আ.)-এর দোয়া",
+    "translation": "হে আমার রব, আপনি আমাকে কর্তৃত্ব দান করেছেন এবং ঘটনাবলির ব্যাখ্যা শিখিয়েছেন। হে আসমান ও জমিনের স্রষ্টা, দুনিয়া ও আখিরাতে আপনিই আমার অভিভাবক। মুসলিম অবস্থায় আমার মৃত্যু দিন এবং নেককারদের সঙ্গে আমাকে মিলিত করুন।",
+    "reference": "Quran 12:101",
+    "reference_display": "Quran 12:101",
+    "sources": [
+      {
+        "type": "quran",
+        "surah": 12,
+        "ayah": 101,
+        "role": "primary"
+      }
+    ],
+    "migration_status": "machine_translated",
+    "category": "hereafter"
+  },
+  "dua_dua_of_zakariyya_for_an_heir": {
+    "name": "উত্তরাধিকারীর জন্য যাকারিয়া (আ.)-এর দোয়া",
+    "translation": "হে আমার রব, আমাকে একা রেখে দেবেন না, আর আপনিই উত্তম উত্তরাধিকারী।",
+    "reference": "Quran 21:89",
+    "reference_display": "Quran 21:89",
+    "sources": [
+      {
+        "type": "quran",
+        "surah": 21,
+        "ayah": 89,
+        "role": "primary"
+      }
+    ],
+    "migration_status": "machine_translated",
+    "category": "family"
+  },
+  "dua_during_strong_wind": {
+    "name": "প্রবল বাতাসের সময় দোয়া",
+    "translation": "হে আল্লাহ, আমি আপনার কাছে এর কল্যাণ, এর মধ্যে যে কল্যাণ আছে এবং যে কল্যাণের জন্য একে পাঠানো হয়েছে তা চাই। আর এর অকল্যাণ, এর মধ্যে যে অকল্যাণ আছে এবং যে অকল্যাণের জন্য একে পাঠানো হয়েছে, তা থেকে আমি আপনার আশ্রয় চাই।",
+    "reference": "Sahih Muslim 899",
+    "reference_display": "Sahih Muslim 899",
+    "sources": [
+      {
+        "type": "hadith",
+        "id": "muslim:899",
+        "role": "primary"
+      }
+    ],
+    "migration_status": "machine_translated",
+    "category": "weather"
+  },
+  "dua_entering_a_marketplace": {
+    "name": "বাজারে প্রবেশের দোয়া",
+    "translation": "এক আল্লাহ ছাড়া কোনো ইবাদতের যোগ্য নেই, তাঁর কোনো শরিক নেই। রাজত্ব তাঁর এবং প্রশংসা তাঁর। তিনি জীবন দান করেন এবং মৃত্যু ঘটান। তিনি চিরঞ্জীব, তিনি মরেন না। কল্যাণ তাঁর হাতে এবং তিনি সবকিছুর উপর ক্ষমতাবান।",
+    "reference": "Jami at-Tirmidhi 3428",
+    "reference_display": "Jami at-Tirmidhi 3428",
+    "sources": [
+      {
+        "type": "hadith",
+        "id": "tirmidhi:3428",
+        "role": "primary"
+      }
+    ],
+    "migration_status": "machine_translated",
+    "category": "daily"
+  },
+  "dua_entering_home": {
+    "name": "ঘরে প্রবেশের দোয়া",
+    "translation": "আল্লাহর নামে আমরা প্রবেশ করলাম, আল্লাহর নামে বের হলাম, এবং আমাদের রবের উপরই ভরসা করলাম।",
+    "reference": "সুনান আবু দাউদ ৫০৯৬",
+    "reference_display": "সুনান আবু দাউদ ৫০৯৬",
+    "sources": [
+      {
+        "type": "hadith",
+        "id": "abudawud:5096",
+        "role": "primary"
+      }
+    ],
+    "migration_status": "ok",
+    "category": "daily"
+  },
+  "dua_entering_the_mosque": {
+    "name": "মসজিদে প্রবেশের দোয়া",
+    "translation": "হে আল্লাহ! আমার জন্য আপনার রহমতের দরজাগুলো খুলে দিন।",
+    "reference": "সহিহ মুসলিম ৭১৩",
+    "reference_display": "সহিহ মুসলিম ৭১৩",
+    "sources": [
+      {
+        "type": "hadith",
+        "id": "muslim:713",
+        "role": "primary"
+      }
+    ],
+    "migration_status": "ok",
+    "category": "prayer"
+  },
+  "dua_expiation_of_a_gathering": {
+    "name": "মজলিসের কাফফারার দোয়া",
+    "translation": "হে আল্লাহ, আপনি পবিত্র এবং সমস্ত প্রশংসা আপনার। আমি সাক্ষ্য দিচ্ছি যে আপনি ছাড়া ইবাদতের যোগ্য কেউ নেই। আমি আপনার কাছে ক্ষমা চাই এবং আপনার কাছে তাওবা করি।",
+    "reference": "Sunan Abi Dawud 4859; Jami at-Tirmidhi 3433",
+    "reference_display": "Sunan Abi Dawud 4859; Jami at-Tirmidhi 3433",
+    "sources": [
+      {
+        "type": "hadith",
+        "id": "abudawud:4859",
+        "role": "primary"
+      },
+      {
+        "type": "hadith",
+        "id": "tirmidhi:3433",
+        "role": "supporting"
+      }
+    ],
+    "migration_status": "machine_translated",
+    "category": "forgiveness"
+  },
+  "dua_for_beneficial_knowledge_and_accepted_deeds": {
+    "name": "উপকারী জ্ঞান ও পবিত্র রিজিকের দোয়া",
+    "translation": "হে আল্লাহ! আমি আপনার কাছে উপকারী জ্ঞান, পবিত্র রিজিক এবং কবুলকৃত আমল প্রার্থনা করি।",
+    "reference": "সুনান ইবনে মাজাহ ৯২৫",
+    "reference_display": "সুনান ইবনে মাজাহ ৯২৫",
+    "sources": [
+      {
+        "type": "hadith",
+        "id": "ibnmajah:925",
+        "role": "primary"
+      }
+    ],
+    "migration_status": "ok",
+    "category": "knowledge"
+  },
+  "dua_for_forgiveness_mercy_guidance_health_and_provision": {
+    "name": "ক্ষমা, রহমত, হিদায়াত, সুস্থতা ও রিজিকের দোয়া",
+    "translation": "হে আল্লাহ, আমাকে ক্ষমা করুন, আমার প্রতি দয়া করুন, আমাকে হিদায়াত দিন, আমাকে নিরাপত্তা ও সুস্থতা দান করুন এবং আমাকে রিজিক দিন।",
+    "reference": "Sahih Muslim 2697",
+    "reference_display": "Sahih Muslim 2697",
+    "sources": [
+      {
+        "type": "hadith",
+        "id": "muslim:2697",
+        "role": "primary"
+      }
+    ],
+    "migration_status": "machine_translated",
+    "category": "general"
+  },
+  "dua_for_guidance_piety_chastity_and_sufficiency": {
+    "name": "হিদায়াত, তাকওয়া, চারিত্রিক পবিত্রতা ও অভাবমুক্তির দোয়া",
+    "translation": "হে আল্লাহ, আমি আপনার কাছে হিদায়াত, তাকওয়া, চারিত্রিক পবিত্রতা ও অভাবমুক্তি চাই।",
+    "reference": "Sahih Muslim 2721",
+    "reference_display": "Sahih Muslim 2721",
+    "sources": [
+      {
+        "type": "hadith",
+        "id": "muslim:2721",
+        "role": "primary"
+      }
+    ],
+    "migration_status": "machine_translated",
+    "category": "guidance"
+  },
+  "dua_for_healing": {
+    "name": "شفার দোয়া",
+    "translation": "হে আল্লাহ! মানুষের রব! কষ্ট দূর করুন এবং শifa দিন। আপনিই শিফা দানকারী, আপনার শিফা ছাড়া কোনো শিফা নেই; এমন শিফা যা কোনো রোগকে অবশিষ্ট রাখে না।",
+    "reference": "সহিহ বুখারি ৫৭৪৩; সহিহ মুসলিম ২১৯১",
+    "reference_display": "সহিহ বুখারি ৫৭৪৩; সহিহ মুসলিম ২১৯১",
+    "sources": [
+      {
+        "type": "hadith",
+        "id": "bukhari:5743",
+        "role": "primary"
+      },
+      {
+        "type": "hadith",
+        "id": "muslim:2191",
+        "role": "supporting"
+      }
+    ],
+    "migration_status": "ok",
+    "category": "healing"
+  },
+  "dua_for_paradise_and_protection_from_fire": {
+    "name": "জান্নাত লাভ ও আগুন থেকে রক্ষার দোয়া",
+    "translation": "হে আল্লাহ, আমি আপনার কাছে জান্নাত চাই এবং জাহান্নামের আগুন থেকে আপনার আশ্রয় চাই।",
+    "reference": "Sunan Abi Dawud 792; Sunan Ibn Majah 910",
+    "reference_display": "Sunan Abi Dawud 792; Sunan Ibn Majah 910",
+    "sources": [
+      {
+        "type": "hadith",
+        "id": "abudawud:792",
+        "role": "primary"
+      },
+      {
+        "type": "hadith",
+        "id": "ibnmajah:910",
+        "role": "supporting"
+      }
+    ],
+    "migration_status": "machine_translated",
+    "category": "hereafter"
+  },
+  "dua_for_protection_from_harm": {
+    "name": "সকল অনিষ্ট থেকে সুরক্ষার দোয়া",
+    "translation": "আমি আল্লাহর পূর্ণ কলেমাসমূহের মাধ্যমে তিনি যা সৃষ্টি করেছেন তার সকল অনিষ্ট থেকে আশ্রয় চাই।",
+    "reference": "সহিহ মুসলিম ২৭০৮",
+    "reference_display": "সহিহ মুসলিম ২৭০৮",
+    "sources": [
+      {
+        "type": "hadith",
+        "id": "muslim:2708",
+        "role": "primary"
+      }
+    ],
+    "migration_status": "ok",
+    "category": "protection"
+  },
+  "dua_for_rain": {
+    "name": "বৃষ্টির দোয়া",
+    "translation": "হে আল্লাহ, একে উপকারী বৃষ্টি বানিয়ে দিন।",
+    "reference": "Sahih al-Bukhari 1032",
+    "reference_display": "Sahih al-Bukhari 1032",
+    "sources": [
+      {
+        "type": "hadith",
+        "id": "bukhari:1032",
+        "role": "primary"
+      }
+    ],
+    "migration_status": "machine_translated",
+    "category": "weather"
+  },
+  "dua_for_righteous_child": {
+    "name": "নেক সন্তানের জন্য দোয়া",
+    "translation": "হে আমার রব, আমাকে নেককারদের মধ্য থেকে একটি সন্তান দান করুন।",
+    "reference": "Quran 37:100",
+    "reference_display": "Quran 37:100",
+    "sources": [
+      {
+        "type": "quran",
+        "surah": 37,
+        "ayah": 100,
+        "role": "primary"
+      }
+    ],
+    "migration_status": "machine_translated",
+    "category": "family"
+  },
+  "dua_for_well_being_in_both_worlds": {
+    "name": "দুনিয়া ও আখিরাতের নিরাপত্তার দোয়া",
+    "translation": "হে আল্লাহ! আমি আপনার কাছে দুনিয়া ও আখিরাতে ক্ষমা ও নিরাপত্তা প্রার্থনা করি।",
+    "reference": "সুনান ইবনে মাজাহ ৩৮৭১; সুনান আবু দাউদ ৫০৭৪",
+    "reference_display": "সুনান ইবনে মাজাহ ৩৮৭১; সুনান আবু দাউদ ৫০৭৪",
+    "sources": [
+      {
+        "type": "hadith",
+        "id": "ibnmajah:3871",
+        "role": "primary"
+      },
+      {
+        "type": "hadith",
+        "id": "abudawud:5074",
+        "role": "supporting"
+      }
+    ],
+    "migration_status": "ok",
+    "category": "protection"
+  },
+  "dua_forgiveness_and_a_righteous_death": {
+    "name": "ক্ষমা ও নেককারদের সঙ্গে মৃত্যুর দোয়া",
+    "translation": "হে আমাদের রব, আমাদের গুনাহ ক্ষমা করুন, আমাদের মন্দ কাজগুলো মুছে দিন এবং নেককারদের সঙ্গে আমাদের মৃত্যু দিন।",
+    "reference": "Quran 3:193",
+    "reference_display": "Quran 3:193",
+    "sources": [
+      {
+        "type": "quran",
+        "surah": 3,
+        "ayah": 193,
+        "role": "primary"
+      }
+    ],
+    "migration_status": "machine_translated",
+    "category": "forgiveness"
+  },
+  "dua_forgiveness_and_mercy": {
+    "name": "ক্ষমা ও রহমতের দোয়া",
+    "translation": "হে আমার রব! ক্ষমা করুন এবং দয়া করুন; আপনিই সর্বোত্তম দয়ালু।",
+    "reference": "আল-কুরআন ২৩:১১৮",
+    "reference_display": "আল-কুরআন ২৩:১১৮",
+    "sources": [
+      {
+        "type": "quran",
+        "surah": 23,
+        "ayah": 118,
+        "role": "primary"
+      }
+    ],
+    "migration_status": "ok",
+    "category": "forgiveness"
+  },
+  "dua_forgiveness_and_protection_from_fire": {
+    "name": "ক্ষমা ও জাহান্নামের আগুন থেকে রক্ষার দোয়া",
+    "translation": "হে আমাদের রব, আমরা ঈমান এনেছি; অতএব আমাদের গুনাহ ক্ষমা করুন এবং আমাদেরকে আগুনের শাস্তি থেকে রক্ষা করুন।",
+    "reference": "Quran 3:16",
+    "reference_display": "Quran 3:16",
+    "sources": [
+      {
+        "type": "quran",
+        "surah": 3,
+        "ayah": 16,
+        "role": "primary"
+      }
+    ],
+    "migration_status": "machine_translated",
+    "category": "forgiveness"
+  },
+  "dua_forgiveness_and_steadfastness": {
+    "name": "ক্ষমা ও অবিচলতার দোয়া",
+    "translation": "হে আমাদের রব, আমাদের গুনাহ ও আমাদের কাজে সীমালঙ্ঘন ক্ষমা করুন, আমাদের পা সুদৃঢ় রাখুন এবং কাফির সম্প্রদায়ের বিরুদ্ধে আমাদেরকে বিজয় দান করুন।",
+    "reference": "Quran 3:147",
+    "reference_display": "Quran 3:147",
+    "sources": [
+      {
+        "type": "quran",
+        "surah": 3,
+        "ayah": 147,
+        "role": "primary"
+      }
+    ],
+    "migration_status": "machine_translated",
+    "category": "forgiveness"
+  },
+  "dua_forgiveness_for_parents_and_believers": {
+    "name": "পিতামাতা ও মুমিনদের জন্য ক্ষমা প্রার্থনা",
+    "translation": "হে আমাদের রব, যেদিন হিসাব প্রতিষ্ঠিত হবে, সেদিন আমাকে, আমার পিতামাতাকে এবং মুমিনদের ক্ষমা করুন।",
+    "reference": "Quran 14:41",
+    "reference_display": "Quran 14:41",
+    "sources": [
+      {
+        "type": "quran",
+        "surah": 14,
+        "ayah": 41,
+        "role": "primary"
+      }
+    ],
+    "migration_status": "machine_translated",
+    "category": "forgiveness"
+  },
+  "dua_funeral_deceased": {
+    "name": "মৃত ব্যক্তির জন্য দোয়া",
+    "translation": "হে আল্লাহ, তাকে ক্ষমা করুন, তার প্রতি দয়া করুন, তাকে নিরাপত্তা দিন এবং তাকে মার্জনা করুন। তার আপ্যায়নকে সম্মানজনক করুন, তার প্রবেশস্থল প্রশস্ত করুন, তাকে পানি, বরফ ও শিলা দিয়ে ধুয়ে দিন এবং সাদা কাপড় যেমন ময়লা থেকে পরিষ্কার করা হয়, তেমনি তাকে গুনাহ থেকে পরিষ্কার করুন।",
+    "reference": "Sahih Muslim 963",
+    "reference_display": "Sahih Muslim 963",
+    "sources": [
+      {
+        "type": "hadith",
+        "id": "muslim:963",
+        "role": "primary"
+      }
+    ],
+    "migration_status": "machine_translated",
+    "category": "funeral"
+  },
+  "dua_good_character": {
+    "name": "উত্তম চরিত্রের জন্য দোয়া",
+    "translation": "হে আল্লাহ, আমাকে সর্বোত্তম চরিত্রের পথ দেখান, কারণ আপনি ছাড়া কেউ সে পথ দেখাতে পারে না; আর আমার থেকে মন্দ চরিত্র দূর করে দিন, কারণ আপনি ছাড়া কেউ তা দূর করতে পারে না।",
+    "reference": "Sahih Muslim 771",
+    "reference_display": "Sahih Muslim 771",
+    "sources": [
+      {
+        "type": "hadith",
+        "id": "muslim:771",
+        "role": "primary"
+      }
+    ],
+    "migration_status": "machine_translated",
+    "category": "guidance"
+  },
+  "dua_good_in_this_world_and_the_hereafter": {
+    "name": "দুনিয়া ও আখিরাতের কল্যাণের দোয়া",
+    "translation": "হে আমাদের রব! আমাদের দুনিয়াতে কল্যাণ দিন, আখিরাতেও কল্যাণ দিন এবং জাহান্নামের আজাব থেকে রক্ষা করুন।",
+    "reference": "আল-কুরআন ২:২০১",
+    "reference_display": "আল-কুরআন ২:২০১",
+    "sources": [
+      {
+        "type": "quran",
+        "surah": 2,
+        "ayah": 201,
+        "role": "primary"
+      }
+    ],
+    "migration_status": "ok",
+    "category": "general"
+  },
+  "dua_guidance_to_the_straight_path": {
+    "name": "সিরাতুল মুস্তাকিমের দোয়া",
+    "translation": "আমাদেরকে সরল পথ দেখান।",
+    "reference": "আল-কুরআন ১:৬",
+    "reference_display": "আল-কুরআন ১:৬",
+    "sources": [
+      {
+        "type": "quran",
+        "surah": 1,
+        "ayah": 6,
+        "role": "primary"
+      }
+    ],
+    "migration_status": "ok",
+    "category": "guidance"
+  },
+  "dua_help_me_worship_you_well": {
+    "name": "সুন্দরভাবে আপনার ইবাদত করতে আমাকে সাহায্য করুন",
+    "translation": "হে আল্লাহ, আপনাকে স্মরণ করতে, আপনার শুকরিয়া আদায় করতে এবং সুন্দরভাবে আপনার ইবাদত করতে আমাকে সাহায্য করুন।",
+    "reference": "Sunan Abi Dawud 1522; Sunan an-Nasai 1303",
+    "reference_display": "Sunan Abi Dawud 1522; Sunan an-Nasai 1303",
+    "sources": [
+      {
+        "type": "hadith",
+        "id": "abudawud:1522",
+        "role": "primary"
+      },
+      {
+        "type": "hadith",
+        "id": "nasai:1303",
+        "role": "supporting"
+      }
+    ],
+    "migration_status": "machine_translated",
+    "category": "worship"
+  },
+  "dua_increase_me_in_knowledge": {
+    "name": "জ্ঞান বৃদ্ধির দোয়া",
+    "translation": "হে আমার রব! আমার জ্ঞান বাড়িয়ে দিন।",
+    "reference": "আল-কুরআন ২০:১১৪",
+    "reference_display": "আল-কুরআন ২০:১১৪",
+    "sources": [
+      {
+        "type": "quran",
+        "surah": 20,
+        "ayah": 114,
+        "role": "primary"
+      }
+    ],
+    "migration_status": "ok",
+    "category": "knowledge"
+  },
+  "dua_istikhara": {
+    "name": "ইস্তিখারার দোয়া",
+    "translation": "হে আল্লাহ! আমি আপনার জ্ঞানের মাধ্যমে আপনার কাছে কল্যাণ প্রার্থনা করি, আপনার কুদরতের মাধ্যমে শক্তি প্রার্থনা করি এবং আপনার মহান অনুগ্রহ থেকে প্রার্থনা করি। নিশ্চয়ই আপনি সামর্থ্য রাখেন, আমি রাখি না; আপনি জানেন, আমি জানি না; আপনি গায়েবের জ্ঞানী। হে আল্লাহ! যদি আপনি জানেন যে এই কাজটি আমার দ্বীন, জীবনযাত্রা ও পরিণতির জন্য কল্যাণকর, তবে তা আমার জন্য নির্ধারণ করুন, সহজ করুন এবং তাতে বরকত দিন। আর যদি আপনি জানেন যে এটি আমার দ্বীন, জীবনযাত্রা ও পরিণতির জন্য অকল্যাণকর, তবে তা আমার থেকে এবং আমাকে তা থেকে দূরে রাখুন; যেখানেই কল্যাণ থাকুক আমার জন্য তা নির্ধারণ করুন এবং তাতে আমাকে সন্তুষ্ট করুন।",
+    "reference": "সহিহ বুখারি ৬৩৮২",
+    "reference_display": "সহিহ বুখারি ৬৩৮২",
+    "sources": [
+      {
+        "type": "hadith",
+        "id": "bukhari:6382",
+        "role": "primary"
+      }
+    ],
+    "migration_status": "ok",
+    "category": "guidance"
+  },
+  "dua_laylatul_qadr": {
+    "name": "লাইলাতুল কদরের দোয়া",
+    "translation": "হে আল্লাহ! আপনি ক্ষমাশীল, ক্ষমা করতে ভালোবাসেন, তাই আমাকে ক্ষমা করুন।",
+    "reference": "জামি আত-তিরমিজি ৩৫১৩; সুনান ইবনে মাজাহ ৩৮৫০",
+    "reference_display": "জামি আত-তিরমিজি ৩৫১৩; সুনান ইবনে মাজাহ ৩৮৫০",
+    "sources": [
+      {
+        "type": "hadith",
+        "id": "tirmidhi:3513",
+        "role": "primary"
+      },
+      {
+        "type": "hadith",
+        "id": "ibnmajah:3850",
+        "role": "supporting"
+      }
+    ],
+    "migration_status": "ok",
+    "category": "forgiveness"
+  },
+  "dua_leaving_the_home": {
+    "name": "ঘর থেকে বের হওয়ার দোয়া",
+    "translation": "আল্লাহর নামে; আমি আল্লাহর উপর ভরসা করলাম। আল্লাহর সাহায্য ছাড়া কোনো শক্তি ও সামর্থ্য নেই।",
+    "reference": "সুনান আবু দাউদ ৫০৯৫; জামি আত-তিরমিজি ৩৪২৬",
+    "reference_display": "সুনান আবু দাউদ ৫০৯৫; জামি আত-তিরমিজি ৩৪২৬",
+    "sources": [
+      {
+        "type": "hadith",
+        "id": "abudawud:5095",
+        "role": "primary"
+      },
+      {
+        "type": "hadith",
+        "id": "tirmidhi:3426",
+        "role": "supporting"
+      }
+    ],
+    "migration_status": "ok",
+    "category": "protection"
+  },
+  "dua_leaving_the_mosque": {
+    "name": "মসজিদ থেকে বের হওয়ার দোয়া",
+    "translation": "হে আল্লাহ! আমি আপনার অনুগ্রহ প্রার্থনা করি।",
+    "reference": "সহিহ মুসলিম ৭১৩",
+    "reference_display": "সহিহ মুসলিম ৭১৩",
+    "sources": [
+      {
+        "type": "hadith",
+        "id": "muslim:713",
+        "role": "primary"
+      }
+    ],
+    "migration_status": "ok",
+    "category": "prayer"
+  },
+  "dua_light": {
+    "name": "নূরের জন্য দোয়া",
+    "translation": "হে আল্লাহ, আমার অন্তরে নূর দিন, আমার দৃষ্টিতে নূর দিন, আমার শ্রবণে নূর দিন; আমার ডানে ও বামে, আমার উপরে ও নিচে, আমার সামনে ও পেছনে নূর দিন এবং আমাকে নূর দান করুন।",
+    "reference": "Sahih al-Bukhari 6316; Sahih Muslim 763",
+    "reference_display": "Sahih al-Bukhari 6316; Sahih Muslim 763",
+    "sources": [
+      {
+        "type": "hadith",
+        "id": "bukhari:6316",
+        "role": "primary"
+      },
+      {
+        "type": "hadith",
+        "id": "muslim:763",
+        "role": "supporting"
+      }
+    ],
+    "migration_status": "machine_translated",
+    "category": "guidance"
+  },
+  "dua_light_and_forgiveness": {
+    "name": "নূর ও ক্ষমার দোয়া",
+    "translation": "হে আমাদের রব, আমাদের জন্য আমাদের নূরকে পূর্ণ করে দিন এবং আমাদের ক্ষমা করুন। নিশ্চয়ই আপনি সবকিছুর উপর ক্ষমতাবান।",
+    "reference": "Quran 66:8",
+    "reference_display": "Quran 66:8",
+    "sources": [
+      {
+        "type": "quran",
+        "surah": 66,
+        "ayah": 8,
+        "role": "primary"
+      }
+    ],
+    "migration_status": "machine_translated",
+    "category": "hereafter"
+  },
+  "dua_mercy_for_parents": {
+    "name": "পিতা-মাতার জন্য দোয়া",
+    "translation": "হে আমার রব! তাদের প্রতি দয়া করুন, যেমন তারা শৈশবে আমাকে লালন-পালন করেছেন।",
+    "reference": "আল-কুরআন ১৭:২৪",
+    "reference_display": "আল-কুরআন ১৭:২৪",
+    "sources": [
+      {
+        "type": "quran",
+        "surah": 17,
+        "ayah": 24,
+        "role": "primary"
+      }
+    ],
+    "migration_status": "ok",
+    "category": "family"
+  },
+  "dua_morning": {
+    "name": "সকালের যিকর",
+    "translation": "আমরা সকালে প্রবেশ করলাম এবং সমস্ত রাজত্ব আল্লাহর। সমস্ত প্রশংসা আল্লাহর। আল্লাহ ছাড়া কোনো ইলাহ নেই, তিনি এক, তাঁর কোনো শরিক নেই।",
+    "reference": "সহিহ মুসলিম ২৭২৩",
+    "reference_display": "সহিহ মুসলিম ২৭২৩",
+    "sources": [
+      {
+        "type": "hadith",
+        "id": "muslim:2723",
+        "role": "primary"
+      }
+    ],
+    "migration_status": "ok",
+    "category": "morning_evening"
+  },
+  "dua_new_garment": {
+    "name": "নতুন পোশাক পরিধানের দোয়া",
+    "translation": "হে আল্লাহ, সমস্ত প্রশংসা আপনার। আপনিই আমাকে এটি পরিয়েছেন। আমি আপনার কাছে এর কল্যাণ এবং যে কল্যাণের জন্য এটি তৈরি করা হয়েছে তা চাই; আর এর অকল্যাণ এবং যে অকল্যাণের জন্য এটি তৈরি করা হয়েছে তা থেকে আপনার আশ্রয় চাই।",
+    "reference": "Sunan Abi Dawud 4020; Jami at-Tirmidhi 1767",
+    "reference_display": "Sunan Abi Dawud 4020; Jami at-Tirmidhi 1767",
+    "sources": [
+      {
+        "type": "hadith",
+        "id": "abudawud:4020",
+        "role": "primary"
+      },
+      {
+        "type": "hadith",
+        "id": "tirmidhi:1767",
+        "role": "supporting"
+      }
+    ],
+    "migration_status": "machine_translated",
+    "category": "daily"
+  },
+  "dua_no_burden_beyond_capacity": {
+    "name": "সামর্থ্যের বাইরে বোঝা না চাপানোর দোয়া",
+    "translation": "হে আমাদের রব, আমরা যদি ভুলে যাই বা ভুল করি, তবে আমাদেরকে পাকড়াও করবেন না। হে আমাদের রব, আমাদের পূর্ববর্তীদের উপর যেমন বোঝা চাপিয়েছিলেন, আমাদের উপর তেমন বোঝা চাপাবেন না। হে আমাদের রব, যা বহন করার সামর্থ্য আমাদের নেই, তা আমাদের উপর চাপাবেন না। আমাদেরকে মার্জনা করুন, আমাদেরকে ক্ষমা করুন এবং আমাদের প্রতি দয়া করুন।",
+    "reference": "Quran 2:286",
+    "reference_display": "Quran 2:286",
+    "sources": [
+      {
+        "type": "quran",
+        "surah": 2,
+        "ayah": 286,
+        "role": "primary"
+      }
+    ],
+    "migration_status": "machine_translated",
+    "category": "mercy"
+  },
+  "dua_opening_supplication_in_prayer": {
+    "name": "নামাজের সানা (শুরুর দোয়া)",
+    "translation": "হে আল্লাহ, আপনি যেমন পূর্ব ও পশ্চিমের মধ্যে দূরত্ব রেখেছেন, তেমনি আমার ও আমার গুনাহের মধ্যে দূরত্ব রাখুন। সাদা কাপড় যেমন ময়লা থেকে পরিষ্কার করা হয়, তেমনি আমাকে গুনাহ থেকে পরিষ্কার করুন এবং বরফ, পানি ও শিলা দিয়ে আমার গুনাহ ধুয়ে দিন।",
+    "reference": "Sahih al-Bukhari 744; Sahih Muslim 598",
+    "reference_display": "Sahih al-Bukhari 744; Sahih Muslim 598",
+    "sources": [
+      {
+        "type": "hadith",
+        "id": "bukhari:744",
+        "role": "primary"
+      },
+      {
+        "type": "hadith",
+        "id": "muslim:598",
+        "role": "supporting"
+      }
+    ],
+    "migration_status": "machine_translated",
+    "category": "prayer"
+  },
+  "dua_patience_and_a_muslim_death": {
+    "name": "ধৈর্য ও মুসলিম অবস্থায় মৃত্যুর দোয়া",
+    "translation": "হে আমাদের রব, আমাদের উপর ধৈর্য ঢেলে দিন এবং মুসলিম অবস্থায় আমাদের মৃত্যু দিন।",
+    "reference": "Quran 7:126",
+    "reference_display": "Quran 7:126",
+    "sources": [
+      {
+        "type": "quran",
+        "surah": 7,
+        "ayah": 126,
+        "role": "primary"
+      }
+    ],
+    "migration_status": "machine_translated",
+    "category": "steadfastness"
+  },
+  "dua_patience_and_firmness": {
+    "name": "ধৈর্য ও অবিচলতার দোয়া",
+    "translation": "হে আমাদের রব, আমাদের উপর ধৈর্য ঢেলে দিন, আমাদের পা সুদৃঢ় রাখুন এবং কাফির সম্প্রদায়ের বিরুদ্ধে আমাদেরকে বিজয় দান করুন।",
+    "reference": "Quran 2:250",
+    "reference_display": "Quran 2:250",
+    "sources": [
+      {
+        "type": "quran",
+        "surah": 2,
+        "ayah": 250,
+        "role": "primary"
+      }
+    ],
+    "migration_status": "machine_translated",
+    "category": "steadfastness"
+  },
+  "dua_promise_of_the_hereafter": {
+    "name": "আখিরাতের প্রতিশ্রুতি পূরণের দোয়া",
+    "translation": "হে আমাদের রব, আপনার রাসূলদের মাধ্যমে আপনি আমাদের যা ওয়াদা করেছেন তা আমাদের দান করুন এবং কিয়ামতের দিন আমাদেরকে অপমানিত করবেন না। নিশ্চয়ই আপনি ওয়াদা ভঙ্গ করেন না।",
+    "reference": "Quran 3:194",
+    "reference_display": "Quran 3:194",
+    "sources": [
+      {
+        "type": "quran",
+        "surah": 3,
+        "ayah": 194,
+        "role": "primary"
+      }
+    ],
+    "migration_status": "machine_translated",
+    "category": "hereafter"
+  },
+  "dua_protection": {
+    "name": "সুরক্ষার দোয়া",
+    "translation": "আল্লাহর নামে, যার নামের সাথে আসমান ও যমিনের কোনো কিছু ক্ষতি করতে পারে না; তিনি সর্বশ্রোতা, সর্বজ্ঞ।",
+    "reference": "সুনান আবু দাউদ ৫০৮৮",
+    "reference_display": "সুনান আবু দাউদ ৫০৮৮",
+    "sources": [
+      {
+        "type": "hadith",
+        "id": "abudawud:5088",
+        "role": "primary"
+      }
+    ],
+    "migration_status": "ok",
+    "category": "protection"
+  },
+  "dua_protection_dajjal": {
+    "name": "দাজ্জাল ও বড় ফিতনা থেকে সুরক্ষার দোয়া",
+    "translation": "হে আল্লাহ! আমি জাহান্নামের আজাব, কবরের আজাব, জীবন ও মৃত্যুর ফিতনা এবং মাসিহ দাজ্জালের অনিষ্ট থেকে আপনার আশ্রয় চাই।",
+    "reference": "সহিহ মুসলিম ৫৮৮",
+    "reference_display": "সহিহ মুসলিম ৫৮৮",
+    "sources": [
+      {
+        "type": "hadith",
+        "id": "muslim:588",
+        "role": "primary"
+      }
+    ],
+    "migration_status": "ok",
+    "category": "protection"
+  },
+  "dua_protection_for_children_from_evil_eye": {
+    "name": "শিশুদের বদনজর থেকে রক্ষার দোয়া",
+    "translation": "আমি তোমাদের উভয়কে আল্লাহর পূর্ণাঙ্গ কালিমাসমূহের আশ্রয়ে দিচ্ছি—প্রত্যেক শয়তান, ক্ষতিকর প্রাণী ও বদনজর থেকে।",
+    "reference": "Sahih al-Bukhari 3371",
+    "reference_display": "Sahih al-Bukhari 3371",
+    "sources": [
+      {
+        "type": "hadith",
+        "id": "bukhari:3371",
+        "role": "primary"
+      }
+    ],
+    "migration_status": "machine_translated",
+    "category": "protection"
+  },
+  "dua_protection_from_devils": {
+    "name": "শয়তানদের থেকে আশ্রয় প্রার্থনা",
+    "translation": "হে আমার রব, শয়তানদের প্ররোচনা থেকে আমি আপনার আশ্রয় চাই। আর হে আমার রব, তারা আমার কাছে উপস্থিত হওয়া থেকেও আমি আপনার আশ্রয় চাই।",
+    "reference": "Quran 23:97-98",
+    "reference_display": "Quran 23:97-98",
+    "sources": [
+      {
+        "type": "quran",
+        "surah": 23,
+        "ayah": 97,
+        "role": "primary"
+      }
+    ],
+    "migration_status": "machine_translated",
+    "category": "protection"
+  },
+  "dua_protection_from_four_trials": {
+    "name": "চারটি ফিতনা থেকে আশ্রয় প্রার্থনা",
+    "translation": "হে আল্লাহ, আমি কবরের আজাব ও জাহান্নামের আজাব থেকে, জীবন ও মৃত্যুর ফিতনা থেকে এবং মাসিহুদ দাজ্জালের অনিষ্টকর ফিতনা থেকে আপনার আশ্রয় চাই।",
+    "reference": "Sahih al-Bukhari 1377; Sahih Muslim 588",
+    "reference_display": "Sahih al-Bukhari 1377; Sahih Muslim 588",
+    "sources": [
+      {
+        "type": "hadith",
+        "id": "bukhari:1377",
+        "role": "primary"
+      },
+      {
+        "type": "hadith",
+        "id": "muslim:588",
+        "role": "supporting"
+      }
+    ],
+    "migration_status": "machine_translated",
+    "category": "protection"
+  },
+  "dua_qunut_witr": {
+    "name": "বিতরের কুনুতের দোয়া",
+    "translation": "হে আল্লাহ! আপনি যাদের হেদায়াত দিয়েছেন তাদের সাথে আমাকেও হেদায়াত দিন; যাদের সুস্থতা দিয়েছেন তাদের সাথে আমাকেও সুস্থতা দিন; যাদের অভিভাবকত্ব গ্রহণ করেছেন তাদের সাথে আমাকেও গ্রহণ করুন; যা আপনি আমাকে দিয়েছেন তাতে বরকত দিন; এবং যা আপনি ফয়সালা করেছেন তার অনিষ্ট থেকে আমাকে রক্ষা করুন। নিশ্চয়ই আপনি ফয়সালা করেন, আপনার বিরুদ্ধে ফয়সালা হয় না; আপনি যাকে বন্ধু করেন সে কখনো অপমানিত হয় না। হে আমাদের রব! আপনি বরকতময় ও মহান।",
+    "reference": "সুনান আবু দাউদ ১৪২৫; জামি আত-তিরমিজি ৪৬৪",
+    "reference_display": "সুনান আবু দাউদ ১৪২৫; জামি আত-তিরমিজি ৪৬৪",
+    "sources": [
+      {
+        "type": "hadith",
+        "id": "abudawud:1425",
+        "role": "primary"
+      },
+      {
+        "type": "hadith",
+        "id": "tirmidhi:464",
+        "role": "supporting"
+      }
+    ],
+    "migration_status": "ok",
+    "category": "prayer"
+  },
+  "dua_rain_around_us": {
+    "name": "অতিবৃষ্টির সময় দোয়া",
+    "translation": "হে আল্লাহ, আমাদের আশপাশে বৃষ্টি দিন, আমাদের উপর নয়; টিলা, ছোট পাহাড়, উপত্যকা ও গাছপালা জন্মানোর স্থানগুলোতে দিন।",
+    "reference": "Sahih al-Bukhari 1014; Sahih Muslim 897",
+    "reference_display": "Sahih al-Bukhari 1014; Sahih Muslim 897",
+    "sources": [
+      {
+        "type": "hadith",
+        "id": "bukhari:1014",
+        "role": "primary"
+      },
+      {
+        "type": "hadith",
+        "id": "muslim:897",
+        "role": "supporting"
+      }
+    ],
+    "migration_status": "machine_translated",
+    "category": "weather"
+  },
+  "dua_righteous_spouses_and_children": {
+    "name": "সৎ স্ত্রী ও সন্তানের দোয়া",
+    "translation": "হে আমাদের রব! আমাদের স্ত্রী ও সন্তানদের মধ্য থেকে আমাদের চোখের শীতলতা দান করুন এবং আমাদেরকে মুত্তাকিদের ইমাম বানান।",
+    "reference": "আল-কুরআন ২৫:৭৪",
+    "reference_display": "আল-কুরআন ২৫:৭৪",
+    "sources": [
+      {
+        "type": "quran",
+        "surah": 25,
+        "ayah": 74,
+        "role": "primary"
+      }
+    ],
+    "migration_status": "ok",
+    "category": "family"
+  },
+  "dua_sayyidul_istighfar": {
+    "name": "সাইয়িদুল ইস্তিগফার",
+    "translation": "হে আল্লাহ! আপনি আমার রব, আপনি ছাড়া কোনো ইলাহ নেই। আপনি আমাকে সৃষ্টি করেছেন, আমি আপনার বান্দা। আমি সামর্থ্য অনুযায়ী আপনার সাথে কৃত অঙ্গীকার ও প্রতিশ্রুতিতে বহাল আছি। আমি আমার কৃতকর্মের অনিষ্ট থেকে আপনার আশ্রয় চাই। আমি আমার উপর আপনার নিয়ামত স্বীকার করছি এবং আমার পাপও স্বীকার করছি; আমাকে ক্ষমা করুন, কারণ আপনি ছাড়া কেউ পাপ ক্ষমা করতে পারে না।",
+    "reference": "সহিহ বুখারি ৬৩০৬",
+    "reference_display": "সহিহ বুখারি ৬৩০৬",
+    "sources": [
+      {
+        "type": "hadith",
+        "id": "bukhari:6306",
+        "role": "primary"
+      }
+    ],
+    "migration_status": "ok",
+    "category": "forgiveness"
+  },
+  "dua_steadfast_heart": {
+    "name": "হৃদয়ের অবিচলতার দোয়া",
+    "translation": "হে হৃদয়সমূহকে পরিবর্তনকারী! আমার হৃদয়কে আপনার দ্বীনের উপর অবিচল রাখুন।",
+    "reference": "জামি আত-তিরমিজি ২১৪০",
+    "reference_display": "জামি আত-তিরমিজি ২১৪০",
+    "sources": [
+      {
+        "type": "hadith",
+        "id": "tirmidhi:2140",
+        "role": "primary"
+      }
+    ],
+    "migration_status": "ok",
+    "category": "guidance"
+  },
+  "dua_steadfast_hearts": {
+    "name": "হৃদয়ের অবিচলতার দোয়া",
+    "translation": "হে আমাদের রব! আপনি হেদায়াত দেওয়ার পর আমাদের হৃদয়কে বিচ্যুত করবেন না এবং আপনার পক্ষ থেকে আমাদের রহমত দান করুন। নিশ্চয়ই আপনি মহাদাতা।",
+    "reference": "আল-কুরআন ৩:৮",
+    "reference_display": "আল-কুরআন ৩:৮",
+    "sources": [
+      {
+        "type": "quran",
+        "surah": 3,
+        "ayah": 8,
+        "role": "primary"
+      }
+    ],
+    "migration_status": "ok",
+    "category": "guidance"
+  },
+  "dua_submission_and_repentance": {
+    "name": "আত্মসমর্পণ ও তাওবার দোয়া",
+    "translation": "হে আমাদের রব, আমাদেরকে আপনার অনুগত করুন এবং আমাদের বংশধর থেকেও আপনার অনুগত একটি জাতি সৃষ্টি করুন। আমাদেরকে আমাদের ইবাদতের নিয়মাবলি দেখিয়ে দিন এবং আমাদের তাওবা কবুল করুন। নিশ্চয়ই আপনি তাওবা কবুলকারী, পরম দয়ালু।",
+    "reference": "Quran 2:128",
+    "reference_display": "Quran 2:128",
+    "sources": [
+      {
+        "type": "quran",
+        "surah": 2,
+        "ayah": 128,
+        "role": "primary"
+      }
+    ],
+    "migration_status": "machine_translated",
+    "category": "repentance"
+  },
+  "dua_suhoor": {
+    "name": "রোজার নিয়ত",
+    "translation": "আমি রমজান মাসে আগামীকালের রোজার নিয়ত করলাম।",
+    "reference": "প্রচলিত নিয়ত",
+    "reference_display": "প্রচলিত নিয়ত",
+    "sources": [],
+    "migration_status": "needs_curation",
+    "category": "fasting",
+    "transliteration": "Wa bisawmi ghadinn nawaiytu min shahri Ramadan."
+  },
+  "dua_the_quran_as_spring_of_the_heart": {
+    "name": "কুরআন অন্তরের বসন্ত হওয়ার দোয়া",
+    "translation": "হে আল্লাহ, আমি আপনার বান্দা, আপনার বান্দার পুত্র ও আপনার বাঁদির পুত্র। আমার কপালের চুল আপনার হাতে; আমার উপর আপনার হুকুম কার্যকর এবং আমার বিষয়ে আপনার ফয়সালা ন্যায়সংগত। আপনার যত নাম আছে, প্রতিটি নামের উসিলায় আমি আপনার কাছে চাই, আপনি কুরআনকে আমার অন্তরের বসন্ত, আমার বক্ষের নূর, আমার দুঃখ দূরকারী ও আমার দুশ্চিন্তা অপসারণকারী বানিয়ে দিন।",
+    "reference": "Musnad Ahmad 3712; authenticated by al-Albani",
+    "reference_display": "Musnad Ahmad 3712; authenticated by al-Albani",
+    "sources": [
+      {
+        "type": "external",
+        "display": "Musnad Ahmad 3712",
+        "role": "primary"
+      }
+    ],
+    "migration_status": "machine_translated",
+    "category": "distress"
+  },
+  "dua_thunder": {
+    "name": "মেঘের গর্জন শোনার সময় জিকির",
+    "translation": "পবিত্র সেই সত্তা, যাঁর প্রশংসাসহ মেঘগর্জন তাসবিহ পাঠ করে এবং ফেরেশতারা তাঁর ভয়ে তাসবিহ পাঠ করে।",
+    "reference": "Al-Muwatta 2/992; authenticated as a statement of Abdullah ibn al-Zubayr",
+    "reference_display": "Al-Muwatta 2/992; authenticated as a statement of Abdullah ibn al-Zubayr",
+    "sources": [
+      {
+        "type": "hadith",
+        "id": "malik:992",
+        "role": "primary"
+      }
+    ],
+    "migration_status": "machine_translated",
+    "category": "weather"
+  },
+  "dua_travel": {
+    "name": "সফরের দোয়া",
+    "translation": "পবিত্র সেই সত্তা, যিনি এটি আমাদের অধীন করেছেন, অথচ আমরা এটিকে বশ করতে সক্ষম ছিলাম না। নিশ্চয়ই আমরা আমাদের রবের কাছে ফিরে যাব।",
+    "reference": "সহিহ মুসলিম ১৩৪২",
+    "reference_display": "সহিহ মুসলিম ১৩৪২",
+    "sources": [
+      {
+        "type": "hadith",
+        "id": "muslim:1342",
+        "role": "primary"
+      }
+    ],
+    "migration_status": "ok",
+    "category": "travel"
+  },
+  "dua_trust_in_allah": {
+    "name": "আল্লাহর উপর ভরসার দোয়া",
+    "translation": "হে আমাদের রব, আমরা আপনারই উপর ভরসা করেছি, আপনারই অভিমুখী হয়েছি এবং আপনার কাছেই আমাদের প্রত্যাবর্তন।",
+    "reference": "Quran 60:4",
+    "reference_display": "Quran 60:4",
+    "sources": [
+      {
+        "type": "quran",
+        "surah": 60,
+        "ayah": 4,
+        "role": "primary"
+      }
+    ],
+    "migration_status": "machine_translated",
+    "category": "reliance"
+  },
+  "dua_upon_seeing_the_new_moon": {
+    "name": "নতুন চাঁদ দেখার দোয়া",
+    "translation": "হে আল্লাহ, এই চাঁদকে আমাদের উপর নিরাপত্তা, ঈমান, শান্তি ও ইসলামের সঙ্গে উদিত করুন। আমার রব ও তোমার রব আল্লাহ।",
+    "reference": "Jami at-Tirmidhi 3451",
+    "reference_display": "Jami at-Tirmidhi 3451",
+    "sources": [
+      {
+        "type": "hadith",
+        "id": "tirmidhi:3451",
+        "role": "primary"
+      }
+    ],
+    "migration_status": "machine_translated",
+    "category": "daily"
+  },
+  "dua_visiting_graves": {
+    "name": "কবর জিয়ারতের দোয়া",
+    "translation": "হে এই আবাসস্থলের অধিবাসী মুমিন ও মুসলিমগণ, তোমাদের উপর শান্তি বর্ষিত হোক। ইনশাআল্লাহ, আমরাও তোমাদের সঙ্গে মিলিত হব। আমি আল্লাহর কাছে আমাদের জন্য এবং তোমাদের জন্য নিরাপত্তা ও সুস্থতা চাই।",
+    "reference": "Sahih Muslim 975",
+    "reference_display": "Sahih Muslim 975",
+    "sources": [
+      {
+        "type": "hadith",
+        "id": "muslim:975",
+        "role": "primary"
+      }
+    ],
+    "migration_status": "machine_translated",
+    "category": "funeral"
+  },
+  "dua_visiting_the_sick": {
+    "name": "অসুস্থ ব্যক্তিকে দেখতে যাওয়ার দোয়া",
+    "translation": "আমি মহান আল্লাহর কাছে, মহান আরশের রবের কাছে প্রার্থনা করছি, তিনি যেন তোমাকে সুস্থ করে দেন।",
+    "reference": "Sunan Abi Dawud 3106; Jami at-Tirmidhi 2083",
+    "reference_display": "Sunan Abi Dawud 3106; Jami at-Tirmidhi 2083",
+    "sources": [
+      {
+        "type": "hadith",
+        "id": "abudawud:3106",
+        "role": "primary"
+      },
+      {
+        "type": "hadith",
+        "id": "tirmidhi:2083",
+        "role": "supporting"
+      }
+    ],
+    "migration_status": "machine_translated",
+    "category": "healing"
+  },
+  "dua_waking_up": {
+    "name": "ঘুম থেকে ওঠার দোয়া",
+    "translation": "সমস্ত প্রশংসা আল্লাহর, যিনি মৃত্যুর পর আমাদের জীবিত করেছেন এবং তাঁরই কাছে ফিরে যেতে হবে।",
+    "reference": "সহিহ বুখারি ৬৩১২",
+    "reference_display": "সহিহ বুখারি ৬৩১২",
+    "sources": [
+      {
+        "type": "hadith",
+        "id": "bukhari:6312",
+        "role": "primary"
+      }
+    ],
+    "migration_status": "ok",
+    "category": "morning_evening"
+  },
+  "dua_wearing_garment": {
+    "name": "পোশাক পরিধানের দোয়া",
+    "translation": "সমস্ত প্রশংসা আল্লাহর, যিনি আমাকে এই পোশাক পরিয়েছেন এবং আমার কোনো শক্তি ও সামর্থ্য ছাড়াই তা আমাকে দান করেছেন।",
+    "reference": "Sunan Abi Dawud 4023; Jami at-Tirmidhi 3458",
+    "reference_display": "Sunan Abi Dawud 4023; Jami at-Tirmidhi 3458",
+    "sources": [
+      {
+        "type": "hadith",
+        "id": "abudawud:4023",
+        "role": "primary"
+      },
+      {
+        "type": "hadith",
+        "id": "tirmidhi:3458",
+        "role": "supporting"
+      }
+    ],
+    "migration_status": "machine_translated",
+    "category": "daily"
+  },
+  "dua_when_afflicted_by_calamity": {
+    "name": "মুসিবতের সময়ের দোয়া",
+    "translation": "নিশ্চয়ই আমরা আল্লাহর এবং নিশ্চয়ই আমরা তাঁরই কাছে ফিরে যাব। হে আল্লাহ! আমার মুসিবতে আমাকে প্রতিদান দিন এবং এর বিনিময়ে আমাকে আরও উত্তম কিছু দিন।",
+    "reference": "সহিহ মুসলিম ৯১৮",
+    "reference_display": "সহিহ মুসলিম ৯১৮",
+    "sources": [
+      {
+        "type": "hadith",
+        "id": "muslim:918",
+        "role": "primary"
+      }
+    ],
+    "migration_status": "ok",
+    "category": "distress"
+  }
+}

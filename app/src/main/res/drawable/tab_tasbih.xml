@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp"
+    android:viewportWidth="24" android:viewportHeight="24">
+    <!-- Outline misbaha loop, visually consistent with the other MainTabs icons. -->
+    <path android:fillColor="@android:color/transparent" android:strokeColor="#FF000000"
+        android:strokeWidth="1.6" android:strokeLineCap="round" android:strokeLineJoin="round"
+        android:pathData="M12,3.2a8.8,8.8 0,1 0,7.9 4.9M12,3.2a1.5,1.5 0,1 0,0 3a1.5,1.5 0,1 0,0 -3M18.5,6.1a1.5,1.5 0,1 0,0 3a1.5,1.5 0,1 0,0 -3M20.1,12.7a1.5,1.5 0,1 0,0 3a1.5,1.5 0,1 0,0 -3M15.7,18.1a1.5,1.5 0,1 0,0 3a1.5,1.5 0,1 0,0 -3M9,18.8a1.5,1.5 0,1 0,0 3a1.5,1.5 0,1 0,0 -3M3.9,14.4a1.5,1.5 0,1 0,0 3a1.5,1.5 0,1 0,0 -3M4.6,7.7a1.5,1.5 0,1 0,0 3a1.5,1.5 0,1 0,0 -3" />
+</vector>

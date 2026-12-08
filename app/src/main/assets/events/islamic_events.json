@@ -1,0 +1,1071 @@
+[
+  {
+    "key": "muharram",
+    "month": 1,
+    "day": 1,
+    "recurrence": "fixed",
+    "sect": "universal",
+    "translations": {
+      "en": {
+        "name": "Islamic New Year",
+        "desc": "The first of Muharram, the start of the Islamic lunar year. The best month for voluntary fasting after Ramadan."
+      },
+      "ar": {
+        "name": "رأس السنة الهجرية",
+        "desc": "أول محرم، بداية السنة الهجرية. أفضل الشهور للصيام التطوعي بعد رمضان."
+      },
+      "ur": {
+        "name": "اسلامی نیا سال",
+        "desc": "یکم محرم، اسلامی قمری سال کا آغاز۔ رمضان کے بعد نفلی روزوں کا بہترین مہینہ۔"
+      },
+      "bn": {
+        "name": "ইসলামি নববর্ষ",
+        "desc": "মুহাররমের প্রথম দিন, ইসলামি চন্দ্র বছরের শুরু। রমজানের পর নফল রোজার সর্বোত্তম মাস।"
+      },
+      "id": {
+        "name": "Tahun Baru Islam",
+        "desc": "Awal Muharram, awal tahun Hijriah. Bulan terbaik untuk puasa sunnah setelah Ramadan."
+      },
+      "tr": {
+        "name": "Hicri Yılbaşı",
+        "desc": "Muharrem'in ilk günü, hicri yılın başlangıcı. Ramazan'dan sonra nafile oruç için en faziletli ay."
+      },
+      "zh": {
+        "name": "伊斯兰新年",
+        "desc": "穆哈兰姆月首日，伊斯兰阴历年的开始。斋月之后副功斋戒最好的月份。"
+      }
+    },
+    "sources": [
+      {
+        "type": "hadith",
+        "id": "muslim:1163",
+        "role": "primary"
+      }
+    ],
+    "duas": [],
+    "recitations": [],
+    "migration_status": "ok"
+  },
+  {
+    "key": "ashura_shia",
+    "month": 1,
+    "day": 10,
+    "recurrence": "fixed",
+    "sect": "shia",
+    "translations": {
+      "en": {
+        "name": "Ashura: Martyrdom of Imam Husayn",
+        "desc": "Commemoration of the martyrdom of Imam Husayn and his companions at Karbala."
+      },
+      "ar": {
+        "name": "عاشوراء: استشهاد الإمام الحسين",
+        "desc": "إحياء ذكرى استشهاد الإمام الحسين وأصحابه في كربلاء."
+      },
+      "ur": {
+        "name": "عاشورہ: شہادت امام حسین",
+        "desc": "کربلا میں امام حسین اور ان کے اصحاب کی شہادت کی یاد۔"
+      },
+      "bn": {
+        "name": "আশুরা: ইমাম হুসাইনের শাহাদাত",
+        "desc": "কারবালায় ইমাম হুসাইন ও তাঁর সঙ্গীদের শাহাদাতের স্মরণ।"
+      },
+      "id": {
+        "name": "Asyura: Syahidnya Imam Husain",
+        "desc": "Peringatan kesyahidan Imam Husain dan para sahabatnya di Karbala."
+      },
+      "tr": {
+        "name": "Aşure: İmam Hüseyin’in Şehadeti",
+        "desc": "İmam Hüseyin ve Kerbela’daki yoldaşlarının şehadetini anma günü."
+      },
+      "zh": {
+        "name": "阿舒拉日：伊玛目侯赛因殉难",
+        "desc": "纪念伊玛目侯赛因及其同伴在卡尔巴拉殉难。"
+      }
+    },
+    "sources": [],
+    "duas": [],
+    "recitations": [],
+    "migration_status": "no_sources"
+  },
+  {
+    "key": "ashura_sunni",
+    "month": 1,
+    "day": 10,
+    "recurrence": "fixed",
+    "sect": "sunni",
+    "translations": {
+      "en": {
+        "name": "Day of Ashura",
+        "desc": "The 10th of Muharram. Fasting on this day expiates the sins of the previous year. The Prophet ﷺ encouraged fasting the 9th alongside it."
+      },
+      "ar": {
+        "name": "يوم عاشوراء",
+        "desc": "العاشر من محرم. صيامه يكفر ذنوب السنة الماضية. حث النبي ﷺ على صيام التاسع معه."
+      },
+      "ur": {
+        "name": "یوم عاشورہ",
+        "desc": "دس محرم۔ اس دن کا روزہ گزشتہ سال کے گناہ معاف کراتا ہے۔ نبی ﷺ نے نویں تاریخ کا روزہ بھی رکھنے کی ترغیب دی۔"
+      },
+      "bn": {
+        "name": "আশুরার দিন",
+        "desc": "মুহাররমের দশম দিন। এই দিনের রোজা গত বছরের গুনাহ ক্ষমা করে। রাসূল ﷺ নবম দিনের সাথে রাখার তাগিদ দিয়েছেন।"
+      },
+      "id": {
+        "name": "Hari Asyura",
+        "desc": "Tanggal 10 Muharram. Puasa di hari ini menghapus dosa setahun lalu. Nabi ﷺ menganjurkan puasa tanggal 9 bersamanya."
+      },
+      "tr": {
+        "name": "Aşure Günü",
+        "desc": "Muharrem'in onuncu günü. Bu günün orucu geçmiş yılın günahlarına kefarettir. Peygamber ﷺ dokuzuncu günle birlikte tutulmasını tavsiye etmiştir."
+      },
+      "zh": {
+        "name": "阿舒拉日",
+        "desc": "穆哈兰姆月第十日。此日斋戒可赎去过去一年的罪过。先知ﷺ鼓励连同第九日一同封斋。"
+      }
+    },
+    "sources": [
+      {
+        "type": "hadith",
+        "id": "bukhari:2004",
+        "role": "primary"
+      },
+      {
+        "type": "hadith",
+        "id": "muslim:1134",
+        "role": "supporting"
+      }
+    ],
+    "duas": [],
+    "recitations": [],
+    "migration_status": "ok"
+  },
+  {
+    "key": "arbaeen",
+    "month": 2,
+    "day": 20,
+    "recurrence": "fixed",
+    "sect": "shia",
+    "translations": {
+      "en": {
+        "name": "Arbaeen",
+        "desc": "The fortieth day after Ashura, commemorating Imam Husayn and the martyrs of Karbala."
+      },
+      "ar": {
+        "name": "الأربعين",
+        "desc": "اليوم الأربعون بعد عاشوراء، لإحياء ذكرى الإمام الحسين وشهداء كربلاء."
+      },
+      "ur": {
+        "name": "اربعین",
+        "desc": "عاشورہ کے چالیس دن بعد امام حسین اور شہدائے کربلا کی یاد۔"
+      },
+      "bn": {
+        "name": "আরবাঈন",
+        "desc": "আশুরার চল্লিশ দিন পর ইমাম হুসাইন ও কারবালার শহীদদের স্মরণ।"
+      },
+      "id": {
+        "name": "Arba’in",
+        "desc": "Hari keempat puluh setelah Asyura untuk mengenang Imam Husain dan para syuhada Karbala."
+      },
+      "tr": {
+        "name": "Erbain",
+        "desc": "Aşure’den kırk gün sonra İmam Hüseyin ve Kerbela şehitlerini anma günü."
+      },
+      "zh": {
+        "name": "阿尔巴因",
+        "desc": "阿舒拉日后第四十天，纪念伊玛目侯赛因和卡尔巴拉烈士。"
+      }
+    },
+    "sources": [],
+    "duas": [],
+    "recitations": [],
+    "migration_status": "no_sources"
+  },
+  {
+    "key": "mawlid_sunni",
+    "month": 3,
+    "day": 12,
+    "recurrence": "fixed",
+    "sect": "sunni",
+    "translations": {
+      "en": {
+        "name": "Mawlid al-Nabi",
+        "desc": "Sunni observance of the birth of Prophet Muhammad ﷺ on 12 Rabi al-Awwal."
+      },
+      "ar": {
+        "name": "المولد النبوي",
+        "desc": "إحياء سني لمولد النبي محمد ﷺ في 12 ربيع الأول."
+      },
+      "ur": {
+        "name": "میلاد النبی",
+        "desc": "12 ربیع الاول کو نبی محمد ﷺ کی ولادت کا سنی یادگاری دن۔"
+      },
+      "bn": {
+        "name": "মিলাদুন্নবী",
+        "desc": "১২ রবিউল আউয়ালে মহানবী মুহাম্মদ ﷺ-এর জন্মের সুন্নি উদযাপন।"
+      },
+      "id": {
+        "name": "Maulid Nabi",
+        "desc": "Peringatan Sunni atas kelahiran Nabi Muhammad ﷺ pada 12 Rabiulawal."
+      },
+      "tr": {
+        "name": "Mevlid Kandili",
+        "desc": "Hz. Muhammed’in ﷺ 12 Rebiülevvel’deki doğumunun Sünni geleneğindeki anılması."
+      },
+      "zh": {
+        "name": "先知诞辰（逊尼）",
+        "desc": "逊尼传统于赖比尔·敖外鲁月12日纪念先知穆罕默德ﷺ诞辰。"
+      }
+    },
+    "sources": [],
+    "duas": [],
+    "recitations": [],
+    "migration_status": "no_sources"
+  },
+  {
+    "key": "mawlid_shia",
+    "month": 3,
+    "day": 17,
+    "recurrence": "fixed",
+    "sect": "shia",
+    "translations": {
+      "en": {
+        "name": "Birth of Prophet Muhammad and Imam Ja‘far al-Sadiq",
+        "desc": "Shia observance of the birth of Prophet Muhammad ﷺ and Imam Ja‘far al-Sadiq on 17 Rabi al-Awwal."
+      },
+      "ar": {
+        "name": "مولد النبي محمد والإمام جعفر الصادق",
+        "desc": "إحياء شيعي لمولد النبي محمد ﷺ والإمام جعفر الصادق في 17 ربيع الأول."
+      },
+      "ur": {
+        "name": "ولادت نبی محمد اور امام جعفر صادق",
+        "desc": "17 ربیع الاول کو نبی محمد ﷺ اور امام جعفر صادق کی ولادت کی شیعہ یاد۔"
+      },
+      "bn": {
+        "name": "নবী মুহাম্মদ ও ইমাম জাফর সাদিকের জন্ম",
+        "desc": "১৭ রবিউল আউয়ালে মহানবী মুহাম্মদ ﷺ ও ইমাম জাফর সাদিকের জন্মের শিয়া উদযাপন।"
+      },
+      "id": {
+        "name": "Kelahiran Nabi Muhammad dan Imam Ja’far ash-Shadiq",
+        "desc": "Peringatan Syiah atas kelahiran Nabi Muhammad ﷺ dan Imam Ja’far ash-Shadiq pada 17 Rabiulawal."
+      },
+      "tr": {
+        "name": "Hz. Muhammed ve İmam Cafer es-Sadık’ın Doğumu",
+        "desc": "Hz. Muhammed ﷺ ve İmam Cafer es-Sadık’ın 17 Rebiülevvel’deki doğumlarının Şii geleneğindeki anılması."
+      },
+      "zh": {
+        "name": "先知穆罕默德与伊玛目贾法尔·萨迪格诞辰",
+        "desc": "什叶传统于赖比尔·敖外鲁月17日纪念先知穆罕默德ﷺ和伊玛目贾法尔·萨迪格诞辰。"
+      }
+    },
+    "sources": [],
+    "duas": [],
+    "recitations": [],
+    "migration_status": "no_sources"
+  },
+  {
+    "key": "raghaib",
+    "month": 7,
+    "day": 1,
+    "recurrence": "firstThursdayNight",
+    "sect": "sunni",
+    "translations": {
+      "en": {
+        "name": "Laylat al-Raghaib",
+        "desc": "The first Thursday night of Rajab. A traditional devotional observance; specific practices are not established by authentic hadith."
+      },
+      "ar": {
+        "name": "ليلة الرغائب",
+        "desc": "أول ليلة جمعة من رجب. تعبد تقليدي؛ لم تثبت صفة خاصة له بحديث صحيح."
+      },
+      "ur": {
+        "name": "لیلۃ الرغائب",
+        "desc": "رجب کی پہلی جمعرات کی رات۔ ایک روایتی عبادت؛ اس کی خاص کیفیت صحیح حدیث سے ثابت نہیں۔"
+      },
+      "bn": {
+        "name": "লাইলাতুর রাগাইব",
+        "desc": "রজবের প্রথম বৃহস্পতিবার রাত। একটি ঐতিহ্যবাহী ইবাদত; নির্দিষ্ট পদ্ধতি সহিহ হাদিসে প্রমাণিত নয়।"
+      },
+      "id": {
+        "name": "Lailatul Raghaib",
+        "desc": "Malam Kamis pertama bulan Rajab. Amalan tradisional; tata cara khususnya tidak ditetapkan oleh hadis sahih."
+      },
+      "tr": {
+        "name": "Regaib Gecesi",
+        "desc": "Recep ayının ilk perşembe gecesi. Geleneksel bir ibadet; özel uygulaması sahih hadisle sabit değildir."
+      },
+      "zh": {
+        "name": "赖哲卜月第一个周四夜",
+        "desc": "赖哲卜月第一个周四夜。传统功修；具体做法未有可靠的圣训依据。"
+      }
+    },
+    "sources": [],
+    "duas": [],
+    "recitations": [],
+    "migration_status": "no_sources"
+  },
+  {
+    "key": "birth_imam_ali",
+    "month": 7,
+    "day": 13,
+    "recurrence": "fixed",
+    "sect": "shia",
+    "translations": {
+      "en": {
+        "name": "Birth of Imam Ali",
+        "desc": "Commemoration of the birth of Imam Ali ibn Abi Talib."
+      },
+      "ar": {
+        "name": "مولد الإمام علي",
+        "desc": "إحياء ذكرى مولد الإمام علي بن أبي طالب."
+      },
+      "ur": {
+        "name": "ولادت امام علی",
+        "desc": "امام علی ابن ابی طالب کی ولادت کی یاد۔"
+      },
+      "bn": {
+        "name": "ইমাম আলীর জন্ম",
+        "desc": "ইমাম আলী ইবনে আবি তালিবের জন্মের স্মরণ।"
+      },
+      "id": {
+        "name": "Kelahiran Imam Ali",
+        "desc": "Peringatan kelahiran Imam Ali bin Abi Thalib."
+      },
+      "tr": {
+        "name": "İmam Ali’nin Doğumu",
+        "desc": "İmam Ali bin Ebu Talib’in doğumunu anma günü."
+      },
+      "zh": {
+        "name": "伊玛目阿里诞辰",
+        "desc": "纪念伊玛目阿里·本·艾比·塔利卜诞辰。"
+      }
+    },
+    "sources": [],
+    "duas": [],
+    "recitations": [],
+    "migration_status": "no_sources"
+  },
+  {
+    "key": "mabath",
+    "month": 7,
+    "day": 27,
+    "recurrence": "fixed",
+    "sect": "shia",
+    "translations": {
+      "en": {
+        "name": "Mab'ath",
+        "desc": "Commemoration of the beginning of the prophetic mission of Prophet Muhammad ﷺ."
+      },
+      "ar": {
+        "name": "المبعث النبوي",
+        "desc": "إحياء ذكرى بدء بعثة النبي محمد ﷺ."
+      },
+      "ur": {
+        "name": "مبعث",
+        "desc": "نبی محمد ﷺ کی بعثت کے آغاز کی یاد۔"
+      },
+      "bn": {
+        "name": "মাবআস",
+        "desc": "মহানবী মুহাম্মদ ﷺ-এর নবুওয়াতি মিশন শুরুর স্মরণ।"
+      },
+      "id": {
+        "name": "Mab’ats",
+        "desc": "Peringatan dimulainya misi kenabian Nabi Muhammad ﷺ."
+      },
+      "tr": {
+        "name": "Bi’set",
+        "desc": "Hz. Muhammed’in ﷺ peygamberlik görevinin başlangıcını anma günü."
+      },
+      "zh": {
+        "name": "先知受命日",
+        "desc": "纪念先知穆罕默德ﷺ开始承担先知使命。"
+      }
+    },
+    "sources": [],
+    "duas": [],
+    "recitations": [],
+    "migration_status": "no_sources"
+  },
+  {
+    "key": "isra_miraj",
+    "month": 7,
+    "day": 27,
+    "recurrence": "fixed",
+    "sect": "universal",
+    "translations": {
+      "en": {
+        "name": "Isra and Mi'raj",
+        "desc": "The Night Journey and Ascension. The Prophet ﷺ was taken from Makkah to Jerusalem, then ascended through the heavens in a single night."
+      },
+      "ar": {
+        "name": "الإسراء والمعراج",
+        "desc": "ليلة الإسراء والمعراج. أسري بالنبي ﷺ من مكة إلى بيت المقدس ثم عرج به إلى السماوات في ليلة واحدة."
+      },
+      "ur": {
+        "name": "اسراء و معراج",
+        "desc": "شب معراج۔ نبی ﷺ کو ایک رات میں مکہ سے بیت المقدس لے جایا گیا، پھر آسمانوں تک معراج ہوا۔"
+      },
+      "bn": {
+        "name": "ইসরা ও মিরাজ",
+        "desc": "মিরাজের রাত। এক রাতে নবী ﷺ-কে মক্কা থেকে বায়তুল মুকাদ্দাসে নিয়ে যাওয়া হয়, তারপর আসমানে উত্থিত হন।"
+      },
+      "id": {
+        "name": "Isra Mi'raj",
+        "desc": "Perjalanan malam dan mi'raj. Nabi ﷺ diperjalankan dari Makkah ke Baitul Maqdis, lalu naik ke langit dalam satu malam."
+      },
+      "tr": {
+        "name": "İsra ve Mirac",
+        "desc": "Gece yolculuğu ve mirac. Peygamber ﷺ bir gecede Mekke'den Kudüs'e götürülmüş, ardından göklere yükseltilmiştir."
+      },
+      "zh": {
+        "name": "登霄夜",
+        "desc": "夜行与登霄。先知ﷺ一夜之间从麦加被带至耶路撒冷，随后升至诸天。"
+      }
+    },
+    "sources": [
+      {
+        "type": "quran",
+        "surah": 17,
+        "ayah": 1,
+        "role": "primary"
+      },
+      {
+        "type": "hadith",
+        "id": "bukhari:3207",
+        "role": "supporting"
+      }
+    ],
+    "duas": [],
+    "recitations": [],
+    "migration_status": "ok"
+  },
+  {
+    "key": "birth_imam_mahdi",
+    "month": 8,
+    "day": 15,
+    "recurrence": "fixed",
+    "sect": "shia",
+    "translations": {
+      "en": {
+        "name": "Birth of Imam al-Mahdi",
+        "desc": "Shia observance of the birth of Imam Muhammad al-Mahdi."
+      },
+      "ar": {
+        "name": "مولد الإمام المهدي",
+        "desc": "إحياء شيعي لمولد الإمام محمد المهدي."
+      },
+      "ur": {
+        "name": "ولادت امام مہدی",
+        "desc": "امام محمد مہدی کی ولادت کی شیعہ یاد۔"
+      },
+      "bn": {
+        "name": "ইমাম মাহদীর জন্ম",
+        "desc": "ইমাম মুহাম্মদ আল-মাহদীর জন্মের শিয়া উদযাপন।"
+      },
+      "id": {
+        "name": "Kelahiran Imam Mahdi",
+        "desc": "Peringatan Syiah atas kelahiran Imam Muhammad al-Mahdi."
+      },
+      "tr": {
+        "name": "İmam Mehdi’nin Doğumu",
+        "desc": "İmam Muhammed el-Mehdi’nin doğumunun Şii geleneğindeki anılması."
+      },
+      "zh": {
+        "name": "伊玛目马赫迪诞辰",
+        "desc": "什叶传统纪念伊玛目穆罕默德·马赫迪诞辰。"
+      }
+    },
+    "sources": [],
+    "duas": [],
+    "recitations": [],
+    "migration_status": "no_sources"
+  },
+  {
+    "key": "mid_shaban_sunni",
+    "month": 8,
+    "day": 15,
+    "recurrence": "fixed",
+    "sect": "sunni",
+    "translations": {
+      "en": {
+        "name": "Laylat al-Bara'ah (Mid-Sha'ban)",
+        "desc": "The 15th of Sha'ban. Some narrations mention its virtue; specific practices are disputed among scholars."
+      },
+      "ar": {
+        "name": "النصف من شعبان",
+        "desc": "الخامس عشر من شعبان. وردت بعض الروايات في فضله، والخلاف قائم في الأعمال الخاصة به."
+      },
+      "ur": {
+        "name": "شعبان کی پندرہویں رات",
+        "desc": "پندرہ شعبان۔ بعض روایات میں فضیلت آئی ہے؛ خاص اعمال میں علماء کا اختلاف ہے۔"
+      },
+      "bn": {
+        "name": "শাবানের মধ্যরাত",
+        "desc": "শাবানের পনেরতম দিন। কিছু বর্ণনায় এর فضীলত এসেছে; নির্দিষ্ট আমল নিয়ে মতভেদ আছে।"
+      },
+      "id": {
+        "name": "Pertengahan Sya'ban",
+        "desc": "Tanggal 15 Sya'ban. Beberapa riwayat menyebut keutamaannya; amalan khusus diperdebatkan ulama."
+      },
+      "tr": {
+        "name": "Şaban'ın Ortası",
+        "desc": "Şaban'ın on beşinci günü. Bazı rivayetlerde fazileti geçer; özel amelleri alimler arasında ihtilaflıdır."
+      },
+      "zh": {
+        "name": "舍尔邦月半月",
+        "desc": "舍尔邦月十五日。部分传述提及其高贵；具体做法在学者间有分歧。"
+      }
+    },
+    "sources": [],
+    "duas": [],
+    "recitations": [],
+    "migration_status": "no_sources"
+  },
+  {
+    "key": "ramadan_start",
+    "month": 9,
+    "day": 1,
+    "recurrence": "fixed",
+    "sect": "universal",
+    "translations": {
+      "en": {
+        "name": "Ramadan Begins",
+        "desc": "The first day of Ramadan. The month in which the Quran was revealed as guidance for humanity. Fasting is obligatory from dawn to sunset."
+      },
+      "ar": {
+        "name": "بداية رمضان",
+        "desc": "أول يوم من رمضان. الشهر الذي أنزل فيه القرآن هدى للناس. الصيام واجب من الفجر إلى المغرب."
+      },
+      "ur": {
+        "name": "رمضان کا آغاز",
+        "desc": "رمضان کا پہلا دن۔ وہ مہینہ جس میں قرآن نازل ہوا۔ فجر سے مغرب تک روزہ فرض ہے۔"
+      },
+      "bn": {
+        "name": "রমজান শুরু",
+        "desc": "রমজানের প্রথম দিন। যে মাসে মানবজাতির হেদায়েতের জন্য কুরআন নাজিল হয়েছে। ফজর থেকে মাগরিব পর্যন্ত রোজা ফরজ।"
+      },
+      "id": {
+        "name": "Awal Ramadan",
+        "desc": "Hari pertama Ramadan. Bulan diturunkannya Al-Quran sebagai petunjuk bagi manusia. Puasa wajib dari fajar hingga maghrib."
+      },
+      "tr": {
+        "name": "Ramazan Başlangıcı",
+        "desc": "Ramazan'ın ilk günü. Kur'an'ın insanlığa hidayet olarak indirildiği ay. İmsaktan akşama kadar oruç farzdır."
+      },
+      "zh": {
+        "name": "斋月开始",
+        "desc": "斋月第一天。人类获得引导的《古兰经》在这月降示。从黎明到日落封斋为主命。"
+      }
+    },
+    "sources": [
+      {
+        "type": "quran",
+        "surah": 2,
+        "ayah": 185,
+        "role": "primary"
+      },
+      {
+        "type": "hadith",
+        "id": "bukhari:1898",
+        "role": "supporting"
+      },
+      {
+        "type": "hadith",
+        "id": "bukhari:1901",
+        "role": "supporting"
+      }
+    ],
+    "duas": [
+      "dua_suhoor",
+      "dua_breaking_the_fast"
+    ],
+    "recitations": [],
+    "migration_status": "ok"
+  },
+  {
+    "key": "martyrdom_imam_ali",
+    "month": 9,
+    "day": 21,
+    "recurrence": "fixed",
+    "sect": "shia",
+    "translations": {
+      "en": {
+        "name": "Martyrdom of Imam Ali",
+        "desc": "Commemoration of the martyrdom of Imam Ali ibn Abi Talib."
+      },
+      "ar": {
+        "name": "استشهاد الإمام علي",
+        "desc": "إحياء ذكرى استشهاد الإمام علي بن أبي طالب."
+      },
+      "ur": {
+        "name": "شہادت امام علی",
+        "desc": "امام علی ابن ابی طالب کی شہادت کی یاد۔"
+      },
+      "bn": {
+        "name": "ইমাম আলীর শাহাদাত",
+        "desc": "ইমাম আলী ইবনে আবি তালিবের শাহাদাতের স্মরণ।"
+      },
+      "id": {
+        "name": "Syahidnya Imam Ali",
+        "desc": "Peringatan kesyahidan Imam Ali bin Abi Thalib."
+      },
+      "tr": {
+        "name": "İmam Ali’nin Şehadeti",
+        "desc": "İmam Ali bin Ebu Talib’in şehadetini anma günü."
+      },
+      "zh": {
+        "name": "伊玛目阿里殉难",
+        "desc": "纪念伊玛目阿里·本·艾比·塔利卜殉难。"
+      }
+    },
+    "sources": [],
+    "duas": [],
+    "recitations": [],
+    "migration_status": "no_sources"
+  },
+  {
+    "key": "laylat_al_qadr",
+    "month": 9,
+    "day": 27,
+    "recurrence": "fixed",
+    "sect": "universal",
+    "translations": {
+      "en": {
+        "name": "Laylat al-Qadr",
+        "desc": "The Night of Power, better than a thousand months. Falls in the last ten nights of Ramadan, most likely on the 27th."
+      },
+      "ar": {
+        "name": "ليلة القدر",
+        "desc": "ليلة القدر، خير من ألف شهر. في العشر الأواخر من رمضان، وأرجى ما تكون ليلة السابعة والعشرين."
+      },
+      "ur": {
+        "name": "شب قدر",
+        "desc": "شب قدر، ہزار مہینوں سے بہتر۔ رمضان کے آخری عشرے میں، غالباً ستائیسویں رات۔"
+      },
+      "bn": {
+        "name": "লাইলাতুল কদর",
+        "desc": "কদরের রাত, হাজার মাসের চেয়ে উত্তম। রমজানের শেষ দশ রাতের মধ্যে, সম্ভবত সাতাশ তারিখে।"
+      },
+      "id": {
+        "name": "Lailatul Qadr",
+        "desc": "Malam Kemuliaan, lebih baik dari seribu bulan. Terjadi di sepuluh malam terakhir Ramadan, kemungkinan pada malam ke-27."
+      },
+      "tr": {
+        "name": "Kadir Gecesi",
+        "desc": "Bin aydan hayırlı Kadir Gecesi. Ramazan'ın son on gecesinde, büyük ihtimalle 27. gecede."
+      },
+      "zh": {
+        "name": "高贵之夜",
+        "desc": "高贵之夜，胜过一千个月。在斋月最后的十夜中，最可能是第二十七夜。"
+      }
+    },
+    "sources": [
+      {
+        "type": "quran",
+        "surah": 97,
+        "ayah": 1,
+        "role": "primary"
+      },
+      {
+        "type": "hadith",
+        "id": "bukhari:2017",
+        "role": "supporting"
+      },
+      {
+        "type": "hadith",
+        "id": "tirmidhi:3513",
+        "role": "supporting"
+      }
+    ],
+    "duas": [
+      "dua_laylatul_qadr"
+    ],
+    "recitations": [],
+    "migration_status": "ok"
+  },
+  {
+    "key": "eid_fitr",
+    "month": 10,
+    "day": 1,
+    "recurrence": "fixed",
+    "sect": "universal",
+    "translations": {
+      "en": {
+        "name": "Eid al-Fitr",
+        "desc": "The Festival of Breaking the Fast, marking the end of Ramadan. A day of communal prayer, charity (zakat al-fitr), and celebration."
+      },
+      "ar": {
+        "name": "عيد الفطر",
+        "desc": "عيد الفطر، نهاية شهر رمضان. يوم صلاة الجماعة، وزكاة الفطر، والفرح."
+      },
+      "ur": {
+        "name": "عید الفطر",
+        "desc": "عید الفطر، رمضان کے اختتام پر۔ اجتماعی نماز، زکوٰۃ الفطر اور خوشی کا دن۔"
+      },
+      "bn": {
+        "name": "ঈদুল ফিতর",
+        "desc": "রমজানের সমাপ্তিতে ঈদুল ফিতর। জামাতে নামাজ, যাকাতুল ফিতর ও আনন্দের দিন।"
+      },
+      "id": {
+        "name": "Idul Fitri",
+        "desc": "Hari Raya Idul Fitri, menandai berakhirnya Ramadan. Hari salat berjamaah, zakat fitrah, dan kebahagiaan."
+      },
+      "tr": {
+        "name": "Ramazan Bayramı",
+        "desc": "Ramazan'ın sona ermesiyle kutlanan Ramazan Bayramı. Cemaatle namaz, fitre ve sevinç günü."
+      },
+      "zh": {
+        "name": "开斋节",
+        "desc": "开斋节，标志斋月结束。是集体礼拜、缴纳开斋捐与庆祝的日子。"
+      }
+    },
+    "sources": [
+      {
+        "type": "quran",
+        "surah": 2,
+        "ayah": 185,
+        "role": "primary"
+      },
+      {
+        "type": "hadith",
+        "id": "bukhari:953",
+        "role": "supporting"
+      }
+    ],
+    "duas": [],
+    "recitations": [
+      "recitation_ala_eid_prayer",
+      "recitation_ghashiyah_eid_prayer",
+      "recitation_qaf_eid_prayer",
+      "recitation_qamar_eid_prayer"
+    ],
+    "migration_status": "ok"
+  },
+  {
+    "key": "first_10_days_dhul_hijjah",
+    "month": 12,
+    "day": 1,
+    "recurrence": "fixed",
+    "sect": "universal",
+    "translations": {
+      "en": {
+        "name": "First Ten Days of Dhul Hijjah",
+        "desc": "The first ten days of Dhul Hijjah, the best days for righteous deeds in the year — including the days of Hajj and Eid al-Adha."
+      },
+      "ar": {
+        "name": "العشر الأول من ذي الحجة",
+        "desc": "العشر الأوائل من ذي الحجة، أفضل أيام السنة للعمل الصالح، وتشمل أيام الحج وعيد الأضحى."
+      },
+      "ur": {
+        "name": "ذوالحجہ کے پہلے دس دن",
+        "desc": "ذوالحجہ کے پہلے دس دن، سال کے بہترین نیک اعمال کے دن، جن میں حج اور عید الاضحیٰ شامل ہیں۔"
+      },
+      "bn": {
+        "name": "যিলহজের প্রথম দশ দিন",
+        "desc": "যিলহজের প্রথম দশ দিন, বছরের সেরা নেক আমলের দিন — যার মধ্যে হজ ও কুরবানির ঈদ অন্তর্ভুক্ত।"
+      },
+      "id": {
+        "name": "Sepuluh Hari Pertama Dzulhijjah",
+        "desc": "Sepuluh hari pertama Dzulhijjah, hari terbaik untuk amal saleh sepanjang tahun — termasuk hari-hari haji dan Idul Adha."
+      },
+      "tr": {
+        "name": "Zilhicce'nin İlk On Günü",
+        "desc": "Zilhicce'nin ilk on günü, yılın en faziletli amel günleri — hac ve Kurban Bayramı günlerini de kapsar."
+      },
+      "zh": {
+        "name": "朝觐月前十日",
+        "desc": "朝觐月前十日，一年中行善最优美的日子，其中包括朝觐和古尔邦节的日子。"
+      }
+    },
+    "sources": [
+      {
+        "type": "quran",
+        "surah": 89,
+        "ayah": 1,
+        "role": "primary"
+      },
+      {
+        "type": "hadith",
+        "id": "bukhari:969",
+        "role": "supporting"
+      }
+    ],
+    "duas": [],
+    "recitations": [],
+    "migration_status": "ok"
+  },
+  {
+    "key": "hajj_begins",
+    "month": 12,
+    "day": 8,
+    "recurrence": "fixed",
+    "sect": "universal",
+    "translations": {
+      "en": {
+        "name": "Hajj Begins",
+        "desc": "The major pilgrimage begins, bringing pilgrims together for the rites of Hajj."
+      },
+      "ar": {
+        "name": "بداية الحج",
+        "desc": "تبدأ مناسك الحج الكبرى ويجتمع الحجاج لأداء شعائرها."
+      },
+      "ur": {
+        "name": "حج کا آغاز",
+        "desc": "حج اکبر کے مناسک شروع ہوتے ہیں اور حجاج حج کے اعمال کے لیے جمع ہوتے ہیں۔"
+      },
+      "bn": {
+        "name": "হজ শুরু",
+        "desc": "প্রধান হজযাত্রা শুরু হয় এবং হাজিরা হজের আনুষ্ঠানিকতা পালনের জন্য সমবেত হন।"
+      },
+      "id": {
+        "name": "Haji Dimulai",
+        "desc": "Ibadah haji dimulai dan para jemaah berkumpul untuk menjalankan rangkaian manasik."
+      },
+      "tr": {
+        "name": "Hac Başlangıcı",
+        "desc": "Büyük hac yolculuğu başlar ve hacılar menasiki yerine getirmek üzere bir araya gelir."
+      },
+      "zh": {
+        "name": "朝觐开始",
+        "desc": "正朝开始，朝觐者汇聚并履行朝觐功课。"
+      }
+    },
+    "sources": [],
+    "duas": [],
+    "recitations": [],
+    "migration_status": "no_sources"
+  },
+  {
+    "key": "arafah",
+    "month": 12,
+    "day": 9,
+    "recurrence": "fixed",
+    "sect": "universal",
+    "translations": {
+      "en": {
+        "name": "Day of Arafah",
+        "desc": "The 9th of Dhul Hijjah. The day of standing at Arafah for pilgrims. Fasting on this day for non-pilgrims expiates two years of sins."
+      },
+      "ar": {
+        "name": "يوم عرفة",
+        "desc": "التاسع من ذي الحجة. يوم الوقوف بعرفة للحجاج. وصيامه لغير الحاج يكفر سنتين."
+      },
+      "ur": {
+        "name": "یوم عرفہ",
+        "desc": "نو ذوالحجہ۔ حاجیوں کے عرفہ میں وقوف کا دن۔ غیر حاجی کے لیے اس دن کا روزہ دو سال کے گناہ معاف کراتا ہے۔"
+      },
+      "bn": {
+        "name": "আরাফার দিন",
+        "desc": "যিলহজের নবম দিন। হাজীদের আরাফায় অবস্থানের দিন। غیر হাজীদের জন্য এই দিনের রোজা দুই বছরের গুনাহ মাফ করে।"
+      },
+      "id": {
+        "name": "Hari Arafah",
+        "desc": "Tanggal 9 Dzulhijjah. Hari wukuf di Arafah bagi jamaah haji. Puasa Arafah bagi non-jamaah menghapus dosa dua tahun."
+      },
+      "tr": {
+        "name": "Arefe Günü",
+        "desc": "Zilhicce'nin dokuzuncu günü. Hacıların Arafat'ta vakfe günü. Hacı olmayanların bu günü oruç tutması iki yılın günahlarına kefarettir."
+      },
+      "zh": {
+        "name": "阿拉法特日",
+        "desc": "朝觐月第九日。朝觐者在阿拉法特山驻留之日。非朝觐者在此日封斋可赎两年之罪。"
+      }
+    },
+    "sources": [
+      {
+        "type": "hadith",
+        "id": "muslim:1162",
+        "role": "primary"
+      }
+    ],
+    "duas": [],
+    "recitations": [],
+    "migration_status": "ok"
+  },
+  {
+    "key": "eid_adha",
+    "month": 12,
+    "day": 10,
+    "recurrence": "fixed",
+    "sect": "universal",
+    "translations": {
+      "en": {
+        "name": "Eid al-Adha",
+        "desc": "The Festival of Sacrifice, marking the completion of Hajj. Commemorates Prophet Ibrahim's willingness to sacrifice his son in obedience to Allah."
+      },
+      "ar": {
+        "name": "عيد الأضحى",
+        "desc": "عيد الأضحى، ختام موسم الحج. يذكر استعداد إبراهيم عليه السلام للتضحية بابنه طاعة لله."
+      },
+      "ur": {
+        "name": "عید الاضحیٰ",
+        "desc": "عید الاضحیٰ، حج کے اختتام پر۔ حضرت ابراہیمؑ کی اللہ کے حکم پر قربانی کی تیاری کی یادگار۔"
+      },
+      "bn": {
+        "name": "ঈদুল আযহা",
+        "desc": "কুরবানির ঈদ, হজের সমাপ্তিতে। আল্লাহর নির্দেশে ইব্রাহিম আ.-এর পুত্র কুরবানির প্রস্তুতির স্মারক।"
+      },
+      "id": {
+        "name": "Idul Adha",
+        "desc": "Hari Raya Kurban, menandai selesainya ibadah haji. Memperingati kesiapan Nabi Ibrahim mengurbankan putranya karena perintah Allah."
+      },
+      "tr": {
+        "name": "Kurban Bayramı",
+        "desc": "Hac ibadetinin tamamlanışıyla kutlanan Kurban Bayramı. İbrahim Peygamber'in Allah'ın emrine itaatle oğlunu kurban etmeye hazır olmasını anar."
+      },
+      "zh": {
+        "name": "古尔邦节",
+        "desc": "宰牲节，标志朝觐完成。纪念先知易卜拉欣顺从安拉之命献子的事迹。"
+      }
+    },
+    "sources": [
+      {
+        "type": "quran",
+        "surah": 108,
+        "ayah": 2,
+        "role": "primary"
+      },
+      {
+        "type": "hadith",
+        "id": "bukhari:5558",
+        "role": "supporting"
+      }
+    ],
+    "duas": [],
+    "recitations": [
+      "recitation_ala_eid_prayer",
+      "recitation_ghashiyah_eid_prayer",
+      "recitation_qaf_eid_prayer",
+      "recitation_qamar_eid_prayer"
+    ],
+    "migration_status": "ok"
+  },
+  {
+    "key": "tashreeq_days",
+    "month": 12,
+    "day": 11,
+    "recurrence": "fixed",
+    "sect": "universal",
+    "translations": {
+      "en": {
+        "name": "Days of Tashreeq",
+        "desc": "The 11th, 12th, and 13th of Dhul Hijjah. Days of eating, drinking, and remembering Allah. Fasting on these days is prohibited."
+      },
+      "ar": {
+        "name": "أيام التشريق",
+        "desc": "الحادي عشر والثاني عشر والثالث عشر من ذي الحجة. أيام أكل وشرب وذكر لله. يحرم صيامها."
+      },
+      "ur": {
+        "name": "ایام تشریق",
+        "desc": "گیارہ، بارہ اور تیرہ ذوالحجہ۔ کھانے، پینے اور اللہ کی یاد کے دن۔ ان دنوں روزہ حرام ہے۔"
+      },
+      "bn": {
+        "name": "তাশরিকের দিনসমূহ",
+        "desc": "যিলহজের ১১, ১২ ও ১৩ তারিখ। খাওয়া, পান করা ও আল্লাহর যিকিরের দিন। এই দিনগুলোতে রোজা নিষিদ্ধ।"
+      },
+      "id": {
+        "name": "Hari Tasyrik",
+        "desc": "Tanggal 11, 12, dan 13 Dzulhijjah. Hari makan, minum, dan berzikir kepada Allah. Puasa di hari-hari ini diharamkan."
+      },
+      "tr": {
+        "name": "Teşrik Günleri",
+        "desc": "Zilhicce'nin 11, 12 ve 13. günleri. Yeme, içme ve Allah'ı anma günleri. Bu günlerde oruç tutmak haramdır."
+      },
+      "zh": {
+        "name": "泰什里格日",
+        "desc": "朝觐月第11、12、13日。是饮食和记念安拉的日子。此三日封斋为禁止。"
+      }
+    },
+    "sources": [
+      {
+        "type": "hadith",
+        "id": "muslim:1141",
+        "role": "primary"
+      }
+    ],
+    "duas": [],
+    "recitations": [],
+    "migration_status": "ok"
+  },
+  {
+    "key": "eid_ghadir",
+    "month": 12,
+    "day": 18,
+    "recurrence": "fixed",
+    "sect": "shia",
+    "translations": {
+      "en": {
+        "name": "Eid al-Ghadir",
+        "desc": "Shia celebration commemorating the declaration at Ghadir Khumm."
+      },
+      "ar": {
+        "name": "عيد الغدير",
+        "desc": "احتفال شيعي بذكرى إعلان غدير خم."
+      },
+      "ur": {
+        "name": "عید غدیر",
+        "desc": "غدیر خم کے اعلان کی یاد میں شیعہ جشن۔"
+      },
+      "bn": {
+        "name": "ঈদে গাদির",
+        "desc": "গাদিরে খুমের ঘোষণার স্মরণে শিয়া উদযাপন।"
+      },
+      "id": {
+        "name": "Idul Ghadir",
+        "desc": "Perayaan Syiah untuk memperingati pernyataan di Ghadir Khum."
+      },
+      "tr": {
+        "name": "Gadir-i Hum Bayramı",
+        "desc": "Gadir-i Hum’daki bildiriyi anan Şii kutlaması."
+      },
+      "zh": {
+        "name": "盖迪尔节",
+        "desc": "什叶传统纪念盖迪尔·胡姆的宣告。"
+      }
+    },
+    "sources": [],
+    "duas": [],
+    "recitations": [],
+    "migration_status": "no_sources"
+  },
+  {
+    "key": "eid_mubahala",
+    "month": 12,
+    "day": 24,
+    "recurrence": "fixed",
+    "sect": "shia",
+    "translations": {
+      "en": {
+        "name": "Eid al-Mubahala",
+        "desc": "Commemoration of the event of Mubahala involving the Prophet ﷺ and members of his household."
+      },
+      "ar": {
+        "name": "عيد المباهلة",
+        "desc": "إحياء ذكرى المباهلة التي شارك فيها النبي ﷺ وأهل بيته."
+      },
+      "ur": {
+        "name": "عید مباہلہ",
+        "desc": "مباہلہ کے واقعے کی یاد جس میں نبی ﷺ اور اہل بیت شریک ہوئے۔"
+      },
+      "bn": {
+        "name": "ঈদে মুবাহালা",
+        "desc": "মুবাহালার সেই ঘটনার স্মরণ, যাতে মহানবী ﷺ ও তাঁর আহলে বাইত অংশ নিয়েছিলেন।"
+      },
+      "id": {
+        "name": "Idul Mubahalah",
+        "desc": "Peringatan peristiwa Mubahalah yang melibatkan Nabi ﷺ dan Ahlulbait."
+      },
+      "tr": {
+        "name": "Mübahale Bayramı",
+        "desc": "Hz. Peygamber ﷺ ve Ehl-i Beyt’in katıldığı Mübahale olayını anma günü."
+      },
+      "zh": {
+        "name": "穆巴哈拉节",
+        "desc": "纪念先知ﷺ及其圣裔参与的穆巴哈拉事件。"
+      }
+    },
+    "sources": [],
+    "duas": [],
+    "recitations": [],
+    "migration_status": "no_sources"
+  }
+]

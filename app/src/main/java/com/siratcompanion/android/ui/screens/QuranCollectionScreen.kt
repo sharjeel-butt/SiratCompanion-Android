@@ -1,0 +1,158 @@
+package com.siratcompanion.android.ui.screens
+
+import androidx.compose.foundation.clickable
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.lazy.LazyColumn
+import androidx.compose.foundation.lazy.items
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.material3.CircularProgressIndicator
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Surface
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.platform.testTag
+import androidx.compose.ui.text.style.TextAlign
+import androidx.compose.ui.unit.dp
+import com.siratcompanion.android.duas.CompleteDua
+import com.siratcompanion.android.duas.DuaService
+import com.siratcompanion.android.i18n.ContentLanguages
+import com.siratcompanion.android.i18n.LocalStrings
+import com.siratcompanion.android.quran.QuranContentCoordinator
+import com.siratcompanion.android.quran.QuranGraphService
+import com.siratcompanion.android.ui.theme.LocalThemeColors
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.withContext
+
+@Composable
+fun QuranCollectionScreen(
+    collectionId: String,
+    isProphet: Boolean = false,
+    modifier: Modifier = Modifier,
+    onOpenQuranReference: (Int, Int) -> Unit = { _, _ -> }
+) {
+    val context = LocalContext.current
+    val strings = LocalStrings.current
+    val colors = LocalThemeColors.current
+    val language = strings.languageTag
+    val duaLanguage = ContentLanguages.duaLanguage()
+    var loading by remember(collectionId, isProphet, language, duaLanguage) { mutableStateOf(true) }
+    var error by remember(collectionId, isProphet, language, duaLanguage) { mutableStateOf<String?>(null) }
+    var duas by remember(collectionId, isProphet, language, duaLanguage) { mutableStateOf(emptyList<CompleteDua>()) }
+
+    LaunchedEffect(collectionId, isProphet, language, duaLanguage) {
+        loading = true
+        error = null
+        runCatching {
+            QuranContentCoordinator.initialize(context, language)
+            val ids = when {
+                  isProphet && collectionId == "__all__" ->
+                      QuranGraphService.getAllProphets()
+                          .flatMap { QuranContentCoordinator.prophetDuas(it.id) }
+                          .distinct()
+                  isProphet -> QuranContentCoordinator.prophetDuas(collectionId)
+                  else -> QuranContentCoordinator.collectionDuas(collectionId)
+              }
+            val byId = withContext(Dispatchers.IO) {
+                DuaService.loadDuas(context, duaLanguage, language).associateBy { it.id }
+            }
+            ids.mapNotNull(byId::get)
+        }.onSuccess { duas = it }
+            .onFailure { error = it.message ?: "The Dua collection could not be loaded." }
+        loading = false
+    }
+
+    when {
+        loading -> Column(
+            modifier = modifier.fillMaxSize().testTag("quran_collection_loading"),
+            verticalArrangement = Arrangement.Center,
+            horizontalAlignment = Alignment.CenterHorizontally
+        ) { CircularProgressIndicator(color = colors.accentGold) }
+
+        error != null -> Column(
+            modifier = modifier.fillMaxSize().padding(24.dp).testTag("quran_collection_error"),
+            verticalArrangement = Arrangement.Center,
+            horizontalAlignment = Alignment.CenterHorizontally
+        ) { Text(error.orEmpty(), color = MaterialTheme.colorScheme.error, textAlign = TextAlign.Center) }
+
+        duas.isEmpty() -> Column(
+            modifier = modifier.fillMaxSize().padding(24.dp).testTag("quran_collection_empty"),
+            verticalArrangement = Arrangement.Center,
+            horizontalAlignment = Alignment.CenterHorizontally
+        ) { Text(strings.t("no_duas_found"), color = colors.textMuted, textAlign = TextAlign.Center) }
+
+        else -> LazyColumn(
+            modifier = modifier.fillMaxSize().testTag("quran_collection_$collectionId"),
+            contentPadding = androidx.compose.foundation.layout.PaddingValues(16.dp),
+            verticalArrangement = Arrangement.spacedBy(12.dp)
+        ) {
+            items(duas, key = { it.id }) { dua -> QuranCollectionDuaCard(dua, onOpenQuranReference) }
+        }
+    }
+}
+
+@Composable
+private fun QuranCollectionDuaCard(dua: CompleteDua, onOpenQuranReference: (Int, Int) -> Unit) {
+    val colors = LocalThemeColors.current
+    Surface(
+        modifier = Modifier.fillMaxWidth().testTag("quran_collection_dua_${dua.id}"),
+        color = colors.cardDark,
+        shape = RoundedCornerShape(16.dp),
+        tonalElevation = 0.dp
+    ) {
+        Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
+            Text(dua.translatedName.ifBlank { dua.id }, color = colors.accentGold, style = MaterialTheme.typography.titleMedium)
+            Text(dua.arabic, modifier = Modifier.fillMaxWidth(), color = colors.textWhite, textAlign = TextAlign.End, style = MaterialTheme.typography.headlineSmall)
+            dua.transliteration?.takeIf(String::isNotBlank)?.let { Text(it, color = colors.textMuted, style = MaterialTheme.typography.bodyMedium) }
+            dua.translatedText.takeIf(String::isNotBlank)?.let { Text(it, color = colors.textWhite, style = MaterialTheme.typography.bodyLarge) }
+            val reference = dua.translatedReference.ifBlank { dua.reference }
+            if (reference.isNotBlank()) {
+                val quranReference = parseCollectionQuranReference(reference)
+                if (quranReference != null) {
+                    Surface(
+                        modifier = Modifier.clickable {
+                            onOpenQuranReference(quranReference.first, quranReference.second)
+                        },
+                        color = colors.accentGold.copy(alpha = 0.14f),
+                        shape = RoundedCornerShape(50)
+                    ) {
+                        Text(
+                            text = reference,
+                            color = colors.accentGold,
+                            style = MaterialTheme.typography.labelMedium,
+                            modifier = Modifier.padding(horizontal = 10.dp, vertical = 5.dp)
+                        )
+                    }
+                } else {
+                    Text(
+                        text = reference,
+                        color = colors.textMuted,
+                        style = MaterialTheme.typography.labelMedium
+                    )
+                }
+            }
+        }
+    }
+}
+
+
+
+private fun parseCollectionQuranReference(reference: String): Pair<Int, Int>? {
+    val match = Regex("""(?<!\d)(\d{1,3})\s*[:：]\s*(\d{1,3})(?!\d)""").find(reference) ?: return null
+    val surah = match.groupValues[1].toIntOrNull() ?: return null
+    val ayah = match.groupValues[2].toIntOrNull() ?: return null
+    return if (surah in 1..114 && ayah > 0) surah to ayah else null
+}
+
+

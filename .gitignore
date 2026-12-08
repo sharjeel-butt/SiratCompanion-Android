@@ -1,0 +1,131 @@
+# ============================================================
+# Signing credentials and secrets -- NEVER COMMIT
+# ============================================================
+secrets/
+private/
+credentials/
+signing.properties
+key.properties
+keystore.properties
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pem
+*.key
+*.der
+*.cer
+*.crt
+*.p7b
+*.p7c
+*.mobileprovision
+debug_*.jks
+debug_*.keystore
+release_*.jks
+release_*.keystore
+upload_*.jks
+upload_*.keystore
+
+# Environment files and local secret properties
+.env
+.env.*
+!.env.example
+*.env
+local.properties
+**/local.properties
+
+# Google / Firebase and service credentials
+# Keep only if your project deliberately tracks client configuration.
+google-services.json
+**/google-services.json
+GoogleService-Info.plist
+**/service-account*.json
+**/*service_account*.json
+**/*credentials*.json
+**/*secret*.json
+
+# API-key and signing backup files
+*.bak
+*.backup
+*.orig
+*.secret
+
+# ============================================================
+# Gradle / Kotlin build system
+# ============================================================
+.gradle/
+.kotlin/
+**/build/
+!gradle/wrapper/gradle-wrapper.jar
+
+# ============================================================
+# Android Studio / IntelliJ IDEA
+# ============================================================
+.idea/
+*.iml
+*.ipr
+*.iws
+out/
+.navigation/
+captures/
+
+# ============================================================
+# Android and native generated files
+# ============================================================
+.externalNativeBuild/
+.cxx/
+obj/
+libs/*.jar
+output-metadata.json
+*.hprof
+
+# ============================================================
+# Generated application and release artifacts
+# ============================================================
+*.apk
+*.aab
+*.ap_
+*.aar
+mapping.txt
+**/outputs/
+**/intermediates/
+
+# ============================================================
+# Logs, temporary files, and operating-system metadata
+# ============================================================
+*.log
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ============================================================
+# Test, lint, coverage, and profiling output
+# ============================================================
+**/.test/
+**/test-results/
+**/reports/
+**/coverage/
+*.ec
+*.exec
+lint-results*.html
+lint-results*.xml
+
+# ============================================================
+# Optional local tooling / generated workspaces
+# ============================================================
+node_modules/
+oh_modules/
+htmlsite/
+.appanalyzer/
+
+# ============================================================
+# Local scripts containing machine paths or credentials
+# Review before enabling: keep reusable, non-secret scripts tracked.
+# ============================================================
+# scripts/local/
+# scripts/private/

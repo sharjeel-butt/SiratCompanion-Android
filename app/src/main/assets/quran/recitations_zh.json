@@ -1,0 +1,759 @@
+{
+  "recitation_surah_112_morning_evening": {
+    "name": "晨昏诵读忠诚章",
+    "notes": "晨昏与另外两章一起诵读三遍。",
+    "reference": "Sunan Abi Dawud 5082; Jami at-Tirmidhi 3575",
+    "evidence": [
+      {
+        "collection": "Sunan Abi Dawud",
+        "hadithNumber": "5082",
+        "grade": "hasan_sahih",
+        "evidenceType": "prophetic_practice"
+      },
+      {
+        "collection": "Jami at-Tirmidhi",
+        "hadithNumber": "3575",
+        "grade": "hasan_sahih",
+        "evidenceType": "prophetic_practice"
+      }
+    ],
+    "authenticity": "hasan_sahih"
+  },
+  "recitation_surah_113_morning_evening": {
+    "name": "晨昏诵读曙光章",
+    "notes": "晨昏与另外两章一起诵读三遍。",
+    "reference": "Sunan Abi Dawud 5082; Jami at-Tirmidhi 3575",
+    "evidence": [
+      {
+        "collection": "Sunan Abi Dawud",
+        "hadithNumber": "5082",
+        "grade": "hasan_sahih",
+        "evidenceType": "prophetic_practice"
+      },
+      {
+        "collection": "Jami at-Tirmidhi",
+        "hadithNumber": "3575",
+        "grade": "hasan_sahih",
+        "evidenceType": "prophetic_practice"
+      }
+    ],
+    "authenticity": "hasan_sahih"
+  },
+  "recitation_surah_114_morning_evening": {
+    "name": "晨昏诵读世人章",
+    "notes": "晨昏与另外两章一起诵读三遍。",
+    "reference": "Sunan Abi Dawud 5082; Jami at-Tirmidhi 3575",
+    "evidence": [
+      {
+        "collection": "Sunan Abi Dawud",
+        "hadithNumber": "5082",
+        "grade": "hasan_sahih",
+        "evidenceType": "prophetic_practice"
+      },
+      {
+        "collection": "Jami at-Tirmidhi",
+        "hadithNumber": "3575",
+        "grade": "hasan_sahih",
+        "evidenceType": "prophetic_practice"
+      }
+    ],
+    "authenticity": "hasan_sahih"
+  },
+  "recitation_surah_112_bedtime": {
+    "name": "睡前诵读忠诚章",
+    "notes": "双手合拢诵读三章，吹气后擦拭身体，共三遍。",
+    "reference": "Sahih al-Bukhari 5017",
+    "evidence": [
+      {
+        "collection": "Sahih al-Bukhari",
+        "hadithNumber": "5017",
+        "grade": "sahih",
+        "evidenceType": "prophetic_practice"
+      }
+    ],
+    "authenticity": "sahih"
+  },
+  "recitation_surah_113_bedtime": {
+    "name": "睡前诵读曙光章",
+    "notes": "双手合拢诵读三章，吹气后擦拭身体，共三遍。",
+    "reference": "Sahih al-Bukhari 5017",
+    "evidence": [
+      {
+        "collection": "Sahih al-Bukhari",
+        "hadithNumber": "5017",
+        "grade": "sahih",
+        "evidenceType": "prophetic_practice"
+      }
+    ],
+    "authenticity": "sahih"
+  },
+  "recitation_surah_114_bedtime": {
+    "name": "睡前诵读世人章",
+    "notes": "双手合拢诵读三章，吹气后擦拭身体，共三遍。",
+    "reference": "Sahih al-Bukhari 5017",
+    "evidence": [
+      {
+        "collection": "Sahih al-Bukhari",
+        "hadithNumber": "5017",
+        "grade": "sahih",
+        "evidenceType": "prophetic_practice"
+      }
+    ],
+    "authenticity": "sahih"
+  },
+  "recitation_surah_112_illness": {
+    "name": "患病与鲁格雅时诵读忠诚章",
+    "notes": "作为鲁格雅诵读并向身体吹气。",
+    "reference": "Sahih al-Bukhari 5016; Sahih al-Bukhari 5735; Sahih al-Bukhari 5748",
+    "evidence": [
+      {
+        "collection": "Sahih al-Bukhari",
+        "hadithNumber": "5016",
+        "grade": "sahih",
+        "evidenceType": "prophetic_practice"
+      },
+      {
+        "collection": "Sahih al-Bukhari",
+        "hadithNumber": "5735",
+        "grade": "sahih",
+        "evidenceType": "prophetic_practice"
+      },
+      {
+        "collection": "Sahih al-Bukhari",
+        "hadithNumber": "5748",
+        "grade": "sahih",
+        "evidenceType": "prophetic_practice"
+      }
+    ],
+    "authenticity": "sahih"
+  },
+  "recitation_surah_113_illness": {
+    "name": "患病与鲁格雅时诵读曙光章",
+    "notes": "作为鲁格雅诵读并向身体吹气。",
+    "reference": "Sahih al-Bukhari 5016; Sahih al-Bukhari 5735; Sahih al-Bukhari 5748",
+    "evidence": [
+      {
+        "collection": "Sahih al-Bukhari",
+        "hadithNumber": "5016",
+        "grade": "sahih",
+        "evidenceType": "prophetic_practice"
+      },
+      {
+        "collection": "Sahih al-Bukhari",
+        "hadithNumber": "5735",
+        "grade": "sahih",
+        "evidenceType": "prophetic_practice"
+      },
+      {
+        "collection": "Sahih al-Bukhari",
+        "hadithNumber": "5748",
+        "grade": "sahih",
+        "evidenceType": "prophetic_practice"
+      }
+    ],
+    "authenticity": "sahih"
+  },
+  "recitation_surah_114_illness": {
+    "name": "患病与鲁格雅时诵读世人章",
+    "notes": "作为鲁格雅诵读并向身体吹气。",
+    "reference": "Sahih al-Bukhari 5016; Sahih al-Bukhari 5735; Sahih al-Bukhari 5748",
+    "evidence": [
+      {
+        "collection": "Sahih al-Bukhari",
+        "hadithNumber": "5016",
+        "grade": "sahih",
+        "evidenceType": "prophetic_practice"
+      },
+      {
+        "collection": "Sahih al-Bukhari",
+        "hadithNumber": "5735",
+        "grade": "sahih",
+        "evidenceType": "prophetic_practice"
+      },
+      {
+        "collection": "Sahih al-Bukhari",
+        "hadithNumber": "5748",
+        "grade": "sahih",
+        "evidenceType": "prophetic_practice"
+      }
+    ],
+    "authenticity": "sahih"
+  },
+  "recitation_ayat_al_kursi_bedtime": {
+    "name": "睡前诵读宝座经文",
+    "notes": "睡前完整诵读该节。",
+    "reference": "Sahih al-Bukhari 2311; Sahih al-Bukhari 5010",
+    "evidence": [
+      {
+        "collection": "Sahih al-Bukhari",
+        "hadithNumber": "2311",
+        "grade": "sahih",
+        "evidenceType": "prophetic_practice"
+      },
+      {
+        "collection": "Sahih al-Bukhari",
+        "hadithNumber": "5010",
+        "grade": "sahih",
+        "evidenceType": "prophetic_practice"
+      }
+    ],
+    "authenticity": "sahih"
+  },
+  "recitation_baqarah_285_286_night": {
+    "name": "夜间诵读黄牛章最后两节",
+    "notes": "圣训说明，这两节足以护佑诵读者一夜。",
+    "reference": "Sahih al-Bukhari 5009; Sahih al-Bukhari 5040; Sunan Ibn Majah 1369",
+    "evidence": [
+      {
+        "collection": "Sahih al-Bukhari",
+        "hadithNumber": "5009",
+        "grade": "sahih",
+        "evidenceType": "prophetic_practice"
+      },
+      {
+        "collection": "Sahih al-Bukhari",
+        "hadithNumber": "5040",
+        "grade": "sahih",
+        "evidenceType": "prophetic_practice"
+      },
+      {
+        "collection": "Sunan Ibn Majah",
+        "hadithNumber": "1369",
+        "grade": "sahih",
+        "evidenceType": "prophetic_practice"
+      }
+    ],
+    "authenticity": "sahih"
+  },
+  "recitation_baqarah_home": {
+    "name": "家中诵读黄牛章",
+    "notes": "所引圣训未规定每日固定次数。",
+    "reference": "Sahih Muslim 780; Jami at-Tirmidhi 2877",
+    "evidence": [
+      {
+        "collection": "Sahih Muslim",
+        "hadithNumber": "780",
+        "grade": "sahih",
+        "evidenceType": "prophetic_practice"
+      },
+      {
+        "collection": "Jami at-Tirmidhi",
+        "hadithNumber": "2877",
+        "grade": "sahih",
+        "evidenceType": "prophetic_practice"
+      }
+    ],
+    "authenticity": "sahih"
+  },
+  "recitation_kahf_friday": {
+    "name": "主麻日诵读山洞章",
+    "notes": "依据良好级圣训收录，不标为可靠级。",
+    "reference": "Mishkat al-Masabih 2175",
+    "evidence": [
+      {
+        "collection": "Mishkat al-Masabih",
+        "hadithNumber": "2175",
+        "grade": "hasan",
+        "evidenceType": "prophetic_practice",
+        "note": "Cites Al-Bayhaqi, al-Daawat al-Kabir"
+      }
+    ],
+    "authenticity": "hasan"
+  },
+  "recitation_kahf_first_ten_dajjal": {
+    "name": "山洞章前十节防达加勒",
+    "notes": "按圣训记载背诵或诵读前十节。",
+    "reference": "Sahih Muslim 809a",
+    "evidence": [
+      {
+        "collection": "Sahih Muslim",
+        "hadithNumber": "809a",
+        "grade": "sahih",
+        "evidenceType": "prophetic_practice"
+      }
+    ],
+    "authenticity": "sahih"
+  },
+  "recitation_kahf_last_ten_dajjal": {
+    "name": "山洞章后十节防达加勒",
+    "notes": "另一传述指定后十节。",
+    "reference": "Sahih Muslim 809b",
+    "evidence": [
+      {
+        "collection": "Sahih Muslim",
+        "hadithNumber": "809b",
+        "grade": "sahih",
+        "evidenceType": "prophetic_practice"
+      }
+    ],
+    "authenticity": "sahih"
+  },
+  "recitation_sajdah_friday_fajr": {
+    "name": "主麻日晨礼第一拜诵叩头章",
+    "notes": "",
+    "reference": "Sahih al-Bukhari 891; Sahih Muslim 879a; Sunan an-Nasa’i 1421",
+    "evidence": [
+      {
+        "collection": "Sahih al-Bukhari",
+        "hadithNumber": "891",
+        "grade": "sahih",
+        "evidenceType": "prophetic_practice"
+      },
+      {
+        "collection": "Sahih Muslim",
+        "hadithNumber": "879a",
+        "grade": "sahih",
+        "evidenceType": "prophetic_practice"
+      },
+      {
+        "collection": "Sunan an-Nasa’i",
+        "hadithNumber": "1421",
+        "grade": "sahih",
+        "evidenceType": "prophetic_practice",
+        "grader": "Darussalam"
+      }
+    ],
+    "authenticity": "sahih"
+  },
+  "recitation_insan_friday_fajr": {
+    "name": "主麻日晨礼第二拜诵人章",
+    "notes": "",
+    "reference": "Sahih al-Bukhari 891; Sahih Muslim 879a; Sunan an-Nasa’i 1421",
+    "evidence": [
+      {
+        "collection": "Sahih al-Bukhari",
+        "hadithNumber": "891",
+        "grade": "sahih",
+        "evidenceType": "prophetic_practice"
+      },
+      {
+        "collection": "Sahih Muslim",
+        "hadithNumber": "879a",
+        "grade": "sahih",
+        "evidenceType": "prophetic_practice"
+      },
+      {
+        "collection": "Sunan an-Nasa’i",
+        "hadithNumber": "1421",
+        "grade": "sahih",
+        "evidenceType": "prophetic_practice",
+        "grader": "Darussalam"
+      }
+    ],
+    "authenticity": "sahih"
+  },
+  "recitation_jumuah_friday_prayer": {
+    "name": "主麻拜第一拜诵聚礼章",
+    "notes": "",
+    "reference": "Sahih Muslim 879a; Sunan an-Nasa’i 1421",
+    "evidence": [
+      {
+        "collection": "Sahih Muslim",
+        "hadithNumber": "879a",
+        "grade": "sahih",
+        "evidenceType": "prophetic_practice"
+      },
+      {
+        "collection": "Sunan an-Nasa’i",
+        "hadithNumber": "1421",
+        "grade": "sahih",
+        "evidenceType": "prophetic_practice",
+        "grader": "Darussalam"
+      }
+    ],
+    "authenticity": "sahih"
+  },
+  "recitation_munafiqun_friday_prayer": {
+    "name": "主麻拜第二拜诵伪信者章",
+    "notes": "",
+    "reference": "Sahih Muslim 879a; Sunan an-Nasa’i 1421",
+    "evidence": [
+      {
+        "collection": "Sahih Muslim",
+        "hadithNumber": "879a",
+        "grade": "sahih",
+        "evidenceType": "prophetic_practice"
+      },
+      {
+        "collection": "Sunan an-Nasa’i",
+        "hadithNumber": "1421",
+        "grade": "sahih",
+        "evidenceType": "prophetic_practice",
+        "grader": "Darussalam"
+      }
+    ],
+    "authenticity": "sahih"
+  },
+  "recitation_ala_eid_prayer": {
+    "name": "第一拜诵至尊章",
+    "notes": "",
+    "reference": "Sahih Muslim 878a",
+    "evidence": [
+      {
+        "collection": "Sahih Muslim",
+        "hadithNumber": "878a",
+        "grade": "sahih",
+        "evidenceType": "prophetic_practice"
+      }
+    ],
+    "authenticity": "sahih"
+  },
+  "recitation_ghashiyah_eid_prayer": {
+    "name": "第二拜诵大灾章",
+    "notes": "",
+    "reference": "Sahih Muslim 878a",
+    "evidence": [
+      {
+        "collection": "Sahih Muslim",
+        "hadithNumber": "878a",
+        "grade": "sahih",
+        "evidenceType": "prophetic_practice"
+      }
+    ],
+    "authenticity": "sahih"
+  },
+  "recitation_ala_friday_prayer": {
+    "name": "第一拜诵至尊章",
+    "notes": "",
+    "reference": "Sahih Muslim 878a",
+    "evidence": [
+      {
+        "collection": "Sahih Muslim",
+        "hadithNumber": "878a",
+        "grade": "sahih",
+        "evidenceType": "prophetic_practice"
+      }
+    ],
+    "authenticity": "sahih"
+  },
+  "recitation_ghashiyah_friday_prayer": {
+    "name": "第二拜诵大灾章",
+    "notes": "",
+    "reference": "Sahih Muslim 878a",
+    "evidence": [
+      {
+        "collection": "Sahih Muslim",
+        "hadithNumber": "878a",
+        "grade": "sahih",
+        "evidenceType": "prophetic_practice"
+      }
+    ],
+    "authenticity": "sahih"
+  },
+  "recitation_kafirun_fajr_sunnah": {
+    "name": "晨礼前圣行拜第一拜诵不信道者章",
+    "notes": "",
+    "reference": "Sahih Muslim 726",
+    "evidence": [
+      {
+        "collection": "Sahih Muslim",
+        "hadithNumber": "726",
+        "grade": "sahih",
+        "evidenceType": "prophetic_practice"
+      }
+    ],
+    "authenticity": "sahih"
+  },
+  "recitation_ikhlas_fajr_sunnah": {
+    "name": "晨礼前圣行拜第二拜诵忠诚章",
+    "notes": "",
+    "reference": "Sahih Muslim 726",
+    "evidence": [
+      {
+        "collection": "Sahih Muslim",
+        "hadithNumber": "726",
+        "grade": "sahih",
+        "evidenceType": "prophetic_practice"
+      }
+    ],
+    "authenticity": "sahih"
+  },
+  "recitation_baqarah_136_fajr_sunnah": {
+    "name": "晨礼前圣行拜第一拜诵黄牛章136节",
+    "notes": "",
+    "reference": "Sahih Muslim 727",
+    "evidence": [
+      {
+        "collection": "Sahih Muslim",
+        "hadithNumber": "727",
+        "grade": "sahih",
+        "evidenceType": "prophetic_practice"
+      }
+    ],
+    "authenticity": "sahih"
+  },
+  "recitation_al_imran_52_or_64_fajr_sunnah": {
+    "name": "晨礼前圣行拜第二拜诵仪姆兰家属章52或64节",
+    "notes": "传述提到第52节，另一版本提到第64节；并非诵读两者之间的全部经文。",
+    "reference": "Sahih Muslim 727",
+    "evidence": [
+      {
+        "collection": "Sahih Muslim",
+        "hadithNumber": "727",
+        "grade": "sahih",
+        "evidenceType": "prophetic_practice"
+      }
+    ],
+    "authenticity": "sahih",
+    "verseSelections": [
+      {
+        "surahNumber": 3,
+        "startVerse": 52,
+        "endVerse": 52
+      },
+      {
+        "surahNumber": 3,
+        "startVerse": 64,
+        "endVerse": 64
+      }
+    ]
+  },
+  "recitation_mulk_general_virtue": {
+    "name": "国权章：代求的普遍功德",
+    "notes": "良好级传述确立其代求与获恕功德，但未规定特定日期或睡前时段。",
+    "reference": "Jami at-Tirmidhi 2891",
+    "evidence": [
+      {
+        "collection": "Jami at-Tirmidhi",
+        "hadithNumber": "2891",
+        "grade": "hasan",
+        "evidenceType": "general_virtue"
+      }
+    ],
+    "authenticity": "hasan"
+  },
+  "recitation_fatihah_ruqyah": {
+    "name": "开端章用于鲁格雅",
+    "notes": "诵读开端章作鲁格雅。传述描述其用于毒咬或蜇伤，但未规定固定重复次数。",
+    "reference": "Sahih al-Bukhari 5736; Sahih al-Bukhari 5737; Sahih al-Bukhari 5749",
+    "evidence": [
+      {
+        "collection": "Sahih al-Bukhari",
+        "hadithNumber": "5736",
+        "grade": "sahih",
+        "evidenceType": "prophetic_practice"
+      },
+      {
+        "collection": "Sahih al-Bukhari",
+        "hadithNumber": "5737",
+        "grade": "sahih",
+        "evidenceType": "prophetic_practice"
+      },
+      {
+        "collection": "Sahih al-Bukhari",
+        "hadithNumber": "5749",
+        "grade": "sahih",
+        "evidenceType": "prophetic_practice"
+      }
+    ],
+    "authenticity": "sahih"
+  },
+  "recitation_qaf_fajr": {
+    "name": "晨礼中诵读戛弗章",
+    "notes": "可靠传述记载在晨礼中诵读，但未规定每天固定采用。",
+    "reference": "Sahih Muslim 458a; Sahih Muslim 458b; Sunan an-Nasa’i 949",
+    "evidence": [
+      {
+        "collection": "Sahih Muslim",
+        "hadithNumber": "458a",
+        "grade": "sahih",
+        "evidenceType": "prophetic_practice"
+      },
+      {
+        "collection": "Sahih Muslim",
+        "hadithNumber": "458b",
+        "grade": "sahih",
+        "evidenceType": "prophetic_practice"
+      },
+      {
+        "collection": "Sunan an-Nasa’i",
+        "hadithNumber": "949",
+        "grade": "hasan",
+        "evidenceType": "prophetic_practice",
+        "grader": "Darussalam"
+      }
+    ],
+    "authenticity": "sahih"
+  },
+  "recitation_qaf_friday_sermon": {
+    "name": "主麻日演讲中诵读戛弗章",
+    "notes": "这是主麻日演讲情境中的做法，不是个人主麻日固定诵读安排。",
+    "reference": "Sahih Muslim 872a; Sahih Muslim 872b; Sunan an-Nasa’i 1411",
+    "evidence": [
+      {
+        "collection": "Sahih Muslim",
+        "hadithNumber": "872a",
+        "grade": "sahih",
+        "evidenceType": "prophetic_practice"
+      },
+      {
+        "collection": "Sahih Muslim",
+        "hadithNumber": "872b",
+        "grade": "sahih",
+        "evidenceType": "prophetic_practice"
+      },
+      {
+        "collection": "Sunan an-Nasa’i",
+        "hadithNumber": "1411",
+        "grade": "sahih",
+        "evidenceType": "prophetic_practice",
+        "grader": "Darussalam"
+      }
+    ],
+    "authenticity": "sahih"
+  },
+  "recitation_qaf_eid_prayer": {
+    "name": "会礼第一拜诵读戛弗章",
+    "notes": "这是会礼中有可靠依据的一组替代诵读。",
+    "reference": "Sahih Muslim 891a; Sahih Muslim 891b",
+    "evidence": [
+      {
+        "collection": "Sahih Muslim",
+        "hadithNumber": "891a",
+        "grade": "sahih",
+        "evidenceType": "prophetic_practice"
+      },
+      {
+        "collection": "Sahih Muslim",
+        "hadithNumber": "891b",
+        "grade": "sahih",
+        "evidenceType": "prophetic_practice"
+      }
+    ],
+    "authenticity": "sahih"
+  },
+  "recitation_qamar_eid_prayer": {
+    "name": "会礼第二拜诵读月亮章",
+    "notes": "这是会礼中有可靠依据的一组替代诵读。",
+    "reference": "Sahih Muslim 891a; Sahih Muslim 891b",
+    "evidence": [
+      {
+        "collection": "Sahih Muslim",
+        "hadithNumber": "891a",
+        "grade": "sahih",
+        "evidenceType": "prophetic_practice"
+      },
+      {
+        "collection": "Sahih Muslim",
+        "hadithNumber": "891b",
+        "grade": "sahih",
+        "evidenceType": "prophetic_practice"
+      }
+    ],
+    "authenticity": "sahih"
+  },
+  "recitation_tur_maghrib": {
+    "name": "昏礼中诵读山岳章",
+    "notes": "可靠传述记载先知曾在昏礼中诵读此章，但不表示每次昏礼都必须诵读。",
+    "reference": "Sahih al-Bukhari 765; Sahih al-Bukhari 4854",
+    "evidence": [
+      {
+        "collection": "Sahih al-Bukhari",
+        "hadithNumber": "765",
+        "grade": "sahih",
+        "evidenceType": "prophetic_practice"
+      },
+      {
+        "collection": "Sahih al-Bukhari",
+        "hadithNumber": "4854",
+        "grade": "sahih",
+        "evidenceType": "prophetic_practice"
+      }
+    ],
+    "authenticity": "sahih"
+  },
+  "recitation_mursalat_maghrib": {
+    "name": "昏礼中诵读天使章",
+    "notes": "可靠传述记载在昏礼中诵读此章，但未规定固定频率。",
+    "reference": "Sahih al-Bukhari 763",
+    "evidence": [
+      {
+        "collection": "Sahih al-Bukhari",
+        "hadithNumber": "763",
+        "grade": "sahih",
+        "evidenceType": "prophetic_practice"
+      }
+    ],
+    "authenticity": "sahih"
+  },
+  "recitation_dukhan_maghrib": {
+    "name": "昏礼中诵读烟雾章",
+    "notes": "可靠传述记载在昏礼中诵读此章。未采用关于主麻夜诵读的弱传述。",
+    "reference": "Sunan an-Nasa’i 988",
+    "evidence": [
+      {
+        "collection": "Sunan an-Nasa’i",
+        "hadithNumber": "988",
+        "grade": "sahih",
+        "evidenceType": "prophetic_practice",
+        "grader": "Darussalam"
+      }
+    ],
+    "authenticity": "sahih"
+  },
+  "recitation_fatihah_every_rakah": {
+    "name": "每一拜诵读开端章",
+    "notes": "每一拜都诵读开端章。这是礼拜的核心要求，不是可选提醒安排。",
+    "reference": "Sahih Muslim 396c",
+    "evidence": [
+      {
+        "collection": "Sahih Muslim",
+        "hadithNumber": "396c",
+        "grade": "sahih",
+        "evidenceType": "prophetic_practice"
+      }
+    ],
+    "authenticity": "sahih"
+  },
+  "recitation_ala_witr": {
+    "name": "奇数拜第一拜诵至尊章",
+    "notes": "该传述描述三拜奇数拜中的三章顺序。",
+    "reference": "Sunan an-Nasa’i 1703",
+    "evidence": [
+      {
+        "collection": "Sunan an-Nasa’i",
+        "hadithNumber": "1703",
+        "grade": "sahih",
+        "evidenceType": "companion_practice",
+        "grader": "Darussalam",
+        "note": "Practice of Ibn Abbas"
+      }
+    ],
+    "authenticity": "sahih",
+    "evidenceType": "companion_practice"
+  },
+  "recitation_kafirun_witr": {
+    "name": "奇数拜第二拜诵不信道者章",
+    "notes": "该传述描述三拜奇数拜中的三章顺序。",
+    "reference": "Sunan an-Nasa’i 1703",
+    "evidence": [
+      {
+        "collection": "Sunan an-Nasa’i",
+        "hadithNumber": "1703",
+        "grade": "sahih",
+        "evidenceType": "companion_practice",
+        "grader": "Darussalam",
+        "note": "Practice of Ibn Abbas"
+      }
+    ],
+    "authenticity": "sahih",
+    "evidenceType": "companion_practice"
+  },
+  "recitation_ikhlas_witr": {
+    "name": "奇数拜第三拜诵忠诚章",
+    "notes": "该传述描述三拜奇数拜中的三章顺序。",
+    "reference": "Sunan an-Nasa’i 1703",
+    "evidence": [
+      {
+        "collection": "Sunan an-Nasa’i",
+        "hadithNumber": "1703",
+        "grade": "sahih",
+        "evidenceType": "companion_practice",
+        "grader": "Darussalam",
+        "note": "Practice of Ibn Abbas"
+      }
+    ],
+    "authenticity": "sahih",
+    "evidenceType": "companion_practice"
+  }
+}
