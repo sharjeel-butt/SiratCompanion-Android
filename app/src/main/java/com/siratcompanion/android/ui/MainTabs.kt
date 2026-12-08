@@ -77,6 +77,7 @@ import com.siratcompanion.android.ui.screens.MosqueFinderScreen
 import com.siratcompanion.android.ui.screens.NotificationCenterScreen
 import com.siratcompanion.android.ui.screens.PrayersScreen
 import com.siratcompanion.android.ui.screens.PrayerProgressScreen
+import com.siratcompanion.android.ui.screens.PrivacyPolicyScreen
 import com.siratcompanion.android.ui.screens.TasbihProgressDetailsScreen
 import com.siratcompanion.android.ui.screens.QiblaScreen
 import com.siratcompanion.android.ui.screens.QuranScreen
@@ -489,6 +490,15 @@ composable("progress") {
                             onBack = { navController.popBackStack() }
                         ) {
                             LicensesScreen()
+                        }
+                    }
+                    composable("privacy") {
+                        SecondaryPage(
+                            titleKey = "privacy_title",
+                            title = "Privacy Policy",
+                            onBack = { navController.popBackStack() }
+                        ) {
+                            PrivacyPolicyScreen()
                         }
                     }
                 }
