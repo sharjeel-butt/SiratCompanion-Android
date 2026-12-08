@@ -16,8 +16,8 @@ android {
         applicationId = "com.siratcompanion.android"
         minSdk = 24
         targetSdk = 36
-        versionCode = 4000014
-        versionName = "4.1.4"
+        versionCode = 4000015
+        versionName = "4.1.5"
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
 
         vectorDrawables.useSupportLibrary = true

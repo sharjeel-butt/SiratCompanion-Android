@@ -71,7 +71,11 @@ import kotlinx.coroutines.launch
  * HarmonyOS page keeps.
  */
 @Composable
-fun CalendarScreen(modifier: Modifier = Modifier) {
+fun CalendarScreen(
+    modifier: Modifier = Modifier,
+    targetGregorianDate: LocalDate? = null,
+    onTargetConsumed: () -> Unit = {}
+) {
     val colors = LocalThemeColors.current
     val strings = LocalStrings.current
     val language = strings.languageTag
@@ -432,3 +436,5 @@ private fun CustomEventSheet(existing: CustomEvent?, offset: Int, onDismiss: () 
         }
     }
 }
+
+

@@ -256,7 +256,7 @@ private fun HomeInsightsSection(onNavigate: (String) -> Unit, isFriday: Boolean)
       QadaHomeBanner(onNavigate)
       RecommendedRecitationsCard(onNavigate = onNavigate, isFriday = isFriday)
       DuasCard(onNavigate, isFriday = isFriday)
-      CustomEventsCard()
+      CustomEventsCard(onNavigate)
       Next3DaysPreview(onNavigate)
   }
 }
@@ -3333,7 +3333,7 @@ private fun buildPrayerGroups(bound: List<Tasbih>, strings: Strings): List<Praye
 // ============================================================
 
 @Composable
-private fun CustomEventsCard() {
+private fun CustomEventsCard(onNavigate: (String) -> Unit) {
   val colors = LocalThemeColors.current
   val strings = LocalStrings.current
   val hijriOffset = AppState.hijriOffset
@@ -4450,3 +4450,5 @@ private fun sourceShortLabel(
   translate: (String) -> String
 ): String =
   SettingsHelper.getCalcSourceShortLabel(source, translate)
+
+

@@ -75,7 +75,7 @@ object PrivacyPolicyProvider {
 
     private const val TAG = "PrivacyPolicyProvider"
 
-    const val BASE_URL = "https://sharjeel-butt.github.io/SiratCompanion-HOS/"
+    const val BASE_URL = "https://sharjeel-butt.github.io/SiratCompanion-Android/"
 
     const val LAST_UPDATED = "October 27, 2026"
 

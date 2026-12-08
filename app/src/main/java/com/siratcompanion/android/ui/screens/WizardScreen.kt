@@ -252,6 +252,7 @@ fun WizardScreen(onFinish: () -> Unit, modifier: Modifier = Modifier) {
     var selectedLanguage by rememberSaveable { mutableStateOf(L.currentOverride()) }
     var privacyAccepted by rememberSaveable { mutableStateOf(false) }
     var policyText by remember { mutableStateOf("") }
+    var showOfflinePrivacyPolicy by rememberSaveable { mutableStateOf(false) }
     var selectedTheme by rememberSaveable {
         mutableStateOf(ThemePreset.SIRAT.value)
     }
@@ -738,10 +739,9 @@ fun WizardScreen(onFinish: () -> Unit, modifier: Modifier = Modifier) {
                                     onPick = { pickLanguage(it) }
                                 )
                                 WizardStep.PRIVACY -> PrivacyStep(
-                                    policyText = policyText,
                                     accepted = privacyAccepted,
                                     onToggle = { privacyAccepted = !privacyAccepted },
-                                    onViewFull = { openPolicy() }
+                                    onViewFull = { showOfflinePrivacyPolicy = true }
                                 )
                                 WizardStep.THEME -> ThemeStep(
                                     selectedId = selectedTheme,
@@ -850,8 +850,14 @@ fun WizardScreen(onFinish: () -> Unit, modifier: Modifier = Modifier) {
                 )
                 WizardPicker.NONE -> Unit
             }
+            if (showOfflinePrivacyPolicy) {
+                OfflinePrivacyPolicyOverlay(
+                    policyText = policyText,
+                    onClose = { showOfflinePrivacyPolicy = false },
+                    onViewOnline = { openPolicy() }
+                )
+            }
         }
-
         if (showGpsOffDialog) {
             InfoDialog(
                 title = localize("dialog_gps_off_title"),
@@ -1108,7 +1114,6 @@ private fun languageOptions(t: (String) -> String): List<LanguageOption> =
 
 @Composable
 private fun PrivacyStep(
-    policyText: String,
     accepted: Boolean,
     onToggle: () -> Unit,
     onViewFull: () -> Unit
@@ -1116,72 +1121,135 @@ private fun PrivacyStep(
     val colors = LocalThemeColors.current
     val t = LocalWizardText.current
     val pad = screenPadding()
-    val shape = RoundedCornerShape(14.dp)
-
     Column(
-        modifier = Modifier
-            .fillMaxSize()
-            .padding(start = pad, end = pad, bottom = 12.dp)
+        modifier = Modifier.fillMaxSize().verticalScroll(rememberScrollState())
+            .padding(start = pad, end = pad, bottom = 24.dp)
     ) {
-        Box(
-            modifier = Modifier
-                .fillMaxWidth()
-                .weight(1f)
-                .clip(shape)
-                .background(colors.cardDark)
-                .border(1.dp, colors.borderSoft, shape)
+        Column(
+            modifier = Modifier.fillMaxWidth().shadow(6.dp, RoundedCornerShape(24.dp))
+                .clip(RoundedCornerShape(24.dp)).background(colors.cardDark)
+                .border(1.dp, colors.borderSoft, RoundedCornerShape(24.dp))
+                .padding(horizontal = 20.dp, vertical = 22.dp),
+            horizontalAlignment = Alignment.CenterHorizontally
         ) {
-            if (policyText.isNotEmpty()) {
-                Column(
-                    Modifier
-                        .fillMaxSize()
-                        .verticalScroll(rememberScrollState())
-                        .padding(16.dp)
-                ) {
-                    Text(
-                        text = policyText,
-                        color = colors.textWhite,
-                        fontSize = 13.sp,
-                        lineHeight = 20.sp,
-                        modifier = Modifier.fillMaxWidth()
-                    )
-                }
-            } else {
-                Box(Modifier.fillMaxSize(), contentAlignment = Alignment.Center) {
-                    CircularProgressIndicator(
-                        color = colors.accentGold,
-                        modifier = Modifier.size(32.dp)
-                    )
-                }
+            Box(
+                modifier = Modifier.size(58.dp).clip(RoundedCornerShape(19.dp))
+                    .background(colors.tintSoft)
+                    .border(1.dp, colors.borderSoft, RoundedCornerShape(19.dp)),
+                contentAlignment = Alignment.Center
+            ) {
+                Icon(painterResource(R.drawable.ic_check), null, tint = colors.accentGold,
+                    modifier = Modifier.size(26.dp))
+            }
+            Text(t("wizard_privacy_title"), color = colors.textWhite, fontSize = 20.sp,
+                fontWeight = FontWeight.Bold, textAlign = TextAlign.Center,
+                modifier = Modifier.fillMaxWidth().padding(top = 16.dp))
+            Text(t("wizard_privacy_desc"), color = colors.textMuted, fontSize = 13.sp,
+                lineHeight = 20.sp, textAlign = TextAlign.Center,
+                modifier = Modifier.fillMaxWidth().padding(top = 7.dp))
+        }
+        Row(
+            modifier = Modifier.fillMaxWidth().padding(top = 12.dp)
+                .clip(RoundedCornerShape(18.dp)).background(colors.cardDark)
+                .border(1.dp, colors.borderSoft, RoundedCornerShape(18.dp))
+                .clickable(onClick = onViewFull).padding(16.dp),
+            verticalAlignment = Alignment.CenterVertically,
+            horizontalArrangement = Arrangement.spacedBy(14.dp)
+        ) {
+            Box(Modifier.size(42.dp).clip(RoundedCornerShape(13.dp)).background(colors.tintSoft),
+                contentAlignment = Alignment.Center) {
+                Icon(painterResource(R.drawable.ic_chevron_right), null, tint = colors.accentGold,
+                    modifier = Modifier.size(18.dp).rotate(if (LocalLayoutDirection.current == LayoutDirection.Rtl) 180f else 0f))
+            }
+            Column(Modifier.weight(1f)) {
+                Text(t("privacy_view_full"), color = colors.textWhite, fontSize = 15.sp,
+                    fontWeight = FontWeight.Bold, modifier = Modifier.fillMaxWidth())
+                Text(t("wizard_privacy_desc"), color = colors.textMuted, fontSize = 11.sp,
+                    maxLines = 2, overflow = TextOverflow.Ellipsis,
+                    modifier = Modifier.fillMaxWidth().padding(top = 3.dp))
+            }
+            Icon(painterResource(R.drawable.ic_chevron_right), null, tint = colors.textMuted,
+                modifier = Modifier.size(16.dp).rotate(if (LocalLayoutDirection.current == LayoutDirection.Rtl) 180f else 0f))
+        }
+        Row(
+            modifier = Modifier.fillMaxWidth().padding(top = 12.dp)
+                .shadow(if (accepted) 6.dp else 3.dp, RoundedCornerShape(18.dp))
+                .clip(RoundedCornerShape(18.dp))
+                .background(if (accepted) colors.tintSoft else colors.cardDark)
+                .border(1.dp, if (accepted) colors.accentGold else colors.borderSoft, RoundedCornerShape(18.dp))
+                .clickable(onClick = onToggle).padding(horizontal = 16.dp, vertical = 17.dp),
+            verticalAlignment = Alignment.CenterVertically,
+            horizontalArrangement = Arrangement.spacedBy(14.dp)
+        ) {
+            Box(
+                modifier = Modifier.size(30.dp).clip(RoundedCornerShape(10.dp))
+                    .background(if (accepted) colors.accentGold else colors.tintSoft)
+                    .border(1.5.dp, if (accepted) colors.accentGold else colors.borderStrong, RoundedCornerShape(10.dp)),
+                contentAlignment = Alignment.Center
+            ) {
+                if (accepted) Icon(painterResource(R.drawable.ic_check), null,
+                    tint = colors.textOnAccent, modifier = Modifier.size(16.dp))
+            }
+            Text(t("privacy_agree_label"), color = colors.textWhite, fontSize = 14.sp,
+                lineHeight = 20.sp, fontWeight = if (accepted) FontWeight.Medium else FontWeight.Normal,
+                modifier = Modifier.weight(1f))
+            if (accepted) {
+                Text(t("wizard_next"), color = colors.accentGold, fontSize = 11.sp,
+                    fontWeight = FontWeight.Bold,
+                    modifier = Modifier.clip(RoundedCornerShape(10.dp)).background(colors.tintSoft)
+                        .padding(horizontal = 9.dp, vertical = 5.dp))
             }
         }
+    }
+}
 
-        Row(
-            modifier = Modifier.fillMaxWidth().padding(top = 16.dp, bottom = 8.dp),
-            verticalAlignment = Alignment.CenterVertically,
-            horizontalArrangement = Arrangement.spacedBy(12.dp)
-        ) {
-            CheckSquare(checked = accepted, onToggle = onToggle)
-            Text(
-                text = t("privacy_agree_label"),
-                color = colors.textWhite,
-                fontSize = 13.sp,
-                modifier = Modifier.weight(1f).clickable(onClick = onToggle)
-            )
+@Composable
+private fun BoxScope.OfflinePrivacyPolicyOverlay(
+    policyText: String,
+    onClose: () -> Unit,
+    onViewOnline: () -> Unit
+) {
+    val colors = LocalThemeColors.current
+    val t = LocalWizardText.current
+    Column(Modifier.fillMaxSize().background(colors.cardDark)) {
+        Row(Modifier.fillMaxWidth().padding(horizontal = 18.dp, vertical = 15.dp),
+            verticalAlignment = Alignment.CenterVertically) {
+            Box(Modifier.size(44.dp).clip(RoundedCornerShape(14.dp)).background(colors.tintSoft),
+                contentAlignment = Alignment.Center) {
+                Icon(painterResource(R.drawable.ic_check), null, tint = colors.accentGold,
+                    modifier = Modifier.size(22.dp))
+            }
+            Text(t("wizard_privacy_title"), color = colors.textWhite, fontSize = 20.sp,
+                fontWeight = FontWeight.Bold, maxLines = 2, overflow = TextOverflow.Ellipsis,
+                modifier = Modifier.weight(1f).padding(horizontal = 12.dp))
+            Button(onClick = onClose, shape = RoundedCornerShape(12.dp),
+                colors = ButtonDefaults.buttonColors(containerColor = colors.tintSoft, contentColor = colors.accentGold),
+                contentPadding = PaddingValues(horizontal = 14.dp), modifier = Modifier.height(40.dp)) {
+                Text(t("cancel"), fontSize = 13.sp, fontWeight = FontWeight.Medium)
+            }
         }
-
-        Row(
-            modifier = Modifier.fillMaxWidth().padding(bottom = 4.dp),
-            horizontalArrangement = Arrangement.Start
-        ) {
-            Text(
-                text = t("privacy_view_full"),
-                color = colors.accentGold,
-                fontSize = 11.sp,
-                textDecoration = TextDecoration.Underline,
-                modifier = Modifier.clickable(onClick = onViewFull)
-            )
+        HorizontalDivider(color = colors.borderSoft)
+        if (policyText.isNotEmpty()) {
+            Text(policyText, color = colors.textWhite, fontSize = 13.sp, lineHeight = 21.sp,
+                textAlign = TextAlign.Start,
+                modifier = Modifier.fillMaxWidth().weight(1f).verticalScroll(rememberScrollState())
+                    .padding(horizontal = if (Breakpoints.isTablet(currentBreakpoint())) 32.dp else 20.dp,
+                        vertical = 18.dp))
+        } else {
+            Column(Modifier.fillMaxWidth().weight(1f).padding(24.dp),
+                horizontalAlignment = Alignment.CenterHorizontally,
+                verticalArrangement = Arrangement.Center) {
+                CircularProgressIndicator(color = colors.accentGold, modifier = Modifier.size(36.dp))
+                Text(t("wizard_privacy_desc"), color = colors.textMuted, fontSize = 13.sp,
+                    textAlign = TextAlign.Center, modifier = Modifier.padding(top = 14.dp))
+            }
         }
+        Button(onClick = onViewOnline, modifier = Modifier.fillMaxWidth().height(48.dp)
+            .padding(horizontal = 20.dp), shape = RoundedCornerShape(14.dp),
+            colors = ButtonDefaults.buttonColors(containerColor = colors.tintSoft, contentColor = colors.accentGold)) {
+            Text(t("privacy_view_full"), fontSize = 14.sp, fontWeight = FontWeight.Medium)
+        }
+        Spacer(Modifier.height(18.dp))
     }
 }
 

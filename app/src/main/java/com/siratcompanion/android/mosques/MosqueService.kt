@@ -55,7 +55,7 @@ object MosqueService {
     private const val TAG = "MosqueService"
 
     private const val CDN_BASE_URL =
-        "https://cdn.jsdelivr.net/gh/sharjeel-butt/SiratCompanion-HOS@master/mosques-data/"
+        "https://cdn.jsdelivr.net/gh/sharjeel-butt/SiratCompanion-Android@main/mosques-data/"
 
     /** Below this a downloaded pack is considered corrupt (original: `10240`). */
     private const val MIN_VALID_BYTES = 10_240L

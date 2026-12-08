@@ -36,6 +36,7 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
+import java.time.LocalDate
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
@@ -121,6 +122,7 @@ fun MainTabs(onExit: () -> Unit = {}) {
     val colors = LocalThemeColors.current
     val strings = LocalStrings.current
     val navController = rememberNavController()
+      var targetCalendarDate by remember { mutableStateOf<LocalDate?>(null) }
     val backStackEntry by navController.currentBackStackEntryAsState()
     val currentRoute = backStackEntry?.destination?.route
 
@@ -289,14 +291,28 @@ fun MainTabs(onExit: () -> Unit = {}) {
                 ) {
                     // ---------------- primary tabs ----------------
                     composable("home") {
-                        HomeScreen(onNavigate = { route -> navController.navigate(route) })
+                        HomeScreen(onNavigate = { route ->
+                              if (route.startsWith("calendar-date/")) {
+                                  targetCalendarDate = runCatching {
+                                      LocalDate.parse(route.removePrefix("calendar-date/"))
+                                  }.getOrNull()
+                                  if (targetCalendarDate != null) navigateToPrimaryTab("calendar")
+                              } else {
+                                  navController.navigate(route)
+                              }
+                          })
                     }
                     composable("prayers") {
                           PrayersScreen(onNavigate = { route ->
                               navController.navigate(if (route == "settings") "settings/prayer-times" else route)
                           })
                       }
-                    composable("calendar") { CalendarScreen() }
+                    composable("calendar") {
+                          CalendarScreen(
+                              targetGregorianDate = targetCalendarDate,
+                              onTargetConsumed = { targetCalendarDate = null }
+                          )
+                      }
                     composable("qibla") { QiblaScreen() }
                     composable("tasbih") { TasbihScreen() }
                     composable(
@@ -773,3 +789,5 @@ private fun SecondaryPage(
         }
     }
 }
+
+
