@@ -108,11 +108,11 @@
 
 <script>
     (function () {
-        const RAW_BASE =
-            'https://raw.githubusercontent.com/sharjeel-butt/SiratCompanion-Android/master/app/src/main/assets/legal/privacy/privacy';
+		const RAW_BASE =
+			'https://raw.githubusercontent.com/sharjeel-butt/SiratCompanion-Android/main/app/src/main/assets/legal/privacy';
 
-        const LANG = '{{ page.lang }}';
-        const URL = `${RAW_BASE}/privacy_${LANG}.json`;
+		const LANG = '{{ page.lang | default: "en" }}';
+		const URL = `${RAW_BASE}/privacy_${LANG}.json`;
 
         const loader = document.getElementById('loader');
         const errorEl = document.getElementById('error');

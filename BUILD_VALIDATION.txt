@@ -1,7 +1,0 @@
-Validation performed:
-- Source paths preserved relative to D:/GitHub.
-- Kotlin delimiter consistency passed for all changed files.
-- ZIP CRC/integrity validation passed.
-- Gradle compilation was attempted with :app:compileDebugKotlin.
-- Compilation could not run because the supplied source set did not include gradlew, Gradle wrapper files, root build scripts, or a system Gradle installation.
-This package therefore MUST NOT be represented as compile-verified.
