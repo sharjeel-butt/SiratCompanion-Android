@@ -1263,8 +1263,23 @@ private fun PrayerRowCard(
         }
 
         Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(6.dp)) {
-            if (tasbihCount > 0) PrayerBindingPill("⁙", tasbihCount, colors, onOpenTasbih)
-            if (duaCount > 0) PrayerBindingPill("♧", duaCount, colors, onOpenDuas)
+            if (tasbihCount > 0) {
+                PrayerBindingPill(
+                    iconRes = R.drawable.tab_tasbih,
+                    count = tasbihCount,
+                    colors = colors,
+                    onClick = onOpenTasbih
+                )
+            }
+
+            if (duaCount > 0) {
+                PrayerBindingPill(
+                    iconRes = R.drawable.ic_dua,
+                    count = duaCount,
+                    colors = colors,
+                    onClick = onOpenDuas
+                )
+            }
             Text(
                 text = ClockFormatHelper.reformat(prayer.time),
                 color = if (isNext) colors.accentGold else colors.textWhite,
@@ -1278,18 +1293,39 @@ private fun PrayerRowCard(
 }
 
 @Composable
-private fun PrayerBindingPill(icon: String, count: Int, colors: ThemeColors, onClick: () -> Unit) {
+private fun PrayerBindingPill(
+    iconRes: Int,
+    count: Int,
+    colors: ThemeColors,
+    onClick: () -> Unit
+) {
     Row(
-        Modifier.height(32.dp).clip(CircleShape).background(colors.tintSubtle)
-            .border(1.dp, colors.borderSoft, CircleShape).clickable(onClick = onClick)
+        modifier = Modifier
+            .height(32.dp)
+            .clip(CircleShape)
+            .background(colors.tintSubtle)
+            .border(1.dp, colors.borderSoft, CircleShape)
+            .clickable(onClick = onClick)
             .padding(horizontal = 10.dp),
         verticalAlignment = Alignment.CenterVertically,
         horizontalArrangement = Arrangement.spacedBy(4.dp)
     ) {
-        Text(icon, color = colors.accentGold, fontSize = 14.sp)
-        Text("$count", color = colors.accentGold, fontSize = 13.sp, fontWeight = FontWeight.Bold)
+        Icon(
+            painter = painterResource(iconRes),
+            contentDescription = null,
+            tint = colors.accentGold,
+            modifier = Modifier.size(14.dp)
+        )
+
+        Text(
+            text = count.toString(),
+            color = colors.accentGold,
+            fontSize = 13.sp,
+            fontWeight = FontWeight.Bold
+        )
     }
 }
+
 private fun markedAtSuffix(date: Date, prayerId: String): String {
     val dateKey = PrayerManager.getDateKeyForDate(date)
     val markedAt = PrayerManager.getMarkedAt(dateKey, prayerId) ?: return ""

@@ -214,4 +214,25 @@ object TasbihThemes {
     /** Palette for [color]; amber if the map is ever missing an entry. */
     fun palette(color: TasbihColor): BeadColors =
         THEME_PALETTES[color] ?: THEME_PALETTES.getValue(TasbihColor.AMBER)
+
+    /** Returns bead shades for the exact editor preset, including Harmony catalog colors. */
+    fun paletteForPreset(id: String): BeadColors {
+        TASBIH_THEME_PRESETS.firstOrNull { it.id == id }?.let { return palette(it.color) }
+        val swatch = CATALOG_TASBIH_PRESETS[id]?.second ?: return palette(TasbihColor.AMBER)
+        val rgb = swatch.removePrefix("#").toIntOrNull(16) ?: return palette(TasbihColor.AMBER)
+        fun channel(shift: Int) = (rgb shr shift) and 0xFF
+        fun mix(value: Int, target: Int, amount: Float) =
+            (value + (target - value) * amount).toInt().coerceIn(0, 255)
+        fun hex(r: Int, g: Int, b: Int) =
+            String.format(java.util.Locale.US, "#%02X%02X%02X", r, g, b)
+        val r = channel(16); val g = channel(8); val b = channel(0)
+        return BeadColors(
+            hi = hex(mix(r, 255, .55f), mix(g, 255, .55f), mix(b, 255, .55f)),
+            base = hex(r, g, b),
+            lo = hex(mix(r, 0, .48f), mix(g, 0, .48f), mix(b, 0, .48f))
+        )
+    }
+
 }
+
+

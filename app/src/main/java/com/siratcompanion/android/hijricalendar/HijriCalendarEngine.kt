@@ -37,3 +37,5 @@ interface HijriCalendarEngine {
     /** True when the Hijri year is a leap year (has 355 days). */
     fun isLeapYear(year: Int): Boolean
 }
+
+

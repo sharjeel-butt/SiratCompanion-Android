@@ -1503,5 +1503,207 @@
       }
     ],
     "migration_status": "external_only"
+  },
+  {
+    "id": "recitation_kafirun_bedtime",
+    "contentType": "surah",
+    "surahNumber": 109,
+    "startVerse": 1,
+    "endVerse": null,
+    "occasion": "bedtime",
+    "recitationContext": "personal",
+    "repeatCount": 1,
+    "authenticity": "sahih",
+    "evidence": [
+      {
+        "collection": "Sunan Abi Dawud",
+        "hadithNumber": "5055",
+        "grade": "sahih",
+        "evidenceType": "prophetic_practice",
+        "grader": "Al-Albani"
+      },
+      {
+        "collection": "Jami at-Tirmidhi",
+        "hadithNumber": "3403",
+        "grade": "hasan",
+        "evidenceType": "prophetic_practice"
+      }
+    ],
+    "reference": "Sunan Abi Dawud 5055; Jami at-Tirmidhi 3403",
+    "sources": [
+      {
+        "type": "hadith",
+        "id": "abudawud:5055",
+        "role": "primary"
+      },
+      {
+        "type": "hadith",
+        "id": "tirmidhi:3403",
+        "role": "supporting"
+      }
+    ],
+    "migration_status": "ok"
+  },
+  {
+    "id": "recitation_sajdah_bedtime",
+    "contentType": "surah",
+    "surahNumber": 32,
+    "startVerse": 1,
+    "endVerse": null,
+    "occasion": "bedtime",
+    "recitationContext": "personal",
+    "repeatCount": 1,
+    "authenticity": "sahih",
+    "evidence": [
+      {
+        "collection": "Jami at-Tirmidhi",
+        "hadithNumber": "2892",
+        "grade": "sahih",
+        "evidenceType": "prophetic_practice"
+      },
+      {
+        "collection": "Al-Adab al-Mufrad",
+        "hadithNumber": "1209",
+        "grade": "sahih",
+        "evidenceType": "prophetic_practice"
+      }
+    ],
+    "reference": "Jami at-Tirmidhi 2892; Al-Adab al-Mufrad 1209",
+    "groupId": "sajdah_mulk_bedtime",
+    "sources": [
+      {
+        "type": "hadith",
+        "id": "tirmidhi:2892",
+        "role": "primary"
+      },
+      {
+        "type": "external",
+        "display": "Al-Adab al-Mufrad 1209",
+        "role": "supporting"
+      }
+    ],
+    "migration_status": "partial"
+  },
+  {
+    "id": "recitation_mulk_bedtime",
+    "contentType": "surah",
+    "surahNumber": 67,
+    "startVerse": 1,
+    "endVerse": null,
+    "occasion": "bedtime",
+    "recitationContext": "personal",
+    "repeatCount": 1,
+    "authenticity": "sahih",
+    "evidence": [
+      {
+        "collection": "Jami at-Tirmidhi",
+        "hadithNumber": "2892",
+        "grade": "sahih",
+        "evidenceType": "prophetic_practice"
+      },
+      {
+        "collection": "Al-Adab al-Mufrad",
+        "hadithNumber": "1209",
+        "grade": "sahih",
+        "evidenceType": "prophetic_practice"
+      }
+    ],
+    "reference": "Jami at-Tirmidhi 2892; Al-Adab al-Mufrad 1209",
+    "groupId": "sajdah_mulk_bedtime",
+    "sources": [
+      {
+        "type": "hadith",
+        "id": "tirmidhi:2892",
+        "role": "primary"
+      },
+      {
+        "type": "external",
+        "display": "Al-Adab al-Mufrad 1209",
+        "role": "supporting"
+      }
+    ],
+    "migration_status": "partial"
+  },
+  {
+    "id": "recitation_isra_bedtime",
+    "contentType": "surah",
+    "surahNumber": 17,
+    "startVerse": 1,
+    "endVerse": null,
+    "occasion": "bedtime",
+    "recitationContext": "personal",
+    "repeatCount": 1,
+    "authenticity": "hasan",
+    "evidence": [
+      {
+        "collection": "Jami at-Tirmidhi",
+        "hadithNumber": "2920",
+        "grade": "hasan",
+        "evidenceType": "prophetic_practice",
+        "grader": "Darussalam"
+      },
+      {
+        "collection": "Jami at-Tirmidhi",
+        "hadithNumber": "3405",
+        "grade": "hasan",
+        "evidenceType": "prophetic_practice"
+      }
+    ],
+    "reference": "Jami at-Tirmidhi 2920; Jami at-Tirmidhi 3405",
+    "groupId": "isra_zumar_bedtime",
+    "sources": [
+      {
+        "type": "hadith",
+        "id": "tirmidhi:2920",
+        "role": "primary"
+      },
+      {
+        "type": "hadith",
+        "id": "tirmidhi:3405",
+        "role": "supporting"
+      }
+    ],
+    "migration_status": "ok"
+  },
+  {
+    "id": "recitation_zumar_bedtime",
+    "contentType": "surah",
+    "surahNumber": 39,
+    "startVerse": 1,
+    "endVerse": null,
+    "occasion": "bedtime",
+    "recitationContext": "personal",
+    "repeatCount": 1,
+    "authenticity": "hasan",
+    "evidence": [
+      {
+        "collection": "Jami at-Tirmidhi",
+        "hadithNumber": "2920",
+        "grade": "hasan",
+        "evidenceType": "prophetic_practice",
+        "grader": "Darussalam"
+      },
+      {
+        "collection": "Jami at-Tirmidhi",
+        "hadithNumber": "3405",
+        "grade": "hasan",
+        "evidenceType": "prophetic_practice"
+      }
+    ],
+    "reference": "Jami at-Tirmidhi 2920; Jami at-Tirmidhi 3405",
+    "groupId": "isra_zumar_bedtime",
+    "sources": [
+      {
+        "type": "hadith",
+        "id": "tirmidhi:2920",
+        "role": "primary"
+      },
+      {
+        "type": "hadith",
+        "id": "tirmidhi:3405",
+        "role": "supporting"
+      }
+    ],
+    "migration_status": "ok"
   }
 ]

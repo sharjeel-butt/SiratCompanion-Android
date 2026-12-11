@@ -708,8 +708,22 @@
   "recitation_ala_witr": {
     "name": "Al-A‘la in the First Witr Rak‘ah",
     "notes": "This report describes the three-surah sequence practiced by Ibn Abbas for a three-rak‘ah Witr.",
-    "reference": "Sunan an-Nasa’i 1703",
+    "reference": "Sunan Ibn Majah 1171; Sunan Ibn Majah 1172; Sunan an-Nasa’i 1703",
     "evidence": [
+      {
+        "collection": "Sunan Ibn Majah",
+        "hadithNumber": "1171",
+        "grade": "sahih",
+        "evidenceType": "prophetic_practice",
+        "grader": "Darussalam"
+      },
+      {
+        "collection": "Sunan Ibn Majah",
+        "hadithNumber": "1172",
+        "grade": "sahih",
+        "evidenceType": "prophetic_practice",
+        "grader": "Darussalam"
+      },
       {
         "collection": "Sunan an-Nasa’i",
         "hadithNumber": "1703",
@@ -720,13 +734,27 @@
       }
     ],
     "authenticity": "sahih",
-    "evidenceType": "companion_practice"
+    "evidenceType": "prophetic_practice"
   },
   "recitation_kafirun_witr": {
     "name": "Al-Kafirun in the Second Witr Rak‘ah",
     "notes": "This report describes the three-surah sequence practiced by Ibn Abbas for a three-rak‘ah Witr.",
-    "reference": "Sunan an-Nasa’i 1703",
+    "reference": "Sunan Ibn Majah 1171; Sunan Ibn Majah 1172; Sunan an-Nasa’i 1703",
     "evidence": [
+      {
+        "collection": "Sunan Ibn Majah",
+        "hadithNumber": "1171",
+        "grade": "sahih",
+        "evidenceType": "prophetic_practice",
+        "grader": "Darussalam"
+      },
+      {
+        "collection": "Sunan Ibn Majah",
+        "hadithNumber": "1172",
+        "grade": "sahih",
+        "evidenceType": "prophetic_practice",
+        "grader": "Darussalam"
+      },
       {
         "collection": "Sunan an-Nasa’i",
         "hadithNumber": "1703",
@@ -737,13 +765,27 @@
       }
     ],
     "authenticity": "sahih",
-    "evidenceType": "companion_practice"
+    "evidenceType": "prophetic_practice"
   },
   "recitation_ikhlas_witr": {
     "name": "Al-Ikhlas in the Third Witr Rak‘ah",
     "notes": "This report describes the three-surah sequence practiced by Ibn Abbas for a three-rak‘ah Witr.",
-    "reference": "Sunan an-Nasa’i 1703",
+    "reference": "Sunan Ibn Majah 1171; Sunan Ibn Majah 1172; Sunan an-Nasa’i 1703",
     "evidence": [
+      {
+        "collection": "Sunan Ibn Majah",
+        "hadithNumber": "1171",
+        "grade": "sahih",
+        "evidenceType": "prophetic_practice",
+        "grader": "Darussalam"
+      },
+      {
+        "collection": "Sunan Ibn Majah",
+        "hadithNumber": "1172",
+        "grade": "sahih",
+        "evidenceType": "prophetic_practice",
+        "grader": "Darussalam"
+      },
       {
         "collection": "Sunan an-Nasa’i",
         "hadithNumber": "1703",
@@ -754,6 +796,109 @@
       }
     ],
     "authenticity": "sahih",
-    "evidenceType": "companion_practice"
+    "evidenceType": "prophetic_practice"
+  },
+  "recitation_kafirun_bedtime": {
+    "name": "Surah Al-Kafirun Before Sleep",
+    "notes": "Recite Surah Al-Kafirun and then sleep after completing it. The report describes it as a declaration of freedom from polytheism.",
+    "reference": "Sunan Abi Dawud 5055; Jami at-Tirmidhi 3403",
+    "evidence": [
+      {
+        "collection": "Sunan Abi Dawud",
+        "hadithNumber": "5055",
+        "grade": "sahih",
+        "evidenceType": "prophetic_practice",
+        "grader": "Al-Albani"
+      },
+      {
+        "collection": "Jami at-Tirmidhi",
+        "hadithNumber": "3403",
+        "grade": "hasan",
+        "evidenceType": "prophetic_practice"
+      }
+    ],
+    "authenticity": "sahih"
+  },
+  "recitation_sajdah_bedtime": {
+    "name": "Surah As-Sajdah Before Sleep",
+    "notes": "Recite Surah As-Sajdah before sleep together with Surah Al-Mulk.",
+    "reference": "Jami at-Tirmidhi 2892; Al-Adab al-Mufrad 1209",
+    "evidence": [
+      {
+        "collection": "Jami at-Tirmidhi",
+        "hadithNumber": "2892",
+        "grade": "sahih",
+        "evidenceType": "prophetic_practice"
+      },
+      {
+        "collection": "Al-Adab al-Mufrad",
+        "hadithNumber": "1209",
+        "grade": "sahih",
+        "evidenceType": "prophetic_practice"
+      }
+    ],
+    "authenticity": "sahih"
+  },
+  "recitation_mulk_bedtime": {
+    "name": "Surah Al-Mulk Before Sleep",
+    "notes": "Recite Surah Al-Mulk before sleep together with Surah As-Sajdah. This bedtime practice is distinct from the separate report about Al-Mulk’s intercession.",
+    "reference": "Jami at-Tirmidhi 2892; Al-Adab al-Mufrad 1209",
+    "evidence": [
+      {
+        "collection": "Jami at-Tirmidhi",
+        "hadithNumber": "2892",
+        "grade": "sahih",
+        "evidenceType": "prophetic_practice"
+      },
+      {
+        "collection": "Al-Adab al-Mufrad",
+        "hadithNumber": "1209",
+        "grade": "sahih",
+        "evidenceType": "prophetic_practice"
+      }
+    ],
+    "authenticity": "sahih"
+  },
+  "recitation_isra_bedtime": {
+    "name": "Surah Al-Isra Before Sleep",
+    "notes": "Recite Surah Al-Isra before sleep together with Surah Az-Zumar.",
+    "reference": "Jami at-Tirmidhi 2920; Jami at-Tirmidhi 3405",
+    "evidence": [
+      {
+        "collection": "Jami at-Tirmidhi",
+        "hadithNumber": "2920",
+        "grade": "hasan",
+        "evidenceType": "prophetic_practice",
+        "grader": "Darussalam"
+      },
+      {
+        "collection": "Jami at-Tirmidhi",
+        "hadithNumber": "3405",
+        "grade": "hasan",
+        "evidenceType": "prophetic_practice"
+      }
+    ],
+    "authenticity": "hasan"
+  },
+  "recitation_zumar_bedtime": {
+    "name": "Surah Az-Zumar Before Sleep",
+    "notes": "Recite Surah Az-Zumar before sleep together with Surah Al-Isra.",
+    "reference": "Jami at-Tirmidhi 2920; Jami at-Tirmidhi 3405",
+    "evidence": [
+      {
+        "collection": "Jami at-Tirmidhi",
+        "hadithNumber": "2920",
+        "grade": "hasan",
+        "evidenceType": "prophetic_practice",
+        "grader": "Darussalam"
+      },
+      {
+        "collection": "Jami at-Tirmidhi",
+        "hadithNumber": "3405",
+        "grade": "hasan",
+        "evidenceType": "prophetic_practice"
+      }
+    ],
+    "authenticity": "hasan"
   }
 }

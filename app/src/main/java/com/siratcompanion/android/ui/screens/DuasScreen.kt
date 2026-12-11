@@ -61,6 +61,8 @@ import com.siratcompanion.android.i18n.AppLanguage
 import com.siratcompanion.android.i18n.ContentLanguages
 import com.siratcompanion.android.i18n.LocalStrings
 import com.siratcompanion.android.i18n.Strings
+import com.siratcompanion.android.ui.components.ReferenceChipItem
+import com.siratcompanion.android.ui.components.ReferenceChips
 import com.siratcompanion.android.ui.theme.LocalThemeColors
 import com.siratcompanion.android.ui.theme.TypographyHelper
 import kotlinx.coroutines.Dispatchers
@@ -103,7 +105,8 @@ private data class LoadedDuas(val duas: List<CompleteDua>, val categories: List<
 fun DuasScreen(
     modifier: Modifier = Modifier,
     initialPrayer: String? = null,
-    onOpenQuranReference: (Int, Int) -> Unit = { _, _ -> }
+    onOpenQuranReference: (Int, Int) -> Unit = { _, _ -> },
+    onOpenHadithReference: (String) -> Unit = {}
 ) {
     val colors = LocalThemeColors.current
     val strings = LocalStrings.current
@@ -121,6 +124,8 @@ fun DuasScreen(
     var categories by remember { mutableStateOf<List<String>>(emptyList()) }
     var query by remember { mutableStateOf("") }
     var activeCategory by remember { mutableStateOf("all") }
+    val normalizedInitialPrayer = remember(initialPrayer) { normalizePrayerFilter(initialPrayer) }
+    var activePrayer by remember(initialPrayer) { mutableStateOf(normalizedInitialPrayer) }
     var loading by remember { mutableStateOf(true) }
     var failed by remember { mutableStateOf(false) }
     var retryToken by remember { mutableIntStateOf(0) }
@@ -172,10 +177,12 @@ fun DuasScreen(
         }
     }
 
-    val filteredDuas = remember(allDuas, activeCategory, query, initialPrayer) {
+    val filteredDuas = remember(allDuas, activeCategory, query, activePrayer) {
         var result = allDuas
-        initialPrayer?.takeIf { it.isNotBlank() }?.let { prayerId ->
-            result = result.filter { prayerId in it.boundPrayerIds }
+        activePrayer?.let { prayerId ->
+            result = result.filter { dua ->
+                dua.boundPrayerIds.any { normalizePrayerFilter(it) == prayerId }
+            }
         }
         result = when (activeCategory) {
             "favorites" -> result.filter { it.isFavorite }
@@ -203,11 +210,6 @@ fun DuasScreen(
             .fillMaxSize()
             .background(colors.primaryGreen)
     ) {
-        DuaLanguagePicker(
-            rawLanguage = rawDuaLanguage,
-            onSelect = ContentLanguages::setDuaLanguage
-        )
-
         TextField(
             value = query,
             onValueChange = { query = it },
@@ -244,6 +246,16 @@ fun DuasScreen(
                 contentPadding = PaddingValues(horizontal = 16.dp),
                 horizontalArrangement = Arrangement.spacedBy(8.dp)
             ) {
+                activePrayer?.let { prayerId ->
+                    item(key = "prayer_filter_$prayerId") {
+                        PrayerFilterChip(
+                            prayerId = prayerId,
+                            strings = strings,
+                            uiFont = uiFont,
+                            onRemove = { activePrayer = null }
+                        )
+                    }
+                }
                 items(chips, key = { chip -> chip.name }) { chip ->
                     val selected = chip.name == activeCategory
                     Text(
@@ -296,6 +308,7 @@ fun DuasScreen(
                                 }
                             },
                             onOpenQuranReference = onOpenQuranReference,
+                            onOpenHadithReference = onOpenHadithReference,
                             onBind = { prayerId ->
                                 val isBound = dua.boundPrayerIds.contains(prayerId)
                                 scope.launch {
@@ -326,6 +339,7 @@ private fun DuaCard(
     uiFontBold: FontFamily,
     arabicFont: FontFamily,
     onOpenQuranReference: (Int, Int) -> Unit,
+    onOpenHadithReference: (String) -> Unit,
     onToggleFavorite: () -> Unit,
     onBind: (String) -> Unit
 ) {
@@ -397,75 +411,34 @@ private fun DuaCard(
             )
         }
 
-        // ---- Reference + bind menu ----
-        Row(
-            Modifier.fillMaxWidth(),
-            verticalAlignment = Alignment.CenterVertically
-        ) {
-            if (dua.translatedReference.isNotBlank()) {
-                val quranReference = parseQuranReference(dua.translatedReference)
-                    ?: parseQuranReference(dua.reference)
-                Text(
-                    text = dua.translatedReference,
-                    color = if (quranReference != null) colors.accentGold else colors.textMuted,
-                    fontSize = TypographyHelper.getFontSize(uiLanguage, 11f).sp,
-                    lineHeight = TypographyHelper.getLineHeight(uiLanguage, 16f).sp,
-                    fontFamily = uiFont,
-                    fontStyle = FontStyle.Italic,
-                    modifier = Modifier.weight(1f).then(
-                        if (quranReference != null) Modifier.clickable {
-                            onOpenQuranReference(quranReference.first, quranReference.second)
-                        } else Modifier
-                    )
-                )
-            } else {
-                Spacer(Modifier.weight(1f))
-            }
-
+        // ---- References + bind menu ----
+        val referenceItems = duaReferenceItems(dua, onOpenQuranReference, onOpenHadithReference)
+        Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.Top) {
+            ReferenceChips(referenceItems, Modifier.weight(1f))
+            Spacer(Modifier.width(8.dp))
             Box {
-                Text(
-                    text = strings.t("bind_prayer"),
-                    color = colors.accentGold,
-                    fontSize = TypographyHelper.getFontSize(uiLanguage, 11f).sp,
-                    fontFamily = uiFont,
-                    modifier = Modifier
-                        .clip(RoundedCornerShape(8.dp))
-                        .background(colors.tintSoft)
+                Row(
+                    verticalAlignment = Alignment.CenterVertically,
+                    modifier = Modifier.clip(RoundedCornerShape(14.dp))
+                        .background(Color(0xFFF2FAF5))
+                        .border(1.dp, Color(0xFFE1E9E4), RoundedCornerShape(14.dp))
                         .clickable { menuOpen = true }
-                        .padding(horizontal = 10.dp, vertical = 5.dp)
-                )
-
-                DropdownMenu(
-                    expanded = menuOpen,
-                    onDismissRequest = { menuOpen = false }
+                        .padding(horizontal = 10.dp, vertical = 6.dp)
                 ) {
+                    Text(strings.t("bind_prayer"), color = Color(0xFF18B85A),
+                        fontSize = TypographyHelper.getFontSize(uiLanguage, 11f).sp,
+                        fontFamily = uiFont, fontStyle = FontStyle.Italic)
+                }
+                DropdownMenu(expanded = menuOpen, onDismissRequest = { menuOpen = false }) {
                     PRAYER_IDS.forEach { prayerId ->
                         val bound = dua.boundPrayerIds.contains(prayerId)
-                        val labelKey = if (prayerId == "dhuhr" && isFriday) {
-                            "prayer_jummah"
-                        } else {
-                            "prayer_$prayerId"
-                        }
+                        val labelKey = if (prayerId == "dhuhr" && isFriday) "prayer_jummah" else "prayer_$prayerId"
                         DropdownMenuItem(
-                            text = {
-                                Text(
-                                    text = strings.t(labelKey),
-                                    color = colors.textWhite,
-                                    fontFamily = uiFont
-                                )
-                            },
-                            leadingIcon = {
-                                Icon(
-                                    painter = painterResource(R.drawable.ic_check),
-                                    contentDescription = null,
-                                    tint = if (bound) colors.accentGold else Color.Transparent,
-                                    modifier = Modifier.size(16.dp)
-                                )
-                            },
-                            onClick = {
-                                menuOpen = false
-                                onBind(prayerId)
-                            }
+                            text = { Text(strings.t(labelKey), color = colors.textWhite, fontFamily = uiFont) },
+                            leadingIcon = { Icon(painterResource(R.drawable.ic_check), null,
+                                tint = if (bound) colors.accentGold else Color.Transparent,
+                                modifier = Modifier.size(16.dp)) },
+                            onClick = { menuOpen = false; onBind(prayerId) }
                         )
                     }
                 }
@@ -483,6 +456,59 @@ private fun DuaCard(
  * category has a `dua_cat_<name>` entry. The raw-name fallback only exists so a
  * future category added to the bundle cannot leak a resource key into the UI.
  */
+@Composable
+private fun PrayerFilterChip(
+    prayerId: String,
+    strings: Strings,
+    uiFont: FontFamily,
+    onRemove: () -> Unit
+) {
+    val colors = LocalThemeColors.current
+    val label = prayerFilterLabel(prayerId, strings)
+    Row(
+        modifier = Modifier
+            .clip(RoundedCornerShape(16.dp))
+            .background(colors.accentGold)
+            .clickable(onClick = onRemove)
+            .padding(start = 16.dp, end = 12.dp, top = 6.dp, bottom = 6.dp),
+        verticalAlignment = Alignment.CenterVertically,
+        horizontalArrangement = Arrangement.spacedBy(8.dp)
+    ) {
+        Text(
+            text = "${strings.t("duas")} $label",
+            color = colors.textOnAccent,
+            fontSize = TypographyHelper.getFontSize(strings.languageTag, 13f).sp,
+            fontFamily = uiFont,
+            maxLines = 1
+        )
+        Text(
+            text = "×",
+            color = colors.textOnAccent,
+            fontSize = 17.sp,
+            fontFamily = uiFont,
+            maxLines = 1
+        )
+    }
+}
+
+private fun normalizePrayerFilter(value: String?): String? = when (value?.trim()?.lowercase()) {
+    "fajr" -> "fajr"
+    "dhuhr", "zuhr", "jummah", "jumuah", "friday" -> "dhuhr"
+    "asr" -> "asr"
+    "maghrib" -> "maghrib"
+    "isha", "ishaa" -> "isha"
+    else -> null
+}
+
+private fun prayerFilterLabel(prayerId: String, strings: Strings): String {
+    val key = if (prayerId == "dhuhr" && isFridayToday()) "prayer_jummah" else "prayer_$prayerId"
+    val prayer = strings.t(key).takeUnless { it.isBlank() || it == key }
+        ?: prayerId.replaceFirstChar { it.titlecase() }
+    val templateKey = "duas_for_prayer"
+    val template = strings.t(templateKey)
+    return if (template.isBlank() || template == templateKey) "for $prayer" else template.replace("{prayer}", prayer)
+}
+
 private fun categoryLabel(strings: Strings, category: String): String {
     if (category == "all") return strings.t("dua_cat_all")
     if (category == "favorites") return strings.t("dua_cat_favorites")
@@ -665,9 +691,57 @@ private fun EmptyState() {
 
 
 
+private fun duaReferenceItems(
+    dua: CompleteDua,
+    onOpenQuranReference: (Int, Int) -> Unit,
+    onOpenHadithReference: (String) -> Unit
+): List<ReferenceChipItem> {
+    if (dua.sources.isNotEmpty()) return dua.sources.mapIndexedNotNull { index, source ->
+        val label = source.display?.takeIf(String::isNotBlank)
+            ?: source.id?.takeIf(String::isNotBlank)
+            ?: if (source.type == "quran" && source.surah != null && source.ayah != null)
+                "The Holy Quran ${source.surah}:${source.ayah}" else null
+        label?.let {
+            ReferenceChipItem("${source.type}:$index:${source.id.orEmpty()}", it, when (source.type) {
+                "quran" -> if (source.surah != null && source.ayah != null)
+                    ({ onOpenQuranReference(source.surah, source.ayah) }) else null
+                "hadith" -> source.id?.takeIf(String::isNotBlank)?.let { id -> ({ onOpenHadithReference(id) }) }
+                else -> null
+            })
+        }
+    }
+    val label = dua.reference_display?.takeIf(String::isNotBlank)
+        ?: dua.translatedReference.takeIf(String::isNotBlank)
+        ?: dua.reference.takeIf(String::isNotBlank) ?: return emptyList()
+    val quran = parseQuranReference(label) ?: parseQuranReference(dua.reference)
+    val hadith = parseHadithReference(label) ?: parseHadithReference(dua.reference)
+    return listOf(ReferenceChipItem("fallback:$label", label, when {
+        quran != null -> ({ onOpenQuranReference(quran.first, quran.second) })
+        hadith != null -> ({ onOpenHadithReference(hadith) })
+        else -> null
+    }))
+}
 private fun parseQuranReference(reference: String): Pair<Int, Int>? {
     val match = Regex("""(?<!\d)(\d{1,3})\s*[:：]\s*(\d{1,3})(?!\d)""").find(reference) ?: return null
     val surah = match.groupValues[1].toIntOrNull() ?: return null
     val ayah = match.groupValues[2].toIntOrNull() ?: return null
     return if (surah in 1..114 && ayah > 0) surah to ayah else null
+}
+
+private fun parseHadithReference(reference: String): String? {
+    val normalized = reference.trim()
+    val collections = listOf(
+        Regex("""(?i)\b(?:sahih\s+)?al[- ]?bukhari\b|\bbukhari\b""") to "bukhari",
+        Regex("""(?i)\b(?:sahih\s+)?muslim\b""") to "muslim",
+        Regex("""(?i)\b(?:sunan\s+)?abi?\s+dawud\b|\babu\s+dawud\b""") to "abudawud",
+        Regex("""(?i)\b(?:jami.?|sunan)?\s*at[- ]?tirmidhi\b|\btirmidhi\b""") to "tirmidhi",
+        Regex("""(?i)\b(?:sunan\s+)?an[- ]?nasa.?i\b|\bnasa.?i\b""") to "nasai",
+        Regex("""(?i)\b(?:sunan\s+)?ibn\s+majah\b""") to "ibnmajah",
+        Regex("""(?i)\bmalik(?:'s)?\s+muwatta\b|\bmuwatta\b""") to "malik",
+        Regex("""(?i)\bmusnad\s+ahmad\b""") to "ahmad"
+    )
+    val collection = collections.firstOrNull { it.first.containsMatchIn(normalized) } ?: return null
+    val number = Regex("""(?<!\d)(\d{1,6})(?!\d)""").findAll(normalized).lastOrNull()
+        ?.groupValues?.get(1) ?: return null
+    return "${collection.second}:$number"
 }

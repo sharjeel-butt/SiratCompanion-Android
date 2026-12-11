@@ -1,0 +1,10 @@
+<resources>
+    <string name="widget_next_event_compact_name">Next Event (2×2)</string>
+    <string name="widget_next_event_wide_name">Next Event (4×2)</string>
+    <string name="widget_next_event_compact_description">Shows the next Islamic event and countdown.</string>
+    <string name="widget_next_event_wide_description">Shows the next Islamic event, countdown, Hijri date and description.</string>
+    <string name="widget_next_event_header">NEXT EVENT</string>
+    <string name="widget_next_event_view_details">View Details  ›</string>
+    <string name="widget_next_event_none">No upcoming event</string>
+    <plurals name="widget_next_event_days"><item quantity="one">day</item><item quantity="other">days</item></plurals>
+</resources>

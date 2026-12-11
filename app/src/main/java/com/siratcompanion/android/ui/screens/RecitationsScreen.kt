@@ -1,4 +1,4 @@
-﻿package com.siratcompanion.android.ui.screens
+package com.siratcompanion.android.ui.screens
 
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
@@ -33,6 +33,7 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
+import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.text.TextStyle
@@ -46,11 +47,14 @@ import com.siratcompanion.android.i18n.LocalStrings
 import com.siratcompanion.android.i18n.Strings
 import com.siratcompanion.android.quran.QuranService
 import com.siratcompanion.android.quran.RecitationTask
+import com.siratcompanion.android.ui.components.ReferenceChipItem
+import com.siratcompanion.android.ui.components.ReferenceChips
 import com.siratcompanion.android.ui.theme.LocalThemeColors
 import com.siratcompanion.android.ui.theme.TypographyHelper
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
 import java.util.Calendar
+import java.util.Locale
 
 /**
  * Recitation guide, ported from `pages/RecitationsPage.ets`.
@@ -180,16 +184,16 @@ private fun RecitationCard(
     val colors = LocalThemeColors.current
     val strings = LocalStrings.current
 
-    Row(
+    Column(
         modifier = Modifier
             .fillMaxWidth()
             .clip(RoundedCornerShape(12.dp))
             .background(colors.cardDark)
             .border(1.dp, colors.borderSoft, RoundedCornerShape(12.dp))
             .clickable(onClick = onClick)
-            .padding(16.dp),
-        verticalAlignment = Alignment.Top
+            .padding(16.dp)
     ) {
+        Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.Top) {
         Column(Modifier.weight(1f)) {
             Text(
                 text = task.name,
@@ -230,7 +234,7 @@ private fun RecitationCard(
 
                 if (task.repeatCount > 1) {
                     Text(
-                        text = "${task.repeatCount}Ã—",
+                        text = "${task.repeatCount}x",
                         color = colors.accentGold,
                         fontSize = 10.sp,
                         fontFamily = uiFont,
@@ -240,16 +244,19 @@ private fun RecitationCard(
 
                 val authenticity = authenticityLabel(strings, task.authenticity)
                 if (authenticity.isNotBlank()) {
+                    val badgeColors = authenticityBadgeColors(task.authenticity)
                     Text(
                         text = authenticity,
-                        color = colors.textOnAccent,
+                        color = badgeColors.content,
                         fontSize = 9.sp,
                         fontFamily = uiFont,
+                        fontWeight = FontWeight.SemiBold,
                         maxLines = 1,
                         modifier = Modifier
                             .clip(RoundedCornerShape(4.dp))
-                            .background(colors.statusExpress)
-                            .padding(horizontal = 4.dp, vertical = 1.dp)
+                            .background(badgeColors.container)
+                            .border(1.dp, badgeColors.border, RoundedCornerShape(4.dp))
+                            .padding(horizontal = 5.dp, vertical = 2.dp)
                     )
                 }
             }
@@ -293,7 +300,27 @@ private fun RecitationCard(
                 )
             }
         }
+        }
+        val references = recitationReferenceItems(task)
+        if (references.isNotEmpty()) {
+            ReferenceChips(references, Modifier.padding(top = 12.dp))
+        }
     }
+}
+
+private fun recitationReferenceItems(task: RecitationTask): List<ReferenceChipItem> {
+    if (task.evidence.isNotEmpty()) return task.evidence.mapIndexedNotNull { index, evidence ->
+        val collection = evidence.collection.trim()
+        val number = evidence.hadithNumber.trim()
+        val label = listOf(collection, number).filter(String::isNotBlank).joinToString(" ")
+        label.takeIf(String::isNotBlank)?.let {
+            ReferenceChipItem("evidence:$index:$collection:$number", it)
+        }
+    }
+    val label = task.localizedReference.takeIf(String::isNotBlank)
+        ?: task.reference.takeIf(String::isNotBlank)
+        ?: return emptyList()
+    return listOf(ReferenceChipItem("reference:$label", label))
 }
 
 // ============================================================
@@ -316,12 +343,42 @@ private fun authenticityLabel(strings: Strings, authenticity: String): String {
     return if (label == key) authenticity.uppercase() else label
 }
 
+private data class AuthenticityBadgeColors(
+    val content: Color,
+    val container: Color,
+    val border: Color
+)
+
+private fun authenticityBadgeColors(authenticity: String): AuthenticityBadgeColors =
+    when (authenticity.trim().lowercase(Locale.ROOT).replace('-', '_').replace(' ', '_')) {
+        "sahih" -> AuthenticityBadgeColors(
+            content = Color(0xFF00866A),
+            container = Color(0xFFE7F8F3),
+            border = Color(0xFF57CDB4)
+        )
+        "hasan", "hasan_sahih" -> AuthenticityBadgeColors(
+            content = Color(0xFF087FC4),
+            container = Color(0xFFE8F5FC),
+            border = Color(0xFF55B9EA)
+        )
+        "daif", "daeef", "weak" -> AuthenticityBadgeColors(
+            content = Color(0xFFC62828),
+            container = Color(0xFFFFEBEE),
+            border = Color(0xFFEF9A9A)
+        )
+        else -> AuthenticityBadgeColors(
+            content = Color(0xFFE5E7EB),
+            container = Color(0xFF374151),
+            border = Color(0xFF6B7280)
+        )
+    }
+
 /** "Ayahs 2â€“5" for a verse-range task; the whole surah needs no range. */
 private fun verseRangeLabel(strings: Strings, task: RecitationTask): String? {
     val start = task.startVerse ?: task.verseSelections.firstOrNull()?.startVerse
     val end = task.endVerse ?: task.verseSelections.firstOrNull()?.endVerse
     return when {
-        start != null && end != null && start != end -> "${strings.t("ayahs")} $start€“$end"
+        start != null && end != null && start != end -> "${strings.t("ayahs")} $start - $end"
         start != null -> "${strings.t("ayahs")} $start"
         else -> null
     }
@@ -361,4 +418,3 @@ private fun ErrorState(onRetry: () -> Unit) {
         }
     }
 }
-

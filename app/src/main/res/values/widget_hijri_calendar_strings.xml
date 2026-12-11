@@ -1,0 +1,4 @@
+<resources>
+    <string name="widget_hijri_calendar_name">Hijri Calendar (4×4)</string>
+    <string name="widget_hijri_calendar_description">Current Hijri month with Islamic event markers.</string>
+</resources>

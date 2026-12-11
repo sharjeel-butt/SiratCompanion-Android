@@ -755,5 +755,108 @@
     ],
     "authenticity": "sahih",
     "evidenceType": "companion_practice"
+  },
+  "recitation_kafirun_bedtime": {
+    "name": "Surah Al-Kafirun Sebelum Tidur",
+    "notes": "Bacalah Surah Al-Kafirun, lalu tidurlah setelah selesai membacanya. Riwayat tersebut menyebutnya sebagai pernyataan berlepas diri dari kemusyrikan.",
+    "reference": "Sunan Abi Dawud 5055; Jami at-Tirmidhi 3403",
+    "evidence": [
+      {
+        "collection": "Sunan Abi Dawud",
+        "hadithNumber": "5055",
+        "grade": "sahih",
+        "evidenceType": "prophetic_practice",
+        "grader": "Al-Albani"
+      },
+      {
+        "collection": "Jami at-Tirmidhi",
+        "hadithNumber": "3403",
+        "grade": "hasan",
+        "evidenceType": "prophetic_practice"
+      }
+    ],
+    "authenticity": "sahih"
+  },
+  "recitation_sajdah_bedtime": {
+    "name": "Surah As-Sajdah Sebelum Tidur",
+    "notes": "Bacalah Surah As-Sajdah sebelum tidur bersama Surah Al-Mulk.",
+    "reference": "Jami at-Tirmidhi 2892; Al-Adab al-Mufrad 1209",
+    "evidence": [
+      {
+        "collection": "Jami at-Tirmidhi",
+        "hadithNumber": "2892",
+        "grade": "sahih",
+        "evidenceType": "prophetic_practice"
+      },
+      {
+        "collection": "Al-Adab al-Mufrad",
+        "hadithNumber": "1209",
+        "grade": "sahih",
+        "evidenceType": "prophetic_practice"
+      }
+    ],
+    "authenticity": "sahih"
+  },
+  "recitation_mulk_bedtime": {
+    "name": "Surah Al-Mulk Sebelum Tidur",
+    "notes": "Bacalah Surah Al-Mulk sebelum tidur bersama Surah As-Sajdah. Amalan sebelum tidur ini berbeda dari riwayat lain tentang syafaat Surah Al-Mulk.",
+    "reference": "Jami at-Tirmidhi 2892; Al-Adab al-Mufrad 1209",
+    "evidence": [
+      {
+        "collection": "Jami at-Tirmidhi",
+        "hadithNumber": "2892",
+        "grade": "sahih",
+        "evidenceType": "prophetic_practice"
+      },
+      {
+        "collection": "Al-Adab al-Mufrad",
+        "hadithNumber": "1209",
+        "grade": "sahih",
+        "evidenceType": "prophetic_practice"
+      }
+    ],
+    "authenticity": "sahih"
+  },
+  "recitation_isra_bedtime": {
+    "name": "Surah Al-Isra Sebelum Tidur",
+    "notes": "Bacalah Surah Al-Isra sebelum tidur bersama Surah Az-Zumar.",
+    "reference": "Jami at-Tirmidhi 2920; Jami at-Tirmidhi 3405",
+    "evidence": [
+      {
+        "collection": "Jami at-Tirmidhi",
+        "hadithNumber": "2920",
+        "grade": "hasan",
+        "evidenceType": "prophetic_practice",
+        "grader": "Darussalam"
+      },
+      {
+        "collection": "Jami at-Tirmidhi",
+        "hadithNumber": "3405",
+        "grade": "hasan",
+        "evidenceType": "prophetic_practice"
+      }
+    ],
+    "authenticity": "hasan"
+  },
+  "recitation_zumar_bedtime": {
+    "name": "Surah Az-Zumar Sebelum Tidur",
+    "notes": "Bacalah Surah Az-Zumar sebelum tidur bersama Surah Al-Isra.",
+    "reference": "Jami at-Tirmidhi 2920; Jami at-Tirmidhi 3405",
+    "evidence": [
+      {
+        "collection": "Jami at-Tirmidhi",
+        "hadithNumber": "2920",
+        "grade": "hasan",
+        "evidenceType": "prophetic_practice",
+        "grader": "Darussalam"
+      },
+      {
+        "collection": "Jami at-Tirmidhi",
+        "hadithNumber": "3405",
+        "grade": "hasan",
+        "evidenceType": "prophetic_practice"
+      }
+    ],
+    "authenticity": "hasan"
   }
 }

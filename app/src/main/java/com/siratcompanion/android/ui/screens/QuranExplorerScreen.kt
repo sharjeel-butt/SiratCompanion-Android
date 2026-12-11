@@ -5,6 +5,10 @@ import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.annotation.DrawableRes
+import androidx.compose.ui.res.painterResource
+import com.siratcompanion.android.R
+import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
 import androidx.compose.runtime.saveable.rememberSaveable
@@ -74,14 +78,15 @@ fun QuranExplorerScreen(
                         FeaturedCard(
                             title = "Rabbana Duas",
                             description = "18 Quranic supplications beginning with Rabbana",
-                            symbol = "♧",
+                            iconRes = R.drawable.ic_dua,
                             modifier = Modifier.weight(1f),
                             onClick = { onOpenCollection("rabbana") }
                         )
+
                         FeaturedCard(
                             title = "Prophetic Duas",
                             description = "Supplications made by the Prophets",
-                            symbol = "⌂",
+                            iconRes = R.drawable.ic_prophetic_dua,
                             modifier = Modifier.weight(1f),
                             onClick = { onOpenProphet("__all__") }
                         )
@@ -119,26 +124,43 @@ private data class ExplorerRow(val id: String, val title: String, val count: Int
 private fun FeaturedCard(
     title: String,
     description: String,
-    symbol: String,
+    @DrawableRes iconRes: Int,
     modifier: Modifier = Modifier,
     onClick: () -> Unit
 ) {
     val colors = LocalThemeColors.current
+
     Surface(
-        modifier = modifier.heightIn(min = 132.dp).clickable(onClick = onClick),
+        modifier = modifier
+            .heightIn(min = 132.dp)
+            .clickable(onClick = onClick),
         color = colors.cardDark,
         shape = RoundedCornerShape(16.dp),
         tonalElevation = 0.dp
     ) {
         Column(
-            Modifier.padding(16.dp),
+            modifier = Modifier.padding(16.dp),
             horizontalAlignment = Alignment.CenterHorizontally,
             verticalArrangement = Arrangement.Center
         ) {
-            Text(symbol, color = colors.accentGold, style = MaterialTheme.typography.headlineSmall)
-            Text(title, color = colors.textWhite, fontWeight = FontWeight.Bold, style = MaterialTheme.typography.titleMedium)
+            Icon(
+                painter = painterResource(iconRes),
+                contentDescription = null,
+                tint = colors.accentGold,
+                modifier = Modifier.size(28.dp)
+            )
+
+            Spacer(Modifier.height(6.dp))
+
             Text(
-                description,
+                text = title,
+                color = colors.textWhite,
+                fontWeight = FontWeight.Bold,
+                style = MaterialTheme.typography.titleMedium
+            )
+
+            Text(
+                text = description,
                 color = colors.textMuted,
                 style = MaterialTheme.typography.bodySmall,
                 maxLines = 2,

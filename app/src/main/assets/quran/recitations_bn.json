@@ -755,5 +755,108 @@
     ],
     "authenticity": "sahih",
     "evidenceType": "companion_practice"
+  },
+  "recitation_kafirun_bedtime": {
+    "name": "ঘুমের আগে সূরা আল-কাফিরুন",
+    "notes": "সূরা আল-কাফিরুন তিলাওয়াত করুন এবং তা শেষ করে ঘুমান। বর্ণনায় এটিকে শিরক থেকে সম্পর্কচ্ছেদের ঘোষণা হিসেবে উল্লেখ করা হয়েছে।",
+    "reference": "Sunan Abi Dawud 5055; Jami at-Tirmidhi 3403",
+    "evidence": [
+      {
+        "collection": "Sunan Abi Dawud",
+        "hadithNumber": "5055",
+        "grade": "sahih",
+        "evidenceType": "prophetic_practice",
+        "grader": "Al-Albani"
+      },
+      {
+        "collection": "Jami at-Tirmidhi",
+        "hadithNumber": "3403",
+        "grade": "hasan",
+        "evidenceType": "prophetic_practice"
+      }
+    ],
+    "authenticity": "sahih"
+  },
+  "recitation_sajdah_bedtime": {
+    "name": "ঘুমের আগে সূরা আস-সাজদাহ",
+    "notes": "ঘুমের আগে সূরা আস-সাজদাহ ও সূরা আল-মুলক একসঙ্গে তিলাওয়াত করুন।",
+    "reference": "Jami at-Tirmidhi 2892; Al-Adab al-Mufrad 1209",
+    "evidence": [
+      {
+        "collection": "Jami at-Tirmidhi",
+        "hadithNumber": "2892",
+        "grade": "sahih",
+        "evidenceType": "prophetic_practice"
+      },
+      {
+        "collection": "Al-Adab al-Mufrad",
+        "hadithNumber": "1209",
+        "grade": "sahih",
+        "evidenceType": "prophetic_practice"
+      }
+    ],
+    "authenticity": "sahih"
+  },
+  "recitation_mulk_bedtime": {
+    "name": "ঘুমের আগে সূরা আল-মুলক",
+    "notes": "ঘুমের আগে সূরা আল-মুলক ও সূরা আস-সাজদাহ একসঙ্গে তিলাওয়াত করুন। এই শয়নকালীন আমলটি সূরা আল-মুলকের শাফাআত সম্পর্কিত পৃথক বর্ণনা থেকে স্বতন্ত্র।",
+    "reference": "Jami at-Tirmidhi 2892; Al-Adab al-Mufrad 1209",
+    "evidence": [
+      {
+        "collection": "Jami at-Tirmidhi",
+        "hadithNumber": "2892",
+        "grade": "sahih",
+        "evidenceType": "prophetic_practice"
+      },
+      {
+        "collection": "Al-Adab al-Mufrad",
+        "hadithNumber": "1209",
+        "grade": "sahih",
+        "evidenceType": "prophetic_practice"
+      }
+    ],
+    "authenticity": "sahih"
+  },
+  "recitation_isra_bedtime": {
+    "name": "ঘুমের আগে সূরা আল-ইসরা",
+    "notes": "ঘুমের আগে সূরা আল-ইসরা ও সূরা আয-যুমার একসঙ্গে তিলাওয়াত করুন।",
+    "reference": "Jami at-Tirmidhi 2920; Jami at-Tirmidhi 3405",
+    "evidence": [
+      {
+        "collection": "Jami at-Tirmidhi",
+        "hadithNumber": "2920",
+        "grade": "hasan",
+        "evidenceType": "prophetic_practice",
+        "grader": "Darussalam"
+      },
+      {
+        "collection": "Jami at-Tirmidhi",
+        "hadithNumber": "3405",
+        "grade": "hasan",
+        "evidenceType": "prophetic_practice"
+      }
+    ],
+    "authenticity": "hasan"
+  },
+  "recitation_zumar_bedtime": {
+    "name": "ঘুমের আগে সূরা আয-যুমার",
+    "notes": "ঘুমের আগে সূরা আয-যুমার ও সূরা আল-ইসরা একসঙ্গে তিলাওয়াত করুন।",
+    "reference": "Jami at-Tirmidhi 2920; Jami at-Tirmidhi 3405",
+    "evidence": [
+      {
+        "collection": "Jami at-Tirmidhi",
+        "hadithNumber": "2920",
+        "grade": "hasan",
+        "evidenceType": "prophetic_practice",
+        "grader": "Darussalam"
+      },
+      {
+        "collection": "Jami at-Tirmidhi",
+        "hadithNumber": "3405",
+        "grade": "hasan",
+        "evidenceType": "prophetic_practice"
+      }
+    ],
+    "authenticity": "hasan"
   }
 }

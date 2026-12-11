@@ -223,7 +223,11 @@ object DuaService {
                         translatedText = dua.translatedText,
                         translatedReference = dua.translatedReference,
                         isFavorite = !dua.isFavorite,
-                        boundPrayerIds = dua.boundPrayerIds
+                        boundPrayerIds = dua.boundPrayerIds,
+                        transliteration = dua.transliteration,
+                        sources = dua.sources,
+                        reference_display = dua.reference_display,
+                        migration_status = dua.migration_status
                     )
                 } else {
                     dua
@@ -267,7 +271,11 @@ object DuaService {
                         translatedText = dua.translatedText,
                         translatedReference = dua.translatedReference,
                         isFavorite = dua.isFavorite,
-                        boundPrayerIds = prayers
+                        boundPrayerIds = prayers,
+                        transliteration = dua.transliteration,
+                        sources = dua.sources,
+                        reference_display = dua.reference_display,
+                        migration_status = dua.migration_status
                     )
                 } else {
                     dua

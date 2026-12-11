@@ -755,5 +755,108 @@
     ],
     "authenticity": "sahih",
     "evidenceType": "companion_practice"
+  },
+  "recitation_kafirun_bedtime": {
+    "name": "سورة الكافرون قبل النوم",
+    "notes": "اقرأ سورة الكافرون، ثم نم بعد إتمامها. وتصف الرواية هذه السورة بأنها براءة من الشرك.",
+    "reference": "Sunan Abi Dawud 5055; Jami at-Tirmidhi 3403",
+    "evidence": [
+      {
+        "collection": "Sunan Abi Dawud",
+        "hadithNumber": "5055",
+        "grade": "sahih",
+        "evidenceType": "prophetic_practice",
+        "grader": "Al-Albani"
+      },
+      {
+        "collection": "Jami at-Tirmidhi",
+        "hadithNumber": "3403",
+        "grade": "hasan",
+        "evidenceType": "prophetic_practice"
+      }
+    ],
+    "authenticity": "sahih"
+  },
+  "recitation_sajdah_bedtime": {
+    "name": "سورة السجدة قبل النوم",
+    "notes": "اقرأ سورة السجدة قبل النوم مع سورة الملك.",
+    "reference": "Jami at-Tirmidhi 2892; Al-Adab al-Mufrad 1209",
+    "evidence": [
+      {
+        "collection": "Jami at-Tirmidhi",
+        "hadithNumber": "2892",
+        "grade": "sahih",
+        "evidenceType": "prophetic_practice"
+      },
+      {
+        "collection": "Al-Adab al-Mufrad",
+        "hadithNumber": "1209",
+        "grade": "sahih",
+        "evidenceType": "prophetic_practice"
+      }
+    ],
+    "authenticity": "sahih"
+  },
+  "recitation_mulk_bedtime": {
+    "name": "سورة الملك قبل النوم",
+    "notes": "اقرأ سورة الملك قبل النوم مع سورة السجدة. وهذه الممارسة قبل النوم مستقلة عن الرواية الأخرى في شفاعة سورة الملك.",
+    "reference": "Jami at-Tirmidhi 2892; Al-Adab al-Mufrad 1209",
+    "evidence": [
+      {
+        "collection": "Jami at-Tirmidhi",
+        "hadithNumber": "2892",
+        "grade": "sahih",
+        "evidenceType": "prophetic_practice"
+      },
+      {
+        "collection": "Al-Adab al-Mufrad",
+        "hadithNumber": "1209",
+        "grade": "sahih",
+        "evidenceType": "prophetic_practice"
+      }
+    ],
+    "authenticity": "sahih"
+  },
+  "recitation_isra_bedtime": {
+    "name": "سورة الإسراء قبل النوم",
+    "notes": "اقرأ سورة الإسراء قبل النوم مع سورة الزمر.",
+    "reference": "Jami at-Tirmidhi 2920; Jami at-Tirmidhi 3405",
+    "evidence": [
+      {
+        "collection": "Jami at-Tirmidhi",
+        "hadithNumber": "2920",
+        "grade": "hasan",
+        "evidenceType": "prophetic_practice",
+        "grader": "Darussalam"
+      },
+      {
+        "collection": "Jami at-Tirmidhi",
+        "hadithNumber": "3405",
+        "grade": "hasan",
+        "evidenceType": "prophetic_practice"
+      }
+    ],
+    "authenticity": "hasan"
+  },
+  "recitation_zumar_bedtime": {
+    "name": "سورة الزمر قبل النوم",
+    "notes": "اقرأ سورة الزمر قبل النوم مع سورة الإسراء.",
+    "reference": "Jami at-Tirmidhi 2920; Jami at-Tirmidhi 3405",
+    "evidence": [
+      {
+        "collection": "Jami at-Tirmidhi",
+        "hadithNumber": "2920",
+        "grade": "hasan",
+        "evidenceType": "prophetic_practice",
+        "grader": "Darussalam"
+      },
+      {
+        "collection": "Jami at-Tirmidhi",
+        "hadithNumber": "3405",
+        "grade": "hasan",
+        "evidenceType": "prophetic_practice"
+      }
+    ],
+    "authenticity": "hasan"
   }
 }

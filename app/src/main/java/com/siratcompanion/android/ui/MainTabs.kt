@@ -11,10 +11,12 @@ import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.navigationBarsPadding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.layout.statusBarsPadding
 import androidx.compose.foundation.shape.CircleShape
+import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.layout.widthIn
 import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.Button
@@ -31,6 +33,7 @@ import androidx.compose.material3.NavigationBarItemDefaults
 import androidx.compose.material3.NavigationRail
 import androidx.compose.material3.NavigationRailItem
 import androidx.compose.material3.Scaffold
+import androidx.compose.material3.FabPosition
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
@@ -41,6 +44,8 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.draw.shadow
 import androidx.compose.ui.draw.rotate
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.res.painterResource
@@ -123,6 +128,7 @@ fun MainTabs(onExit: () -> Unit = {}) {
     val strings = LocalStrings.current
     val navController = rememberNavController()
       var targetCalendarDate by remember { mutableStateOf<LocalDate?>(null) }
+      var targetTasbihPrayer by remember { mutableStateOf<String?>(null) }
     val backStackEntry by navController.currentBackStackEntryAsState()
     val currentRoute = backStackEntry?.destination?.route
 
@@ -158,7 +164,13 @@ fun MainTabs(onExit: () -> Unit = {}) {
         val route = canonicalTabId(targetTab)
         if (route != null) {
             if (route != currentRoute) {
-                navigateToPrimaryTab(route)
+                if (TABS.any { it.id == route }) {
+                    navigateToPrimaryTab(route)
+                } else {
+                    navController.popBackStack(route = "home", inclusive = false)
+                    navController.navigate(route) { launchSingleTop = true }
+                    AppState.tickTabRefresh()
+                }
             }
             AppState.setNavTargetTab("")
         }
@@ -166,17 +178,29 @@ fun MainTabs(onExit: () -> Unit = {}) {
 
     Scaffold(
         containerColor = colors.primaryGreen,
-        bottomBar = {
+        floatingActionButton = {
             if (isTabRoute && !useNavigationRail) {
-                Box {
+                Box(
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .padding(start = 10.dp, end = 10.dp, bottom = 2.dp)
+                        .shadow(18.dp, RoundedCornerShape(40.dp), clip = false)
+                        .clip(RoundedCornerShape(40.dp))
+                        .background(colors.cardDark.copy(alpha = 0.80f))
+                        .border(1.dp, colors.borderSoft, RoundedCornerShape(40.dp))
+                        .testTag("floating_primary_navigation_bar")
+                ) {
                     NavigationBar(
-                        containerColor = colors.cardDark,
-                        tonalElevation = 0.dp
+                        modifier = Modifier.height(92.dp),
+                        containerColor = Color.Transparent,
+                        tonalElevation = 0.dp,
+                        windowInsets = androidx.compose.foundation.layout.WindowInsets(0, 0, 0, 0)
                     ) {
                         TABS.forEach { tab ->
                             val selected = backStackEntry?.destination?.hierarchy
                                 ?.any { it.route == tab.id } == true
                             NavigationBarItem(
+                                modifier = Modifier.height(82.dp),
                                 selected = selected,
                                 onClick = {
                                     if (!selected) {
@@ -187,18 +211,18 @@ fun MainTabs(onExit: () -> Unit = {}) {
                                     Icon(
                                         painter = painterResource(tab.iconRes),
                                         contentDescription = strings.t(tab.labelKey),
-                                        tint = if (selected) colors.accentGold else colors.textMuted,
-                                        modifier = Modifier.size(24.dp)
+                                        tint = if (selected) Color(0xFF18B85A) else Color(0xFF7C7F83),
+                                        modifier = Modifier.size(27.dp)
                                     )
                                 },
                                 label = {
                                     Text(
                                         text = strings.t(tab.labelKey),
-                                        fontSize = 10.sp,
+                                        fontSize = 11.sp,
                                         fontWeight = if (selected) FontWeight.Bold else FontWeight.Medium,
-                                        color = if (selected) colors.accentGold else colors.textMuted,
+                                        color = if (selected) Color(0xFF18B85A) else Color(0xFF7C7F83),
                                         maxLines = 2,
-                                        lineHeight = 11.sp,
+                                        lineHeight = 13.sp,
                                         textAlign = TextAlign.Center,
                                         overflow = TextOverflow.Ellipsis
                                     )
@@ -210,10 +234,10 @@ fun MainTabs(onExit: () -> Unit = {}) {
                             )
                         }
                     }
-                    HorizontalDivider(color = colors.borderSoft)
                 }
             }
-        }
+        },
+        floatingActionButtonPosition = FabPosition.Center
     ) { innerPadding ->
         Row(
             modifier = Modifier
@@ -292,20 +316,32 @@ fun MainTabs(onExit: () -> Unit = {}) {
                     // ---------------- primary tabs ----------------
                     composable("home") {
                         HomeScreen(onNavigate = { route ->
-                              if (route.startsWith("calendar-date/")) {
-                                  targetCalendarDate = runCatching {
-                                      LocalDate.parse(route.removePrefix("calendar-date/"))
-                                  }.getOrNull()
-                                  if (targetCalendarDate != null) navigateToPrimaryTab("calendar")
-                              } else {
-                                  navController.navigate(route)
+                              when {
+                                  route.startsWith("calendar-date/") -> {
+                                      targetCalendarDate = runCatching {
+                                          LocalDate.parse(route.removePrefix("calendar-date/"))
+                                      }.getOrNull()
+                                      if (targetCalendarDate != null) navigateToPrimaryTab("calendar")
+                                  }
+                                  route == "tasbih" -> {
+                                      targetTasbihPrayer = null
+                                      navigateToPrimaryTab("tasbih")
+                                  }
+                                  else -> navController.navigate(route)
                               }
                           })
                     }
                     composable("prayers") {
                           PrayersScreen(onNavigate = { route ->
-                              navController.navigate(if (route == "settings") "settings/prayer-times" else route)
-                          })
+                                when {
+                                    route.startsWith("tasbih/") -> {
+                                        targetTasbihPrayer = route.removePrefix("tasbih/").takeIf { it.isNotBlank() }
+                                        navigateToPrimaryTab("tasbih")
+                                    }
+                                    route == "settings" -> navController.navigate("settings/prayer-times")
+                                    else -> navController.navigate(route)
+                                }
+                            })
                       }
                     composable("calendar") {
                           CalendarScreen(
@@ -314,7 +350,7 @@ fun MainTabs(onExit: () -> Unit = {}) {
                           )
                       }
                     composable("qibla") { QiblaScreen() }
-                    composable("tasbih") { TasbihScreen() }
+                    composable("tasbih") { TasbihScreen(initialPrayer = targetTasbihPrayer) }
                     composable(
                         route = "tasbih/{prayer}",
                         arguments = listOf(navArgument("prayer") { type = NavType.StringType })
@@ -399,7 +435,10 @@ composable(
                     }
                     composable("duas") {
                         SecondaryPage("duas", onBack = { navController.popBackStack() }) {
-                            DuasScreen(onOpenQuranReference = { surahId, ayah -> navController.navigate("surah/$surahId?ayah=$ayah") })
+                            DuasScreen(
+                                onOpenQuranReference = { surahId, ayah -> navController.navigate("surah/$surahId?ayah=$ayah") },
+                                onOpenHadithReference = { hadithId -> navController.navigate("hadith_details/$hadithId") }
+                            )
                         }
                     }
                     composable(
@@ -409,7 +448,8 @@ composable(
                         SecondaryPage("duas", onBack = { navController.popBackStack() }) {
                             DuasScreen(
                                 initialPrayer = entry.arguments?.getString("prayer"),
-                                onOpenQuranReference = { surahId, ayah -> navController.navigate("surah/$surahId?ayah=$ayah") }
+                                onOpenQuranReference = { surahId, ayah -> navController.navigate("surah/$surahId?ayah=$ayah") },
+                                onOpenHadithReference = { hadithId -> navController.navigate("hadith_details/$hadithId") }
                             )
                         }
                     }
@@ -558,17 +598,22 @@ private fun MainTabsTitleBar(
                 maxLines = 1,
                 modifier = Modifier.weight(1f)
             )
-            NotificationButton(
-                count = notificationCount,
-                isRtl = isRtl,
-                onClick = onNotifications
-            )
-            HamburgerButton(
-                isRtl = isRtl,
-                onCustomize = onCustomize,
-                onSettings = onSettings,
-                onExit = onExit
-            )
+            Row(
+                horizontalArrangement = Arrangement.spacedBy(8.dp),
+                verticalAlignment = Alignment.CenterVertically
+            ) {
+                NotificationButton(
+                    count = notificationCount,
+                    isRtl = isRtl,
+                    onClick = onNotifications
+                )
+                HamburgerButton(
+                    isRtl = isRtl,
+                    onCustomize = onCustomize,
+                    onSettings = onSettings,
+                    onExit = onExit
+                )
+            }
         }
     }
 }
@@ -583,7 +628,6 @@ private fun NotificationButton(
     val strings = LocalStrings.current
     Box(
         modifier = Modifier
-            .padding(start = if (isRtl) 8.dp else 0.dp, end = if (isRtl) 0.dp else 8.dp)
             .size(44.dp)
             .testTag("notification_button")
     ) {
@@ -649,7 +693,7 @@ private fun HamburgerButton(
         ) {
             HamburgerMenuItem(
                 iconRes = R.drawable.ic_menu_customize,
-                label = strings.t("category_ui_customization"),
+                label = strings.t("title_customize"),
                 isRtl = isRtl
             ) { expanded = false; onCustomize() }
             HamburgerMenuItem(
@@ -712,7 +756,8 @@ private fun HamburgerMenuItem(
 }
 
 private fun canonicalTabId(target: String): String? = when (target) {
-    "home", "prayers", "calendar", "qibla", "tasbih" -> target
+    "home", "prayers", "calendar", "qibla", "tasbih",
+    "quran", "hadith", "recitations", "duas" -> target
     "compass" -> "qibla"
     else -> null
 }
@@ -789,5 +834,3 @@ private fun SecondaryPage(
         }
     }
 }
-
-

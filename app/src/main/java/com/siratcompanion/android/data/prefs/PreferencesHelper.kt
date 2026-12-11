@@ -9,6 +9,7 @@ import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableLongStateOf
 import androidx.compose.runtime.setValue
 import com.siratcompanion.android.core.AppLogger
+import com.siratcompanion.android.widgets.prayer.PrayerWidgetUpdateManager
 import java.util.concurrent.CopyOnWriteArrayList
 
 /**

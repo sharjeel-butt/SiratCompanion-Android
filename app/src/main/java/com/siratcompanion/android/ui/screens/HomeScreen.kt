@@ -112,6 +112,8 @@ import com.siratcompanion.android.tasbih.Dhikr
 import com.siratcompanion.android.tasbih.Tasbih
 import com.siratcompanion.android.tasbih.TasbihManager
 import com.siratcompanion.android.tasbih.TasbihStorage
+import com.siratcompanion.android.ui.components.ReferenceChipItem
+import com.siratcompanion.android.ui.components.ReferenceChips
 import com.siratcompanion.android.ui.screens.prayer.PrayerDay
 import com.siratcompanion.android.ui.screens.prayer.buildPrayerDay
 import com.siratcompanion.android.ui.screens.prayer.rememberPrayerDay
@@ -1234,24 +1236,23 @@ private fun HomeCountdownDuaCard(dua: CompleteDua) {
               modifier = Modifier.fillMaxWidth().padding(top = 10.dp)
           )
       }
-      val source = dua.reference_display?.takeIf { it.isNotBlank() }
-          ?: dua.translatedReference.takeIf { it.isNotBlank() }
-          ?: dua.reference.takeIf { it.isNotBlank() }
-      if (source != null) {
-          Text(
-              text = source,
-              color = colors.accentGold,
-              fontSize = 10.sp,
-              fontWeight = FontWeight.Medium,
-              modifier = Modifier
-                  .align(Alignment.Start)
-                  .padding(top = 12.dp)
-                  .clip(RoundedCornerShape(14.dp))
-                  .background(colors.tintSubtle)
-                  .border(1.dp, colors.borderSoft, RoundedCornerShape(14.dp))
-                  .padding(horizontal = 12.dp, vertical = 5.dp)
+      val countdownSources = if (dua.sources.isNotEmpty()) {
+          dua.sources.mapIndexed { index, source ->
+              ReferenceChipItem(
+                  "${source.type}:$index:${source.id.orEmpty()}",
+                  duaSourceLabel(source, "en")
+              )
+          }
+      } else {
+          listOfNotNull(
+              (dua.reference_display?.takeIf(String::isNotBlank)
+                  ?: dua.translatedReference.takeIf(String::isNotBlank)
+                  ?: dua.reference.takeIf(String::isNotBlank))?.let {
+                  ReferenceChipItem("fallback:$it", it)
+              }
           )
       }
+      ReferenceChips(countdownSources, Modifier.padding(top = 12.dp))
   }
 }
 
@@ -3002,49 +3003,22 @@ private fun DuasCard(onNavigate: (String) -> Unit, isFriday: Boolean) {
 }
 
 
-@OptIn(ExperimentalLayoutApi::class)
 @Composable
 private fun DuaSourcePills(
-  sources: List<DuaSource>,
-  languageTag: String,
-  onNavigate: (String) -> Unit
+    sources: List<DuaSource>,
+    languageTag: String,
+    onNavigate: (String) -> Unit
 ) {
-  val colors = LocalThemeColors.current
-  FlowRow(
-      modifier = Modifier.fillMaxWidth().padding(top = 4.dp),
-      horizontalArrangement = Arrangement.spacedBy(4.dp),
-      verticalArrangement = Arrangement.spacedBy(4.dp)
-  ) {
-      sources.forEachIndexed { index, source ->
-          Row(
-              modifier = Modifier
-                  .padding(top = 2.dp)
-                  .clip(RoundedCornerShape(8.dp))
-                  .background(colors.tintSoft)
-                  .border(1.dp, colors.borderSoft, RoundedCornerShape(8.dp))
-                  .clickable { navigateFromDuaSource(source, onNavigate) }
-                  .padding(horizontal = 6.dp, vertical = 2.dp)
-                  .testTag("home_dua_source_${source.type}_$index"),
-              verticalAlignment = Alignment.CenterVertically
-          ) {
-              Icon(
-                  painter = painterResource(R.drawable.ic_link),
-                  contentDescription = null,
-                  tint = colors.accentGold,
-                  modifier = Modifier.size(10.dp)
-              )
-              Spacer(Modifier.width(4.dp))
-              Text(
-                  text = duaSourceLabel(source, languageTag),
-                  color = colors.accentGold,
-                  fontSize = 9.sp,
-                  fontWeight = FontWeight.Medium,
-                  maxLines = 1,
-                  overflow = TextOverflow.Ellipsis
-              )
-          }
-      }
-  }
+    ReferenceChips(
+        sources.mapIndexed { index, source ->
+            ReferenceChipItem(
+                key = "${source.type}:$index:${source.id.orEmpty()}",
+                label = duaSourceLabel(source, languageTag),
+                onClick = { navigateFromDuaSource(source, onNavigate) }
+            )
+        },
+        Modifier.padding(top = 6.dp)
+    )
 }
 
 private fun duaSourceLabel(source: DuaSource, languageTag: String): String {
@@ -3384,29 +3358,39 @@ private fun CustomEventsCard(onNavigate: (String) -> Unit) {
                   .fillMaxWidth()
                   .clip(RoundedCornerShape(10.dp))
                   .background(colors.tintSubtle)
-                  .padding(10.dp),
+                  .clickable { onNavigate("calendar-date/${row.date}") }
+                  .padding(start = 4.dp, top = 4.dp, end = 8.dp, bottom = 4.dp),
               verticalAlignment = Alignment.CenterVertically
           ) {
               Column(
                   Modifier
-                      .size(44.dp)
-                      .clip(RoundedCornerShape(8.dp))
-                      .background(colors.accentGold),
+                      .width(48.dp)
+                      .height(52.dp)
+                      .clip(RoundedCornerShape(10.dp))
+                      .background(colors.accentGold)
+                      .padding(horizontal = 4.dp, vertical = 6.dp),
                   horizontalAlignment = Alignment.CenterHorizontally,
-                  verticalArrangement = Arrangement.Center
+                  verticalArrangement = Arrangement.SpaceBetween
               ) {
                   Text(
                       text = row.date.month.name.take(3),
-                      color = colors.textOnAccent,
+                      color = Color.White,
                       fontSize = 9.sp,
-                      fontWeight = FontWeight.Bold
+                      lineHeight = 11.sp,
+                      fontWeight = FontWeight.Bold,
+                      textAlign = TextAlign.Center,
+                      maxLines = 1,
+                      modifier = Modifier.fillMaxWidth()
                   )
                   Text(
                       text = "${row.date.dayOfMonth}",
-                      color = colors.textOnAccent,
-                      fontSize = 16.sp,
+                      color = Color.White,
+                      fontSize = 17.sp,
+                      lineHeight = 19.sp,
                       fontWeight = FontWeight.Bold,
-                        modifier = Modifier.padding(bottom = 3.dp)
+                      textAlign = TextAlign.Center,
+                      maxLines = 1,
+                      modifier = Modifier.fillMaxWidth()
                   )
               }
               Spacer(Modifier.width(12.dp))
@@ -3734,6 +3718,7 @@ private fun Next3DaysPreview(onNavigate: (String) -> Unit) {
               Column(
                   Modifier
                       .weight(1f)
+                      .height(244.dp)
                       .clip(RoundedCornerShape(10.dp))
                       .background(colors.tintSubtle)
                       .border(1.dp, colors.borderSoft, RoundedCornerShape(10.dp))
@@ -3748,14 +3733,22 @@ private fun Next3DaysPreview(onNavigate: (String) -> Unit) {
                       maxLines = 1,
                       overflow = TextOverflow.Ellipsis
                   )
-                  Text(
-                      text = preview.hijriLabel,
-                      color = colors.accentGold,
-                      fontSize = 9.sp,
-                      textAlign = TextAlign.Center,
-                      maxLines = 2,
-                      modifier = Modifier.padding(top = 2.dp, bottom = 4.dp)
-                  )
+                  Box(
+                      modifier = Modifier
+                          .fillMaxWidth()
+                          .height(44.dp),
+                      contentAlignment = Alignment.Center
+                  ) {
+                      Text(
+                          text = preview.hijriLabel,
+                          color = colors.accentGold,
+                          fontSize = 9.sp,
+                          lineHeight = 14.sp,
+                          textAlign = TextAlign.Center,
+                          maxLines = 2,
+                          overflow = TextOverflow.Ellipsis
+                      )
+                  }
                   HorizontalDivider(
                       color = colors.borderSoft,
                       modifier = Modifier.padding(vertical = 6.dp)
@@ -4450,5 +4443,3 @@ private fun sourceShortLabel(
   translate: (String) -> String
 ): String =
   SettingsHelper.getCalcSourceShortLabel(source, translate)
-
-

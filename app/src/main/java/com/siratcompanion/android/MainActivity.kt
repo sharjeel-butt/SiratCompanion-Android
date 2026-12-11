@@ -144,7 +144,7 @@ class MainActivity : ComponentActivity() {
         const val EXTRA_DEEP_LINK = "com.siratcompanion.android.extra.DEEP_LINK"
         const val EXTRA_PRAYER_TARGET = "com.siratcompanion.android.extra.PRAYER_TARGET"
 
-        val KNOWN_TABS = setOf("home", "prayers", "calendar", "qibla", "compass", "tasbih")
+        val KNOWN_TABS = setOf("home", "prayers", "calendar", "qibla", "compass", "tasbih", "quran", "hadith", "recitations", "duas")
         val KNOWN_PRAYERS = setOf("fajr", "dhuhr", "asr", "maghrib", "isha")
 
         fun deepLinkOf(intent: Intent?): String? = intent?.getStringExtra(EXTRA_DEEP_LINK)

@@ -1,0 +1,8 @@
+<resources>
+    <style name="WidgetPrayerTile">
+        <item name="android:layout_width">0dp</item><item name="android:layout_height">match_parent</item><item name="android:layout_weight">1</item><item name="android:layout_marginLeft">3dp</item><item name="android:layout_marginRight">3dp</item><item name="android:orientation">vertical</item><item name="android:gravity">center</item><item name="android:padding">4dp</item><item name="android:background">@drawable/widget_prayer_row</item>
+    </style>
+    <style name="WidgetPrayerIcon"><item name="android:layout_width">wrap_content</item><item name="android:layout_height">wrap_content</item><item name="android:textColor">#C6CEDC</item><item name="android:textSize">15sp</item><item name="android:textStyle">bold</item></style>
+    <style name="WidgetPrayerTileName"><item name="android:layout_width">wrap_content</item><item name="android:layout_height">wrap_content</item><item name="android:layout_marginTop">5dp</item><item name="android:textColor">#D3D7E0</item><item name="android:textSize">10sp</item><item name="android:maxLines">1</item></style>
+    <style name="WidgetPrayerTileTime"><item name="android:layout_width">wrap_content</item><item name="android:layout_height">wrap_content</item><item name="android:layout_marginTop">1dp</item><item name="android:textColor">#FFFFFF</item><item name="android:textSize">11sp</item><item name="android:maxLines">1</item></style>
+</resources>

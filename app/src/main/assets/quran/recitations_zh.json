@@ -755,5 +755,108 @@
     ],
     "authenticity": "sahih",
     "evidenceType": "companion_practice"
+  },
+  "recitation_kafirun_bedtime": {
+    "name": "睡前诵读《不信道者章》",
+    "notes": "诵读《不信道者章》，诵毕后入睡。该传述称其为与以物配主划清界限的宣告。",
+    "reference": "Sunan Abi Dawud 5055; Jami at-Tirmidhi 3403",
+    "evidence": [
+      {
+        "collection": "Sunan Abi Dawud",
+        "hadithNumber": "5055",
+        "grade": "sahih",
+        "evidenceType": "prophetic_practice",
+        "grader": "Al-Albani"
+      },
+      {
+        "collection": "Jami at-Tirmidhi",
+        "hadithNumber": "3403",
+        "grade": "hasan",
+        "evidenceType": "prophetic_practice"
+      }
+    ],
+    "authenticity": "sahih"
+  },
+  "recitation_sajdah_bedtime": {
+    "name": "睡前诵读《叩头章》",
+    "notes": "睡前将《叩头章》与《国权章》一起诵读。",
+    "reference": "Jami at-Tirmidhi 2892; Al-Adab al-Mufrad 1209",
+    "evidence": [
+      {
+        "collection": "Jami at-Tirmidhi",
+        "hadithNumber": "2892",
+        "grade": "sahih",
+        "evidenceType": "prophetic_practice"
+      },
+      {
+        "collection": "Al-Adab al-Mufrad",
+        "hadithNumber": "1209",
+        "grade": "sahih",
+        "evidenceType": "prophetic_practice"
+      }
+    ],
+    "authenticity": "sahih"
+  },
+  "recitation_mulk_bedtime": {
+    "name": "睡前诵读《国权章》",
+    "notes": "睡前将《国权章》与《叩头章》一起诵读。这一睡前功修不同于关于《国权章》说情功德的另一则传述。",
+    "reference": "Jami at-Tirmidhi 2892; Al-Adab al-Mufrad 1209",
+    "evidence": [
+      {
+        "collection": "Jami at-Tirmidhi",
+        "hadithNumber": "2892",
+        "grade": "sahih",
+        "evidenceType": "prophetic_practice"
+      },
+      {
+        "collection": "Al-Adab al-Mufrad",
+        "hadithNumber": "1209",
+        "grade": "sahih",
+        "evidenceType": "prophetic_practice"
+      }
+    ],
+    "authenticity": "sahih"
+  },
+  "recitation_isra_bedtime": {
+    "name": "睡前诵读《夜行章》",
+    "notes": "睡前将《夜行章》与《队伍章》一起诵读。",
+    "reference": "Jami at-Tirmidhi 2920; Jami at-Tirmidhi 3405",
+    "evidence": [
+      {
+        "collection": "Jami at-Tirmidhi",
+        "hadithNumber": "2920",
+        "grade": "hasan",
+        "evidenceType": "prophetic_practice",
+        "grader": "Darussalam"
+      },
+      {
+        "collection": "Jami at-Tirmidhi",
+        "hadithNumber": "3405",
+        "grade": "hasan",
+        "evidenceType": "prophetic_practice"
+      }
+    ],
+    "authenticity": "hasan"
+  },
+  "recitation_zumar_bedtime": {
+    "name": "睡前诵读《队伍章》",
+    "notes": "睡前将《队伍章》与《夜行章》一起诵读。",
+    "reference": "Jami at-Tirmidhi 2920; Jami at-Tirmidhi 3405",
+    "evidence": [
+      {
+        "collection": "Jami at-Tirmidhi",
+        "hadithNumber": "2920",
+        "grade": "hasan",
+        "evidenceType": "prophetic_practice",
+        "grader": "Darussalam"
+      },
+      {
+        "collection": "Jami at-Tirmidhi",
+        "hadithNumber": "3405",
+        "grade": "hasan",
+        "evidenceType": "prophetic_practice"
+      }
+    ],
+    "authenticity": "hasan"
   }
 }

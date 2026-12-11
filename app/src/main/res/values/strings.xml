@@ -974,4 +974,45 @@
     <string name="quran_script_regions_uthmani" formatted="false">Recommended for Arab regions, Türkiye, Indonesia, Malaysia and China</string>
     <string name="license_section_regional_rendering" formatted="false">Regional Quran Rendering</string>
     <string name="license_section_arabic" formatted="false">Arabic Quran Text</string>
+
+    <!-- Localization keys added after full source audit -->
+    <string name="arabic" formatted="false">Arabic</string>
+    <string name="city_optional" formatted="false">City (optional)</string>
+    <string name="current_location" formatted="false">Current Location</string>
+    <string name="custom_events" formatted="false">Custom Events</string>
+    <string name="event_name" formatted="false">Event Name</string>
+    <string name="getting_location" formatted="false">Getting location...</string>
+    <string name="invalid_event" formatted="false">Invalid event</string>
+    <string name="invalid_latitude" formatted="false">Invalid latitude</string>
+    <string name="invalid_longitude" formatted="false">Invalid longitude</string>
+    <string name="lifetime" formatted="false">Lifetime</string>
+    <string name="location_disabled" formatted="false">Location is disabled</string>
+    <string name="location_permission_required" formatted="false">Location permission is required</string>
+    <string name="location_updated" formatted="false">Location updated</string>
+    <string name="menu" formatted="false">Menu</string>
+    <string name="name" formatted="false">Name</string>
+    <string name="next_day" formatted="false">Next Day</string>
+    <string name="no_duas_found" formatted="false">No duas found.</string>
+    <string name="previous_day" formatted="false">Previous Day</string>
+    <string name="saved" formatted="false">Saved</string>
+    <string name="saving" formatted="false">Saving...</string>
+    <string name="tasbih_progress" formatted="false">Tasbih Progress</string>
+    <string name="translation" formatted="false">Translation</string>
+    <string name="transliteration" formatted="false">Transliteration</string>
+    <string name="unknown_error" formatted="false">Unknown error</string>
+    <string name="observed_month_starts">Observed month starts</string>
+    <string name="observed_month_starts_desc">Manage official or manual moon-sighting month boundaries.</string>
+    <string name="no_observations">No observed month starts saved.</string>
+    <string name="add_observation">Add observation</string>
+    <string name="edit_observation">Edit observation</string>
+    <string name="gregorian_month_start">Gregorian month start</string>
+    <string name="observation_authority">Authority</string>
+    <string name="observation_authority_hint">e.g. Central moon-sighting committee</string>
+    <string name="observation_region">Region</string>
+    <string name="observation_region_hint">e.g. PK</string>
+    <string name="observation_confirmed">Confirmed announcement</string>
+    <string name="hijri_month">Hijri month</string>
+    <string name="observation_invalid">Enter a valid Hijri month, Gregorian date, authority, and region.</string>
+    <string name="widget_daily_faith_compact_name">Daily Faith – Prayers</string>
+    <string name="widget_daily_faith_expanded_name">Daily Faith – Worship</string>
 </resources>

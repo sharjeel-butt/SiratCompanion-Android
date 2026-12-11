@@ -1,0 +1,12 @@
+<resources>
+    <string name="widget_prayer_times_name">Prayer Times</string>
+    <string name="widget_prayer_times_compact_name">Prayer Times Compact</string>
+    <string name="widget_prayer_times_wide_name">Prayer Times Five Cards</string>
+    <string name="widget_default_location">Default location</string>
+    <string name="widget_fajr">Fajr</string>
+    <string name="widget_dhuhr">Dhuhr</string>
+    <string name="widget_asr">Asr</string>
+    <string name="widget_maghrib">Maghrib</string>
+    <string name="widget_isha">Isha</string>
+    <string name="widget_remaining_minutes">Remaining %1$d m</string>
+</resources>

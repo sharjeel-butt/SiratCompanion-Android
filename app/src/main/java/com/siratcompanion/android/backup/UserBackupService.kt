@@ -8,6 +8,8 @@ import com.siratcompanion.android.core.StorageKeys
 import com.siratcompanion.android.data.prefs.PreferencesHelper
 import com.siratcompanion.android.duas.DuaService
 import com.siratcompanion.android.hijricalendar.CustomEventNotifier
+import com.siratcompanion.android.hijricalendar.HijriObservationRefresh
+import org.json.JSONArray
 import com.siratcompanion.android.prayer.PrayerManager
 import com.siratcompanion.android.tasbih.TasbihStorage
 import org.json.JSONObject
@@ -109,6 +111,7 @@ object UserBackupService {
         Spec("dua_favorites", Kind.STRING, BackupValue.Str("[]")),
         Spec("dua_bindings", Kind.STRING, BackupValue.Str("{}")),
         Spec("custom_events", Kind.STRING, BackupValue.Str("[]")),
+        Spec("hijri_observed_month_starts", Kind.STRING, BackupValue.Str("[]")),
         Spec("active_quran_script", Kind.STRING, BackupValue.Str("indopak")),
         Spec("dismissed_prayers", Kind.STRING, BackupValue.Str("[]")),
         Spec("custom_mosques_data", Kind.STRING, BackupValue.Str("[]"))
@@ -132,6 +135,7 @@ object UserBackupService {
         val settings = collect(context, SETTINGS_STORE, settingsSpecs)
         val tasbih = collect(context, SETTINGS_STORE, tasbihSpecs)
         val notifications = collect(context, NOTIFICATIONS_STORE, notificationSpecs)
+        validateObservationJson(settings.optString("hijri_observed_month_starts", settings.optString("observed_hijri_month_starts", "[]")))
         val root = JSONObject()
             .put("app", APP)
             .put("formatVersion", FORMAT)
@@ -163,6 +167,7 @@ object UserBackupService {
         } else {
             restoreLegacyAndroid(context, root)
         }
+        validateObservationJson(context.getSharedPreferences(SETTINGS_STORE, Context.MODE_PRIVATE).getString("hijri_observed_month_starts", "[]").orEmpty())
         reloadAllAfterRestore(context)
     }
 
@@ -254,7 +259,17 @@ object UserBackupService {
         AppState.bump(StorageKeys.DUA_BINDINGS_VERSION)
         AppState.tickTabRefresh()
         PreferencesHelper.flushNow()
-        CustomEventNotifier.rescheduleAllAsync(context)
+        HijriObservationRefresh.refresh(context)
+    }
+
+    private fun validateObservationJson(raw: String) {
+        val a = JSONArray(raw)
+        for (i in 0 until a.length()) {
+            val o = a.getJSONObject(i)
+            require(o.optInt("hijriYear") > 0 && o.optInt("hijriMonth") in 1..12) { "Invalid observed Hijri month" }
+            java.time.LocalDate.parse(o.getString("gregorianStart"))
+            if (o.has("status")) require(o.optString("status") in setOf("confirmed", "manual")) { "Invalid observation status" }
+        }
     }
 
     private fun decodeLegacy(editor: SharedPreferences.Editor, key: String, item: JSONObject) {
@@ -274,3 +289,5 @@ object UserBackupService {
         }
     }
 }
+
+

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/widget_root" android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:paddingLeft="7dp" android:paddingTop="11dp"
+    android:paddingRight="7dp" android:paddingBottom="7dp" android:background="@drawable/widget_prayer_background">
+    <TextView android:id="@+id/widget_date" android:layout_width="0dp" android:layout_height="0dp" android:visibility="gone" />
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical">
+        <TextView android:id="@+id/widget_location" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:textColor="#F5F7FB" android:textSize="14sp" android:textStyle="bold" android:maxLines="1" android:ellipsize="end"/>
+        <TextView android:id="@+id/widget_hijri_date" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="#F2A640" android:textSize="11sp" android:maxLines="1"/>
+    </LinearLayout>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:orientation="horizontal" android:baselineAligned="false" android:layout_marginTop="13dp">
+        <LinearLayout android:id="@+id/prayer_row_1" style="@style/WidgetPrayerTile"><ImageView style="@style/WidgetPrayerIcon" android:contentDescription="@null" android:src="@drawable/tab_prayers" android:tint="#F2A640"/><TextView android:id="@+id/prayer_name_1" style="@style/WidgetPrayerTileName"/><TextView android:id="@+id/prayer_time_1" style="@style/WidgetPrayerTileTime"/></LinearLayout>
+        <LinearLayout android:id="@+id/prayer_row_2" style="@style/WidgetPrayerTile"><ImageView style="@style/WidgetPrayerIcon" android:contentDescription="@null" android:src="@drawable/tab_prayers" android:tint="#F2A640"/><TextView android:id="@+id/prayer_name_2" style="@style/WidgetPrayerTileName"/><TextView android:id="@+id/prayer_time_2" style="@style/WidgetPrayerTileTime"/></LinearLayout>
+        <LinearLayout android:id="@+id/prayer_row_3" style="@style/WidgetPrayerTile"><ImageView style="@style/WidgetPrayerIcon" android:contentDescription="@null" android:src="@drawable/tab_prayers" android:tint="#F2A640"/><TextView android:id="@+id/prayer_name_3" style="@style/WidgetPrayerTileName"/><TextView android:id="@+id/prayer_time_3" style="@style/WidgetPrayerTileTime"/></LinearLayout>
+        <LinearLayout android:id="@+id/prayer_row_4" style="@style/WidgetPrayerTile"><ImageView style="@style/WidgetPrayerIcon" android:contentDescription="@null" android:src="@drawable/tab_prayers" android:tint="#F2A640"/><TextView android:id="@+id/prayer_name_4" style="@style/WidgetPrayerTileName"/><TextView android:id="@+id/prayer_time_4" style="@style/WidgetPrayerTileTime"/></LinearLayout>
+        <LinearLayout android:id="@+id/prayer_row_5" style="@style/WidgetPrayerTile"><ImageView style="@style/WidgetPrayerIcon" android:contentDescription="@null" android:src="@drawable/tab_prayers" android:tint="#F2A640"/><TextView android:id="@+id/prayer_name_5" style="@style/WidgetPrayerTileName"/><TextView android:id="@+id/prayer_time_5" style="@style/WidgetPrayerTileTime"/></LinearLayout>
+    </LinearLayout>
+    <ProgressBar android:id="@+id/widget_day_progress" style="?android:attr/progressBarStyleHorizontal" android:layout_width="match_parent" android:layout_height="4dp" android:layout_marginTop="9dp" android:max="5" android:progress="0" android:progressDrawable="@drawable/widget_prayer_progress"/>
+</LinearLayout>

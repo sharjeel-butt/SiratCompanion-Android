@@ -25,6 +25,8 @@ import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
+import com.siratcompanion.android.ui.components.ReferenceChipItem
+import com.siratcompanion.android.ui.components.ReferenceChips
 import com.siratcompanion.android.duas.CompleteDua
 import com.siratcompanion.android.duas.DuaService
 import com.siratcompanion.android.i18n.ContentLanguages
@@ -116,43 +118,41 @@ private fun QuranCollectionDuaCard(dua: CompleteDua, onOpenQuranReference: (Int,
             Text(dua.arabic, modifier = Modifier.fillMaxWidth(), color = colors.textWhite, textAlign = TextAlign.End, style = MaterialTheme.typography.headlineSmall)
             dua.transliteration?.takeIf(String::isNotBlank)?.let { Text(it, color = colors.textMuted, style = MaterialTheme.typography.bodyMedium) }
             dua.translatedText.takeIf(String::isNotBlank)?.let { Text(it, color = colors.textWhite, style = MaterialTheme.typography.bodyLarge) }
-            val reference = dua.translatedReference.ifBlank { dua.reference }
-            if (reference.isNotBlank()) {
-                val quranReference = parseCollectionQuranReference(reference)
-                if (quranReference != null) {
-                    Surface(
-                        modifier = Modifier.clickable {
-                            onOpenQuranReference(quranReference.first, quranReference.second)
-                        },
-                        color = colors.accentGold.copy(alpha = 0.14f),
-                        shape = RoundedCornerShape(50)
-                    ) {
-                        Text(
-                            text = reference,
-                            color = colors.accentGold,
-                            style = MaterialTheme.typography.labelMedium,
-                            modifier = Modifier.padding(horizontal = 10.dp, vertical = 5.dp)
-                        )
-                    }
-                } else {
-                    Text(
-                        text = reference,
-                        color = colors.textMuted,
-                        style = MaterialTheme.typography.labelMedium
-                    )
-                }
-            }
+            ReferenceChips(
+                items = collectionReferenceItems(dua, onOpenQuranReference),
+                modifier = Modifier.padding(top = 4.dp)
+            )
         }
     }
 }
 
 
 
+private fun collectionReferenceItems(
+    dua: CompleteDua,
+    onOpenQuranReference: (Int, Int) -> Unit
+): List<ReferenceChipItem> {
+    if (dua.sources.isNotEmpty()) return dua.sources.mapIndexedNotNull { index, source ->
+        val label = source.display?.takeIf(String::isNotBlank)
+            ?: source.id?.takeIf(String::isNotBlank)
+            ?: if (source.type == "quran" && source.surah != null && source.ayah != null)
+                "The Holy Quran ${source.surah}:${source.ayah}" else null
+        label?.let {
+            ReferenceChipItem("${source.type}:$index:${source.id.orEmpty()}", it,
+                if (source.type == "quran" && source.surah != null && source.ayah != null)
+                    ({ onOpenQuranReference(source.surah, source.ayah) }) else null)
+        }
+    }
+    val label = dua.reference_display?.takeIf(String::isNotBlank)
+        ?: dua.translatedReference.takeIf(String::isNotBlank)
+        ?: dua.reference.takeIf(String::isNotBlank) ?: return emptyList()
+    val quran = parseCollectionQuranReference(label) ?: parseCollectionQuranReference(dua.reference)
+    return listOf(ReferenceChipItem("fallback:$label", label,
+        quran?.let { ({ onOpenQuranReference(it.first, it.second) }) }))
+}
 private fun parseCollectionQuranReference(reference: String): Pair<Int, Int>? {
     val match = Regex("""(?<!\d)(\d{1,3})\s*[:：]\s*(\d{1,3})(?!\d)""").find(reference) ?: return null
     val surah = match.groupValues[1].toIntOrNull() ?: return null
     val ayah = match.groupValues[2].toIntOrNull() ?: return null
     return if (surah in 1..114 && ayah > 0) surah to ayah else null
 }
-
-

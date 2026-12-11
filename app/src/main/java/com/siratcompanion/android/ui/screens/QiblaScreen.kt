@@ -86,13 +86,23 @@ fun QiblaScreen(modifier: Modifier = Modifier) {
             horizontalAlignment = Alignment.CenterHorizontally
         ) {
             Row(
-                Modifier.padding(top = 20.dp).clip(RoundedCornerShape(19.dp)).background(colors.cardDark)
-                    .border(1.dp, colors.borderSoft, RoundedCornerShape(19.dp)).padding(horizontal = 14.dp, vertical = 10.dp),
+                Modifier
+                    .padding(top = 20.dp)
+                    .clip(RoundedCornerShape(22.dp))
+                    .background(androidx.compose.ui.graphics.Color.White)
+                    .border(1.dp, androidx.compose.ui.graphics.Color(0xFFE2E2E2), RoundedCornerShape(22.dp))
+                    .padding(horizontal = 16.dp, vertical = 10.dp),
                 verticalAlignment = Alignment.CenterVertically
             ) {
-                Text("●", color = colors.accentGold, fontSize = 10.sp)
-                Spacer(Modifier.size(8.dp))
-                Text(city, color = colors.textWhite, fontSize = 14.sp, fontWeight = FontWeight.Medium)
+                LocationPinIcon()
+                Spacer(Modifier.size(9.dp))
+                Text(
+                    city.uppercase(),
+                    color = androidx.compose.ui.graphics.Color(0xFF17171A),
+                    fontSize = 14.sp,
+                    fontWeight = FontWeight.Medium,
+                    maxLines = 1
+                )
             }
             Spacer(Modifier.height(24.dp))
             HarmonyCompass(heading = reading?.heading ?: 0.0, bearing = bearing, enabled = reading != null)
@@ -111,6 +121,23 @@ fun QiblaScreen(modifier: Modifier = Modifier) {
             Spacer(Modifier.height(120.dp))
         }
         if (showCalibration) CalibrationOverlay { showCalibration = false }
+    }
+}
+
+@Composable
+private fun LocationPinIcon() {
+    Canvas(Modifier.size(16.dp)) {
+        val black = androidx.compose.ui.graphics.Color.Black
+        val center = Offset(size.width / 2f, size.height * .38f)
+        drawCircle(black, size.width * .27f, center)
+        val tail = Path().apply {
+            moveTo(size.width * .27f, size.height * .38f)
+            quadraticBezierTo(size.width * .30f, size.height * .72f, size.width * .50f, size.height * .92f)
+            quadraticBezierTo(size.width * .70f, size.height * .72f, size.width * .73f, size.height * .38f)
+            close()
+        }
+        drawPath(tail, black)
+        drawCircle(androidx.compose.ui.graphics.Color.White, size.width * .09f, center)
     }
 }
 
@@ -163,13 +190,37 @@ private fun HarmonyCompass(heading: Double, bearing: Double, enabled: Boolean) {
                 drawLine(if (deg % 45 == 0) colors.textMuted else colors.borderStrong, inner, outer, if (deg % 45 == 0) 2.5f else 1.5f)
             }
             rotate((bearing - heading).toFloat(), c) {
-                drawLine(if (enabled) colors.accentGold else colors.placeholder, c, Offset(c.x, c.y - r * .62f), strokeWidth = 5f)
-                val tip = Offset(c.x, c.y - r * .72f)
-                val p = Path().apply { moveTo(tip.x, tip.y); lineTo(tip.x - 12f, tip.y + 18f); lineTo(tip.x + 12f, tip.y + 18f); close() }
-                drawPath(p, if (enabled) colors.accentGold else colors.placeholder)
+                val green = if (enabled) androidx.compose.ui.graphics.Color(0xFF18B85A) else colors.placeholder
+                val cubeCenter = Offset(c.x, c.y - r * .70f)
+                val dotCenter = c
+                val cube = r * .105f
+
+                drawLine(
+                    color = green,
+                    start = Offset(cubeCenter.x, cubeCenter.y + cube),
+                    end = Offset(dotCenter.x, dotCenter.y - r * .09f),
+                    strokeWidth = 5f,
+                    cap = androidx.compose.ui.graphics.StrokeCap.Round
+                )
+                drawCircle(androidx.compose.ui.graphics.Color.White, r * .085f, dotCenter)
+                drawCircle(green, r * .065f, dotCenter)
+
+                val top = Offset(cubeCenter.x, cubeCenter.y - cube)
+                val left = Offset(cubeCenter.x - cube, cubeCenter.y - cube * .45f)
+                val bottomLeft = Offset(cubeCenter.x - cube * .72f, cubeCenter.y + cube * .70f)
+                val bottom = Offset(cubeCenter.x, cubeCenter.y + cube)
+                val bottomRight = Offset(cubeCenter.x + cube * .72f, cubeCenter.y + cube * .70f)
+                val right = Offset(cubeCenter.x + cube, cubeCenter.y - cube * .45f)
+                val cubePath = Path().apply {
+                    moveTo(top.x, top.y); lineTo(left.x, left.y); lineTo(bottomLeft.x, bottomLeft.y)
+                    lineTo(bottom.x, bottom.y); lineTo(bottomRight.x, bottomRight.y)
+                    lineTo(right.x, right.y); close()
+                }
+                drawPath(cubePath, green, style = Stroke(width = 4f, join = androidx.compose.ui.graphics.StrokeJoin.Round))
+                drawLine(color = green, start = top, end = bottom, strokeWidth = 3f)
+                drawLine(color = green, start = left, end = cubeCenter, strokeWidth = 3f)
+                drawLine(color = green, start = right, end = cubeCenter, strokeWidth = 3f)
             }
-            drawCircle(colors.accentGold, r * .07f, c)
-            drawCircle(colors.cardDark, r * .03f, c)
         }
         Text("N", color = colors.accentGold, fontSize = 18.sp, fontWeight = FontWeight.Bold, modifier = Modifier.align(Alignment.TopCenter).padding(top = 15.dp))
         Text("S", color = colors.textMuted, fontSize = 18.sp, modifier = Modifier.align(Alignment.BottomCenter).padding(bottom = 15.dp))
@@ -192,3 +243,5 @@ private fun CalibrationOverlay(onDismiss: () -> Unit) {
         }
     }
 }
+
+

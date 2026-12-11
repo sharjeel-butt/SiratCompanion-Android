@@ -112,8 +112,8 @@ fun TasbihScreen(modifier: Modifier = Modifier, initialPrayer: String? = null) {
     }
     val active = TasbihManager.findTasbih(tasbihs, activeId)
     val dhikr = TasbihManager.getActiveDhikr(tasbihs, activeId, dhikrIndex)
-    val theme = TasbihThemes.themeForPreset(active?.themePresetId ?: TasbihThemes.DEFAULT_PRESET_ID)
-    val palette = TasbihThemes.palette(theme.color)
+    val activePresetId = active?.themePresetId ?: TasbihThemes.DEFAULT_PRESET_ID
+    val palette = TasbihThemes.paletteForPreset(activePresetId)
     val bound = activePrayer.isNotEmpty() && active?.boundPrayerIds?.contains(activePrayer) == true
     val shownCount = dhikr?.count ?: 0
     fun selectPrayer(prayerId: String) {
@@ -735,3 +735,5 @@ private fun feedback(context: android.content.Context) {
         }
     }
 }
+
+
