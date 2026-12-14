@@ -1226,5 +1226,77 @@
   {
     "name": "category_worship",
     "value": "ইবাদত"
+  },
+  {
+    "name": "background_location_title",
+    "value": "ব্যাকগ্রাউন্ড লোকেশন"
+  },
+  {
+    "name": "background_location_desc",
+    "value": "অবস্থান বদলালে নামাজের সময় ও রিমাইন্ডার প্রস্তুত রাখতে ব্যাকগ্রাউন্ড লোকেশনের অনুমতি দিন।"
+  },
+  {
+    "name": "background_location_enabled_desc",
+    "value": "ব্যাকগ্রাউন্ড লোকেশন চালু আছে। নামাজের সময় নিয়মিত হালনাগাদ হতে পারে।"
+  },
+  {
+    "name": "background_location_dialog_title",
+    "value": "নামাজের সময় প্রস্তুত রাখুন"
+  },
+  {
+    "name": "background_location_dialog_message",
+    "value": "চলাচলের সময় নামাজের সময় ও রিমাইন্ডার প্রস্তুত রাখতে Sirat Companion প্রায় প্রতি ১৫ মিনিটে ব্যাকগ্রাউন্ডে আপনার অবস্থান ব্যবহার করে। পরের স্ক্রিনে “সব সময় অনুমতি দিন” বেছে নিন। এটি চালু না করেও চালিয়ে যেতে পারেন।"
+  },
+  {
+    "name": "background_location_enabled",
+    "value": "ব্যাকগ্রাউন্ড লোকেশন চালু হয়েছে"
+  },
+  {
+    "name": "background_location_not_enabled",
+    "value": "ব্যাকগ্রাউন্ড লোকেশন চালু হয়নি"
+  },
+  {
+    "name": "not_now",
+    "value": "এখন নয়"
+  },
+  {
+    "name": "continue_action",
+    "value": "চালিয়ে যান"
+  },
+  {
+    "name": "enable",
+    "value": "চালু করুন"
+  },
+  {
+    "name": "current_prayer",
+    "value": "বর্তমান নামাজ"
+  },
+  {
+    "name": "next_prayer",
+    "value": "পরবর্তী নামাজ"
+  },
+  {
+    "name": "remaining",
+    "value": "বাকি সময়"
+  },
+  {
+    "name": "preferred_until",
+    "value": "উত্তম সময় পর্যন্ত"
+  },
+  {
+    "name": "valid_until",
+    "value": "বৈধ সময় পর্যন্ত"
+  },
+  {
+    "name": "tomorrow",
+    "value": "আগামীকাল"
+  },
+  {
+    "name": "fasting_ends_at",
+    "value": "রোজা শেষ হবে"
+  },
+  {
+    "name": "details_view",
+    "value": "বিস্তারিত"
   }
 ]

@@ -101,6 +101,7 @@ import com.siratcompanion.android.ui.screens.prayer.PrayerDay
 import com.siratcompanion.android.ui.screens.prayer.rememberPrayerDay
 import com.siratcompanion.android.ui.theme.LocalThemeColors
 import com.siratcompanion.android.ui.theme.ThemeColors
+import com.siratcompanion.android.ui.theme.TypographyHelper
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.withContext
@@ -351,7 +352,6 @@ fun PrayersScreen(modifier: Modifier = Modifier, onNavigate: (String) -> Unit = 
         modifier = modifier
             .fillMaxSize()
             .background(colors.primaryGreen)
-            .verticalScroll(rememberScrollState())
             .testTag("prayers_screen")
     ) {
 
@@ -376,9 +376,16 @@ fun PrayersScreen(modifier: Modifier = Modifier, onNavigate: (String) -> Unit = 
             formatTime = { ClockFormatHelper.reformat(it) }
         )
 
-        Spacer(Modifier.height(16.dp))
+        Column(
+            modifier = Modifier
+                .weight(1f)
+                .fillMaxWidth()
+                .verticalScroll(rememberScrollState())
+                .testTag("prayers_scrollable_content")
+        ) {
+            Spacer(Modifier.height(16.dp))
 
-        if (day != null) {
+            if (day != null) {
             BoxWithConstraints(
                 modifier = Modifier.fillMaxWidth()
             ) {
@@ -494,6 +501,7 @@ fun PrayersScreen(modifier: Modifier = Modifier, onNavigate: (String) -> Unit = 
                         )
                     }
                 }
+            }
             }
         }
     }
@@ -1247,7 +1255,8 @@ private fun PrayerRowCard(
                     Text(
                         text = prayer.arabicName,
                         color = colors.accentGold.copy(alpha = 0.8f),
-                        fontSize = 12.sp
+                        fontSize = 12.sp,
+                        fontFamily = TypographyHelper.getPreferredArabicFont()
                     )
                 }
                 if (prayer.checked && markedAtText.isNotBlank()) {
@@ -1378,6 +1387,7 @@ private fun ExtraTimingRowCard(
                     text = extra.arabicName,
                     color = colors.textMuted.copy(alpha = 0.65f),
                     fontSize = 12.sp,
+                    fontFamily = TypographyHelper.getPreferredArabicFont(),
                     maxLines = 1,
                     overflow = TextOverflow.Ellipsis
                 )

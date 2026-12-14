@@ -43,6 +43,7 @@ import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.siratcompanion.android.R
+import com.siratcompanion.android.core.AppState
 import com.siratcompanion.android.i18n.LocalStrings
 import com.siratcompanion.android.i18n.Strings
 import com.siratcompanion.android.quran.QuranService
@@ -118,7 +119,11 @@ fun RecitationsScreen(
 
     val uiFont = remember(uiLanguage) { TypographyHelper.getFont(uiLanguage) }
     val uiFontBold = remember(uiLanguage) { TypographyHelper.getFont(uiLanguage, isBold = true) }
-    val arabicFont = remember { TypographyHelper.getFont("ar") }
+    val arabicFontChoice = AppState.arabicFont
+    val quranScript = AppState.quranScript
+    val arabicFont = remember(arabicFontChoice, quranScript) {
+        TypographyHelper.getPreferredArabicFont(quranScript)
+    }
 
     Column(
         modifier

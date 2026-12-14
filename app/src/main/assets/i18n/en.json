@@ -1226,5 +1226,77 @@
   {
     "name": "category_worship",
     "value": "Worship"
+  },
+  {
+    "name": "background_location_title",
+    "value": "Background location"
+  },
+  {
+    "name": "background_location_desc",
+    "value": "Allow background location so prayer times and reminders stay ready when your location changes."
+  },
+  {
+    "name": "background_location_enabled_desc",
+    "value": "Background location is enabled. Prayer times can refresh periodically."
+  },
+  {
+    "name": "background_location_dialog_title",
+    "value": "Keep prayer times ready"
+  },
+  {
+    "name": "background_location_dialog_message",
+    "value": "Sirat Companion uses your location in the background about every 15 minutes to keep prayer times and reminders prepared as you move. On the next screen, choose “Allow all the time”. You can continue without enabling this."
+  },
+  {
+    "name": "background_location_enabled",
+    "value": "Background location enabled"
+  },
+  {
+    "name": "background_location_not_enabled",
+    "value": "Background location was not enabled"
+  },
+  {
+    "name": "not_now",
+    "value": "Not now"
+  },
+  {
+    "name": "continue_action",
+    "value": "Continue"
+  },
+  {
+    "name": "enable",
+    "value": "Enable"
+  },
+  {
+    "name": "current_prayer",
+    "value": "Current prayer"
+  },
+  {
+    "name": "next_prayer",
+    "value": "Next prayer"
+  },
+  {
+    "name": "remaining",
+    "value": "Remaining"
+  },
+  {
+    "name": "preferred_until",
+    "value": "Preferred until"
+  },
+  {
+    "name": "valid_until",
+    "value": "Valid until"
+  },
+  {
+    "name": "tomorrow",
+    "value": "Tomorrow"
+  },
+  {
+    "name": "fasting_ends_at",
+    "value": "Fast ends at"
+  },
+  {
+    "name": "details_view",
+    "value": "Details"
   }
 ]

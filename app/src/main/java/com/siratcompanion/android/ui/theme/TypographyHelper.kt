@@ -79,8 +79,9 @@ object FontRegistry {
     const val AMIRI = "assets/fonts/arabic/Amiri-Regular.ttf"
     const val AMIRI_BOLD = "assets/fonts/arabic/Amiri-Bold.ttf"
     const val AMIRI_QURAN = "assets/fonts/arabic/AmiriQuran-Regular.ttf"
+    const val SCHEHERAZADE_NEW = "assets/fonts/arabic/ScheherazadeNew-Regular.ttf"
+    const val NOTO_NASKH_ARABIC = "assets/fonts/arabic/NotoNaskhArabic-Regular.ttf"
     const val HAFS_ARABIC = "assets/fonts/arabic/HafsArabic-Regular.ttf"
-    const val JAMEEL_NOORI = "assets/fonts/urdu/JameelNooriNastaleeq.ttf"
     const val KFGQPC = "assets/fonts/arabic/KFGQPC-Regular.ttf"
     const val LPMQ = "assets/fonts/arabic/LPMQ-Regular.ttf"
     const val NOTO_NASTALIQ_URDU = "assets/fonts/urdu/NotoNastaliqUrdu-Regular.ttf"
@@ -109,9 +110,11 @@ object FontRegistry {
                 SiratApplication.instance.assets,
                 assetPath
             )
-            cache.putIfAbsent(assetPath, loaded) ?: loaded
+            val resolved = cache.putIfAbsent(assetPath, loaded) ?: loaded
+            AppLogger.info(TAG, "QuranScriptDiag font-load success path=$assetPath typeface=${resolved.hashCode()} style=${resolved.style}")
+            resolved
         } catch (t: Throwable) {
-            AppLogger.warn(TAG, "Unable to load $assetPath: ${t.message}")
+            AppLogger.warn(TAG, "QuranScriptDiag font-load FAILED path=$assetPath error=${t.javaClass.simpleName}:${t.message}")
             null
         }
     }
@@ -269,7 +272,6 @@ object TypographyHelper {
      */
     fun preloadLargeFontsAsync() {
         FontRegistry.preloadAsync(
-            FontRegistry.JAMEEL_NOORI,
             FontRegistry.NOTO_SANS_SC,
             FontRegistry.HAFS_ARABIC,
             FontRegistry.QPC_HAFS,
@@ -354,37 +356,20 @@ object TypographyHelper {
      * Returns the font family for the ACTIVE QURAN SCRIPT loaded from the JSON
      * data. Multi-font chains become a real fallback family on API 29+.
      */
-    fun getQuranFontByScript(script: String): FontFamily = when (script) {
-        "indopak",
-        "indopak_nastaleeq",
-        "hafs-nastaliq" ->
-            familyOf(FontRegistry.QURAN_RENDERING_INDOPAK, FontRegistry.JAMEEL_NOORI, FontRegistry.NOTO_NASTALIQ_URDU)
+    fun getQuranFontByScript(script: String): FontFamily =
+        getQuranFontByScript(com.siratcompanion.android.quran.QuranScript.fromStorage(script))
 
-        "kemenag" -> familyOf(FontRegistry.LPMQ)
-
-        "warsh" -> familyOf(FontRegistry.KFGQPC, FontRegistry.AMIRI_QURAN)
-
-        "qalun",
-        "duri",
-        "shubah",
-        "susi" -> familyOf(FontRegistry.AMIRI_QURAN)
-
-        "simple",
-        "simple-clean",
-        "simple-min",
-        "simple-plain" -> familyOf(FontRegistry.OUTFIT)
-
-        "uthmani",
-        "uthmani-min",
-        "qpc-hafs" -> familyOf(FontRegistry.QURAN_RENDERING_UTHMANI, FontRegistry.QPC_HAFS, FontRegistry.AMIRI_QURAN)
-
-        else -> familyOf(FontRegistry.HAFS_ARABIC, FontRegistry.AMIRI_QURAN)
+    fun getQuranFontByScript(script: com.siratcompanion.android.quran.QuranScript): FontFamily = when (script) {
+        com.siratcompanion.android.quran.QuranScript.UTHMANI ->
+            familyOf(FontRegistry.QURAN_RENDERING_UTHMANI)
+        com.siratcompanion.android.quran.QuranScript.INDOPAK_NASTALEEQ ->
+            familyOf(FontRegistry.QURAN_RENDERING_INDOPAK)
     }
 
     /** Fallback if the active script is not explicitly known. */
     fun getQuranFont(lang: String): FontFamily = when (lang) {
         "id" -> familyOf(FontRegistry.LPMQ)
-        "ur" -> familyOf(FontRegistry.JAMEEL_NOORI, FontRegistry.NOTO_NASTALIQ_URDU)
+        "ur" -> familyOf(FontRegistry.NOTO_NASTALIQ_URDU)
         else -> familyOf(FontRegistry.HAFS_ARABIC, FontRegistry.AMIRI_QURAN)
     }
 
@@ -406,10 +391,9 @@ object TypographyHelper {
 
     /** Font selected in Customize for Arabic/Quran content. */
     fun getPreferredArabicFont(script: String = AppState.quranScript): FontFamily = when (AppState.arabicFont) {
-        "uthmanic" -> familyOf(FontRegistry.QURAN_RENDERING_UTHMANI, FontRegistry.AMIRI_QURAN, FontRegistry.HAFS_ARABIC)
-        "indopak" -> familyOf(FontRegistry.QURAN_RENDERING_INDOPAK, FontRegistry.JAMEEL_NOORI, FontRegistry.NOTO_NASTALIQ_URDU)
-        "naskh" -> familyOf(FontRegistry.AMIRI, FontRegistry.HAFS_ARABIC)
-        else -> getQuranFontByScript(script)
+        "ScheherazadeNew", "scheherazade" -> familyOf(FontRegistry.SCHEHERAZADE_NEW)
+        "NotoNaskh", "naskh" -> familyOf(FontRegistry.NOTO_NASKH_ARABIC)
+        else -> familyOf(FontRegistry.AMIRI)
     }
 
     // ============================================================
@@ -473,8 +457,11 @@ object TypographyHelper {
         // for why a custom multi-face fallback is not composed here.
         for (assetPath in assetPaths) {
             val typeface = FontRegistry.typeface(assetPath) ?: continue
+            AppLogger.info(TAG, "QuranScriptDiag font-family selected path=$assetPath typeface=${typeface.hashCode()}")
             return FontFamily(typeface)
         }
+        AppLogger.warn(TAG, "QuranScriptDiag font-family FALLBACK paths=${assetPaths.joinToString("|")}")
         return FontFamily.SansSerif
     }
 }
+

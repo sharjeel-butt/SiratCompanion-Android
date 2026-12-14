@@ -6,6 +6,7 @@ import com.siratcompanion.android.core.AppLogger
 import com.siratcompanion.android.core.AppState
 import com.siratcompanion.android.data.prefs.PreferencesHelper
 import com.siratcompanion.android.location.OfflineCityLookup
+import com.siratcompanion.android.location.LocationRefreshScheduler
 import com.siratcompanion.android.prayer.reminder.ReminderScheduler
 import com.siratcompanion.android.tasbih.SoundHelper
 import com.siratcompanion.android.hijricalendar.CustomEventNotifier

@@ -26,6 +26,7 @@ import androidx.compose.material3.Button
 import androidx.compose.material3.TextButton
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.HorizontalDivider
+import androidx.compose.material3.Icon
 import androidx.compose.material3.ModalBottomSheet
 import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.OutlinedTextField
@@ -44,10 +45,21 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
+import androidx.annotation.DrawableRes
 import androidx.compose.ui.platform.LocalClipboardManager
 import androidx.compose.ui.platform.LocalContext
 import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.result.contract.ActivityResultContracts
+import android.provider.Settings
+import android.content.Intent
+import android.net.Uri
+import android.os.Build
+import android.content.pm.PackageManager
+import androidx.compose.runtime.DisposableEffect
+import androidx.core.content.ContextCompat
+import androidx.lifecycle.Lifecycle
+import androidx.lifecycle.compose.LocalLifecycleOwner
+import androidx.lifecycle.LifecycleEventObserver
 import androidx.compose.ui.platform.LocalLayoutDirection
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.Modifier
@@ -58,6 +70,7 @@ import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.LayoutDirection
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import com.siratcompanion.android.R
 import com.siratcompanion.android.backup.UserBackupService
 import com.siratcompanion.android.core.AppLogger
 import com.siratcompanion.android.core.AppState
@@ -421,25 +434,25 @@ fun SettingsScreen(modifier: Modifier = Modifier, onNavigate: (String) -> Unit =
                     vertical = 10.dp
                 )
         ) {
-            HarmonySettingsCategory("⌖", strings.t("category_location"), "Location", expandedCategory, ::toggleCategory) {
+            HarmonySettingsCategory(R.drawable.ic_pin, strings.t("category_location"), "Location", expandedCategory, ::toggleCategory) {
                 locationSection()
             }
-            HarmonySettingsCategory("◷", strings.t("category_prayer_times"), "Prayer Times", expandedCategory, ::toggleCategory) {
+            HarmonySettingsCategory(R.drawable.ic_clock, strings.t("category_prayer_times"), "Prayer Times", expandedCategory, ::toggleCategory) {
                 calculationSection()
             }
-            HarmonySettingsCategory("♢", strings.t("category_notifications"), "Notifications", expandedCategory, ::toggleCategory) {
+            HarmonySettingsCategory(R.drawable.ic_bell, strings.t("category_notifications"), "Notifications", expandedCategory, ::toggleCategory) {
                 notificationsSection()
             }
-            HarmonySettingsCategory("☾", strings.t("category_hijri_calendar"), "Hijri Calendar", expandedCategory, ::toggleCategory) {
+            HarmonySettingsCategory(R.drawable.ic_hijri_type, strings.t("category_hijri_calendar"), "Hijri Calendar", expandedCategory, ::toggleCategory) {
                 calendarSection()
             }
-            HarmonySettingsCategory("▣", strings.t("category_backup_restore"), "Backup & Restore", expandedCategory, ::toggleCategory) {
+            HarmonySettingsCategory(R.drawable.ic_save, strings.t("category_backup_restore"), "Backup & Restore", expandedCategory, ::toggleCategory) {
                 BackupRestoreCard()
             }
-            HarmonySettingsCategory("≡", "Diagnostic Logs", "Logs", expandedCategory, ::toggleCategory) {
+            HarmonySettingsCategory(R.drawable.ic_log, "Diagnostic Logs", "Logs", expandedCategory, ::toggleCategory) {
                 SettingsLogsContent()
             }
-            HarmonySettingsCategory("ⓘ", strings.t("category_about"), "About", expandedCategory, ::toggleCategory) {
+            HarmonySettingsCategory(R.drawable.ic_info, strings.t("category_about"), "About", expandedCategory, ::toggleCategory) {
                 SettingsAboutContent(onNavigate)
             }
             Spacer(Modifier.height(40.dp))
@@ -466,6 +479,43 @@ private fun SettingsLocationContent(modeLabel: String, onChanged: () -> Unit) {
     var lastUpdatedAt by remember { mutableStateOf("Not available") }
     var status by remember { mutableStateOf<String?>(null) }
     var refreshing by remember { mutableStateOf(false) }
+    var showBackgroundLocationDialog by remember { mutableStateOf(false) }
+    var backgroundLocationGranted by remember { mutableStateOf(false) }
+    val lifecycleOwner = LocalLifecycleOwner.current
+
+    fun hasBackgroundLocationPermission(): Boolean =
+        Build.VERSION.SDK_INT < Build.VERSION_CODES.Q || ContextCompat.checkSelfPermission(
+            context,
+            android.Manifest.permission.ACCESS_BACKGROUND_LOCATION
+        ) == PackageManager.PERMISSION_GRANTED
+
+    val foregroundPermissionLauncher = rememberLauncherForActivityResult(
+        ActivityResultContracts.RequestMultiplePermissions()
+    ) { grants ->
+        val granted = grants.values.any { it } || LocationProvider.checkLocationPermission(context)
+        if (granted) showBackgroundLocationDialog = true
+        else status = strings.t("location_permission_required")
+    }
+
+    val backgroundPermissionLauncher = rememberLauncherForActivityResult(
+        ActivityResultContracts.RequestPermission()
+    ) { granted ->
+        backgroundLocationGranted = granted || hasBackgroundLocationPermission()
+        status = strings.t(
+            if (backgroundLocationGranted) "background_location_enabled"
+            else "background_location_not_enabled"
+        )
+    }
+
+    DisposableEffect(lifecycleOwner) {
+        val observer = LifecycleEventObserver { _, event ->
+            if (event == Lifecycle.Event.ON_RESUME) {
+                backgroundLocationGranted = hasBackgroundLocationPermission()
+            }
+        }
+        lifecycleOwner.lifecycle.addObserver(observer)
+        onDispose { lifecycleOwner.lifecycle.removeObserver(observer) }
+    }
 
     fun formatUpdatedAt(timestamp: Long): String = if (timestamp > 0L) {
         DateFormat.getDateTimeInstance(DateFormat.MEDIUM, DateFormat.SHORT).format(Date(timestamp))
@@ -594,6 +644,36 @@ private fun SettingsLocationContent(modeLabel: String, onChanged: () -> Unit) {
                 }, modifier = Modifier.fillMaxWidth()) { Text(strings.t("save")) }
             }
         }
+        if (mode == LocationMode.GPS && Build.VERSION.SDK_INT >= Build.VERSION_CODES.Q) {
+            Row(
+                Modifier.fillMaxWidth().padding(top = 14.dp).clip(RoundedCornerShape(12.dp))
+                    .background(colors.tintSubtle).border(1.dp, colors.borderSoft, RoundedCornerShape(12.dp))
+                    .padding(14.dp),
+                verticalAlignment = Alignment.CenterVertically
+            ) {
+                Column(Modifier.weight(1f)) {
+                    Text(strings.t("background_location_title"), color = colors.textWhite, fontSize = 14.sp, fontWeight = FontWeight.Bold)
+                    Text(
+                        strings.t(if (backgroundLocationGranted) "background_location_enabled_desc" else "background_location_desc"),
+                        color = colors.textMuted,
+                        fontSize = 11.sp,
+                        modifier = Modifier.padding(top = 3.dp)
+                    )
+                }
+                if (!backgroundLocationGranted) {
+                    TextButton(onClick = {
+                        if (LocationProvider.checkLocationPermission(context)) {
+                            showBackgroundLocationDialog = true
+                        } else {
+                            foregroundPermissionLauncher.launch(LocationProvider.REQUIRED_PERMISSIONS.toTypedArray())
+                        }
+                    }) {
+                        Text(strings.t("enable"), color = colors.accentGold)
+                    }
+                }
+            }
+        }
+
         Column(
             Modifier.fillMaxWidth().padding(top = 14.dp).clip(RoundedCornerShape(12.dp))
                 .background(colors.tintSubtle).padding(16.dp)
@@ -605,6 +685,36 @@ private fun SettingsLocationContent(modeLabel: String, onChanged: () -> Unit) {
             LocationInfoField("Last updated at", lastUpdatedAt)
             status?.let { Text(it, color = colors.textMuted, fontSize = 11.sp, modifier = Modifier.padding(top = 8.dp)) }
         }
+    }
+
+    if (showBackgroundLocationDialog) {
+        AlertDialog(
+            onDismissRequest = { showBackgroundLocationDialog = false },
+            title = { Text(strings.t("background_location_dialog_title")) },
+            text = { Text(strings.t("background_location_dialog_message")) },
+            dismissButton = {
+                TextButton(onClick = { showBackgroundLocationDialog = false }) {
+                    Text(strings.t("not_now"))
+                }
+            },
+            confirmButton = {
+                TextButton(onClick = {
+                    showBackgroundLocationDialog = false
+                    if (!LocationProvider.checkLocationPermission(context)) {
+                        status = strings.t("location_permission_required")
+                    } else if (Build.VERSION.SDK_INT == Build.VERSION_CODES.Q) {
+                        backgroundPermissionLauncher.launch(android.Manifest.permission.ACCESS_BACKGROUND_LOCATION)
+                    } else {
+                        context.startActivity(
+                            Intent(
+                                Settings.ACTION_APPLICATION_DETAILS_SETTINGS,
+                                Uri.fromParts("package", context.packageName, null)
+                            ).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
+                        )
+                    }
+                }) { Text(strings.t("continue_action")) }
+            }
+        )
     }
 }
 
@@ -859,7 +969,7 @@ private fun AboutActionLine(label: String, onClick: () -> Unit) {
 
 @Composable
 private fun HarmonySettingsCategory(
-    icon: String,
+    @DrawableRes iconRes: Int,
     title: String,
     key: String,
     expandedCategory: String?,
@@ -874,7 +984,12 @@ private fun HarmonySettingsCategory(
             .padding(horizontal = 16.dp, vertical = 12.dp), verticalAlignment = Alignment.CenterVertically) {
             Box(Modifier.size(40.dp).clip(RoundedCornerShape(12.dp)).background(colors.tintSoft)
                 .border(1.dp, colors.borderSoft, RoundedCornerShape(12.dp)), contentAlignment = Alignment.Center) {
-                Text(icon, color = colors.accentGold, fontSize = 19.sp)
+                Icon(
+                    painter = painterResource(iconRes),
+                    contentDescription = null,
+                    tint = colors.accentGold,
+                    modifier = Modifier.size(20.dp)
+                )
             }
             Text(title, color = colors.textWhite, fontSize = 17.sp, fontWeight = FontWeight.Bold,
                 modifier = Modifier.weight(1f).padding(horizontal = 14.dp), maxLines = 2,

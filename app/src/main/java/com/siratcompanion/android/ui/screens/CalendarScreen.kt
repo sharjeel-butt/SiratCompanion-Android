@@ -57,8 +57,14 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import androidx.compose.ui.platform.testTag
 import com.siratcompanion.android.R
 import com.siratcompanion.android.core.AppState
+import com.siratcompanion.android.core.AppLogger
+import com.siratcompanion.android.core.HijriCalendarPdfEvent
+import com.siratcompanion.android.core.HijriCalendarPdfModel
+import com.siratcompanion.android.core.HijriCalendarPdfDay
+import com.siratcompanion.android.core.PdfExportHelper
 import com.siratcompanion.android.hijricalendar.CalendarDay
 import com.siratcompanion.android.hijricalendar.CustomEvent
 import com.siratcompanion.android.hijricalendar.CustomEventNotifier
@@ -94,6 +100,22 @@ fun CalendarScreen(
     val language = strings.languageTag
     val context = LocalContext.current
     val scope = rememberCoroutineScope()
+    var pendingPdf by remember { mutableStateOf<HijriCalendarPdfModel?>(null) }
+    var isExportingPdf by remember { mutableStateOf(false) }
+    val pdfLauncher = rememberLauncherForActivityResult(
+        contract = ActivityResultContracts.CreateDocument("application/pdf")
+    ) { uri ->
+        val model = pendingPdf
+        if (uri != null && model != null) {
+            runCatching {
+                PdfExportHelper.writeHijriCalendar(context.contentResolver, uri, model)
+            }.onFailure {
+                AppLogger.warn("CalendarScreen", "Hijri calendar PDF write failed: ${it.message}")
+            }
+        }
+        pendingPdf = null
+        isExportingPdf = false
+    }
     val offset = AppState.hijriOffset
     var pendingCalendarEvent by remember { mutableStateOf<CustomEvent?>(null) }
     val calendarPermissionLauncher = rememberLauncherForActivityResult(
@@ -197,18 +219,66 @@ fun CalendarScreen(
                 val span = remember(days) { HijriCalendarHelper.formatGregorianSpan(days, language) }
                 Text(span, color = colors.textMuted, fontSize = 11.sp, modifier = Modifier.padding(top = 4.dp))
             }
-            IconButton(
-                modifier = Modifier.size(40.dp).clip(CircleShape).background(colors.tintSoft).border(1.dp, colors.borderSoft, CircleShape),
-                onClick = {
-                val next = HijriCalendarHelper.shiftMonth(year, month, 1)
-                year = next.year; month = next.month; selected = null
-            }) {
-                Icon(
-                    painter = painterResource(R.drawable.ic_chevron_right),
-                    contentDescription = strings.t("next_prayer"),
-                    tint = colors.accentGold,
-                    modifier = Modifier.size(16.dp).rotate(if (strings.isRtl) 180f else 0f)
-                )
+            Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
+                IconButton(
+                    modifier = Modifier.size(40.dp).clip(CircleShape).background(colors.tintSoft).border(1.dp, colors.borderSoft, CircleShape),
+                    onClick = {
+                        val next = HijriCalendarHelper.shiftMonth(year, month, 1)
+                        year = next.year; month = next.month; selected = null
+                    }
+                ) {
+                    Icon(
+                        painter = painterResource(R.drawable.ic_chevron_right),
+                        contentDescription = strings.t("next_prayer"),
+                        tint = colors.accentGold,
+                        modifier = Modifier.size(16.dp).rotate(if (strings.isRtl) 180f else 0f)
+                    )
+                }
+                IconButton(
+                    enabled = !isExportingPdf && days.isNotEmpty(),
+                    modifier = Modifier.size(40.dp).clip(CircleShape).background(colors.cardDark)
+                        .border(1.dp, colors.borderSoft, CircleShape)
+                        .testTag("hijri_calendar_export_pdf"),
+                    onClick = {
+                        val monthTitle = monthNames.getOrElse(month - 1) { month.toString() }
+                        val span = HijriCalendarHelper.formatGregorianSpan(days, language)
+                        val importantEvents = days.flatMap { day ->
+                            day.events.map { key ->
+                                HijriCalendarPdfEvent(
+                                    day = day.hijri.day,
+                                    title = strings.t("event_$key")
+                                )
+                            }
+                        }.distinctBy { it.day to it.title }
+                        pendingPdf = HijriCalendarPdfModel(
+                            title = "$monthTitle $year ${strings.t("hijri_year_suffix")}",
+                            subtitle = "$span · ${HijriEngineResolver.current().type.value}",
+                            generatedBy = strings.t("generated_by"),
+                            weekdayHeaders = dayShort,
+                            days = days.map { day ->
+                                HijriCalendarPdfDay(
+                                    hijriDay = day.hijri.day,
+                                    gregorianDay = day.gregorianDate.dayOfMonth,
+                                    weekdayIndex = day.gregorianDate.dayOfWeek.value % 7,
+                                    eventKeys = day.events
+                                )
+                            },
+                            events = importantEvents,
+                            importantEventsTitle = strings.t("important_dates"),
+                            noEventsText = strings.t("no_events_this_month"),
+                            isRtl = strings.isRtl
+                        )
+                        isExportingPdf = true
+                        pdfLauncher.launch("Hijri_Calendar_${year}_${month}.pdf")
+                    }
+                ) {
+                    Text(
+                        if (isExportingPdf) "…" else "PDF",
+                        color = colors.accentGold,
+                        fontSize = 9.sp,
+                        fontWeight = FontWeight.Bold
+                    )
+                }
             }
         }
 
@@ -689,5 +759,3 @@ private fun HarmonyToggleCard(
         Switch(checked = checked, onCheckedChange = onCheckedChange)
     }
 }
-
-

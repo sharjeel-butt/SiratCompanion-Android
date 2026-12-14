@@ -118,6 +118,7 @@ import com.siratcompanion.android.ui.screens.prayer.PrayerDay
 import com.siratcompanion.android.ui.screens.prayer.buildPrayerDay
 import com.siratcompanion.android.ui.screens.prayer.rememberPrayerDay
 import com.siratcompanion.android.ui.theme.LocalThemeColors
+import com.siratcompanion.android.ui.theme.TypographyHelper
 import com.siratcompanion.android.ui.theme.Theme
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.delay
@@ -176,7 +177,6 @@ fun HomeScreen(
       modifier
           .fillMaxSize()
           .background(colors.primaryGreen)
-          .verticalScroll(rememberScrollState())
           .testTag("home_adaptive_root")
   ) {
 
@@ -204,6 +204,13 @@ fun HomeScreen(
 
       Column(
           modifier = Modifier
+              .weight(1f)
+              .fillMaxWidth()
+              .verticalScroll(rememberScrollState())
+              .testTag("home_scrollable_content")
+      ) {
+          Column(
+          modifier = Modifier
               .fillMaxWidth()
               .wrapContentWidth(Alignment.CenterHorizontally)
               .widthIn(max = contentMaxWidth)
@@ -216,7 +223,8 @@ fun HomeScreen(
           HomeWorshipSection(onNavigate)
           HomeInsightsSection(onNavigate, isFriday)
       }
-      Spacer(Modifier.height(24.dp))
+          Spacer(Modifier.height(24.dp))
+      }
   }
 }
 
@@ -1211,6 +1219,7 @@ private fun HomeCountdownDuaCard(dua: CompleteDua) {
               color = colors.textWhite,
               fontSize = 24.sp,
               lineHeight = 38.sp,
+              fontFamily = TypographyHelper.getPreferredArabicFont(),
               textAlign = TextAlign.Center,
               modifier = Modifier.fillMaxWidth().padding(top = 14.dp)
           )
@@ -1897,7 +1906,7 @@ private fun RecommendedRecitationsCard(onNavigate: (String) -> Unit, isFriday: B
                       horizontalAlignment = Alignment.End
                   ) {
                       if (task.surahNameArabic.isNotBlank()) {
-                          Text(text = task.surahNameArabic, color = colors.accentGold, fontSize = 20.sp)
+                          Text(text = task.surahNameArabic, color = colors.accentGold, fontSize = 20.sp, fontFamily = TypographyHelper.getPreferredArabicFont())
                       }
                       Icon(
                           painter = painterResource(R.drawable.ic_chevron_right),
@@ -2065,6 +2074,7 @@ private fun EidCard(info: EidInfo, onNavigate: (String) -> Unit) {
           color = colors.accentGold,
           fontSize = 20.sp,
           lineHeight = 34.sp,
+          fontFamily = TypographyHelper.getPreferredArabicFont(),
           textAlign = TextAlign.Center,
           modifier = Modifier.fillMaxWidth().padding(bottom = 10.dp)
       )

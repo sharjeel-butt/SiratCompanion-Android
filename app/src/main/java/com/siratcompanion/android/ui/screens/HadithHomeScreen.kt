@@ -492,7 +492,7 @@ internal fun HadithSummaryCard(
                 style = LocalTextStyle.current.copy(textDirection = TextDirection.Rtl),
                 color = colors.textWhite,
                 fontSize = 22.sp,
-                fontFamily = TypographyHelper.getFont("ar"),
+                fontFamily = TypographyHelper.getPreferredArabicFont(),
                 maxLines = 3,
                 overflow = TextOverflow.Ellipsis,
                 modifier = Modifier.fillMaxWidth()

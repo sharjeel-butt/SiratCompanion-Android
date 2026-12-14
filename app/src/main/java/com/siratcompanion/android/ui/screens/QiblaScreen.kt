@@ -89,16 +89,16 @@ fun QiblaScreen(modifier: Modifier = Modifier) {
                 Modifier
                     .padding(top = 20.dp)
                     .clip(RoundedCornerShape(22.dp))
-                    .background(androidx.compose.ui.graphics.Color.White)
-                    .border(1.dp, androidx.compose.ui.graphics.Color(0xFFE2E2E2), RoundedCornerShape(22.dp))
+                    .background(colors.tintSoft)
+                    .border(1.dp, colors.borderSoft, RoundedCornerShape(22.dp))
                     .padding(horizontal = 16.dp, vertical = 10.dp),
                 verticalAlignment = Alignment.CenterVertically
             ) {
-                LocationPinIcon()
+                LocationPinIcon(colors.accentGold)
                 Spacer(Modifier.size(9.dp))
                 Text(
                     city.uppercase(),
-                    color = androidx.compose.ui.graphics.Color(0xFF17171A),
+                    color = colors.textWhite,
                     fontSize = 14.sp,
                     fontWeight = FontWeight.Medium,
                     maxLines = 1
@@ -125,19 +125,18 @@ fun QiblaScreen(modifier: Modifier = Modifier) {
 }
 
 @Composable
-private fun LocationPinIcon() {
+private fun LocationPinIcon(color: androidx.compose.ui.graphics.Color) {
     Canvas(Modifier.size(16.dp)) {
-        val black = androidx.compose.ui.graphics.Color.Black
         val center = Offset(size.width / 2f, size.height * .38f)
-        drawCircle(black, size.width * .27f, center)
+        drawCircle(color, size.width * .27f, center)
         val tail = Path().apply {
             moveTo(size.width * .27f, size.height * .38f)
             quadraticBezierTo(size.width * .30f, size.height * .72f, size.width * .50f, size.height * .92f)
             quadraticBezierTo(size.width * .70f, size.height * .72f, size.width * .73f, size.height * .38f)
             close()
         }
-        drawPath(tail, black)
-        drawCircle(androidx.compose.ui.graphics.Color.White, size.width * .09f, center)
+        drawPath(tail, color)
+        drawCircle(androidx.compose.ui.graphics.Color.Transparent, size.width * .09f, center)
     }
 }
 
@@ -243,5 +242,3 @@ private fun CalibrationOverlay(onDismiss: () -> Unit) {
         }
     }
 }
-
-

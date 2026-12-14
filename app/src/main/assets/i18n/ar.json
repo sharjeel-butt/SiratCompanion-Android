@@ -1226,5 +1226,77 @@
   {
     "name": "category_worship",
     "value": "العبادة"
+  },
+  {
+    "name": "background_location_title",
+    "value": "الموقع في الخلفية"
+  },
+  {
+    "name": "background_location_desc",
+    "value": "اسمح بالموقع في الخلفية لتظل مواقيت الصلاة والتذكيرات جاهزة عند تغيّر موقعك."
+  },
+  {
+    "name": "background_location_enabled_desc",
+    "value": "تم تفعيل الموقع في الخلفية. يمكن تحديث مواقيت الصلاة دوريًا."
+  },
+  {
+    "name": "background_location_dialog_title",
+    "value": "إبقاء مواقيت الصلاة جاهزة"
+  },
+  {
+    "name": "background_location_dialog_message",
+    "value": "يستخدم رفيق الصراط موقعك في الخلفية كل 15 دقيقة تقريبًا لإبقاء مواقيت الصلاة والتذكيرات جاهزة أثناء تنقلك. في الشاشة التالية اختر «السماح طوال الوقت». يمكنك المتابعة من دون تفعيل ذلك."
+  },
+  {
+    "name": "background_location_enabled",
+    "value": "تم تفعيل الموقع في الخلفية"
+  },
+  {
+    "name": "background_location_not_enabled",
+    "value": "لم يتم تفعيل الموقع في الخلفية"
+  },
+  {
+    "name": "not_now",
+    "value": "ليس الآن"
+  },
+  {
+    "name": "continue_action",
+    "value": "متابعة"
+  },
+  {
+    "name": "enable",
+    "value": "تفعيل"
+  },
+  {
+    "name": "current_prayer",
+    "value": "الصلاة الحالية"
+  },
+  {
+    "name": "next_prayer",
+    "value": "الصلاة التالية"
+  },
+  {
+    "name": "remaining",
+    "value": "الوقت المتبقي"
+  },
+  {
+    "name": "preferred_until",
+    "value": "الوقت المفضّل حتى"
+  },
+  {
+    "name": "valid_until",
+    "value": "صالح حتى"
+  },
+  {
+    "name": "tomorrow",
+    "value": "غدًا"
+  },
+  {
+    "name": "fasting_ends_at",
+    "value": "ينتهي الصيام عند"
+  },
+  {
+    "name": "details_view",
+    "value": "التفاصيل"
   }
 ]

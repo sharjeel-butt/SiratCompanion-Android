@@ -64,7 +64,7 @@ object QuranService {
 
     private var cachedSurahs: List<CompleteSurah> = emptyList()
     private var cachedLang: String = ""
-    private val surahCache = HashMap<String, CompleteSurah>()
+    private val surahCache: MutableMap<SurahCacheKey, CompleteSurah> = HashMap()
 
     /** Set once the bundled `quran.db` has been materialised by [BundleBootstrap]. */
     private var extracted: Boolean = false
@@ -146,15 +146,17 @@ object QuranService {
 
     private fun databaseOrNull(): SQLiteDatabase? = synchronized(lock) { db }
 
+    fun invalidateReaderCache() = synchronized(lock) {
+        surahCache.clear()
+        cachedSurahs = emptyList()
+        cachedLang = ""
+    }
+
     private fun normalizeRenderingScript(script: String): String =
         if (script == "indopak" || script == "indopak_nastaleeq") "indopak_nastaleeq" else "uthmani"
 
-    private fun selectedRenderingScript(): String = normalizeRenderingScript(
-        com.siratcompanion.android.data.prefs.PreferencesHelper.getString(
-            com.siratcompanion.android.core.StorageKeys.ACTIVE_QURAN_SCRIPT,
-            "indopak"
-        )
-    )
+    private fun selectedRenderingScript(): String =
+        normalizeRenderingScript(com.siratcompanion.android.core.AppState.quranScript)
 
     private fun openRenderingDatabaseBlocking(context: Context): Boolean {
         synchronized(lock) {
@@ -176,9 +178,14 @@ object QuranService {
 
     /** HarmonyOS parity: replace base Arabic with the selected script text. */
     private fun applyRenderingScript(context: Context, surahId: Int, verseMap: MutableMap<Int, Verse>, scriptId: String) {
-        if (!openRenderingDatabaseBlocking(context)) return
+        if (!openRenderingDatabaseBlocking(context)) {
+            AppLogger.warn(TAG, "QuranScriptDiag rendering-db unavailable surah=$surahId script=$scriptId")
+            return
+        }
         val database = synchronized(lock) { renderingDb } ?: return
         try {
+            var renderedCount = 0
+            var firstRendered = ""
             database.rawQuery(
                 "SELECT ayah_number, text FROM verse_scripts WHERE surah_number = ? AND script_id = ? ORDER BY ayah_number",
                 arrayOf(surahId.toString(), scriptId)
@@ -189,12 +196,15 @@ object QuranService {
                     val rendered = if (c.isNull(1)) "" else c.getString(1)
 
                     if (verse != null && rendered.isNotEmpty()) {
+                        if (firstRendered.isEmpty()) firstRendered = rendered.take(120)
+                        renderedCount++
                         verseMap[ayahNumber] = verse.copy(arabic = rendered)
                     }
                 }
             }
+            AppLogger.info(TAG, "QuranScriptDiag rendering-result surah=$surahId script=$scriptId count=$renderedCount firstVerse=$firstRendered")
         } catch (t: Throwable) {
-            AppLogger.warn(TAG, "Rendering lookup failed for $surahId/$scriptId: ${t.message}")
+            AppLogger.warn(TAG, "QuranScriptDiag rendering-lookup FAILED surah=$surahId script=$scriptId error=${t.javaClass.simpleName}:${t.message}")
         }
     }
 
@@ -267,11 +277,17 @@ object QuranService {
         }
 
     private fun loadSurahBlocking(context: Context, surahId: Int, lang: String): CompleteSurah? {
-          val scriptId = selectedRenderingScript()
-          val cacheKey = "$surahId:$scriptId"
+          val rawScript = com.siratcompanion.android.core.AppState.quranScript
+          val script = QuranScript.fromStorage(rawScript)
+          val scriptId = script.storageValue
+          val cacheKey = SurahCacheKey(surahId, script)
+          AppLogger.info(TAG, "QuranScriptDiag load-surah surah=$surahId rawScript=$rawScript normalizedScript=$scriptId cacheKey=$cacheKey")
           synchronized(lock) {
               val cached = surahCache[cacheKey]
-              if (cached != null && cached.verses.isNotEmpty()) return cached
+              if (cached != null && cached.verses.isNotEmpty()) {
+                  AppLogger.info(TAG, "QuranScriptDiag cache-hit key=$cacheKey firstVerse=${cached.verses.firstOrNull()?.arabic?.take(80)}")
+                  return cached
+              }
           }
         if (!openDatabaseBlocking(context)) return null
         val database = databaseOrNull() ?: return null

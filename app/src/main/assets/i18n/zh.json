@@ -1226,5 +1226,77 @@
   {
     "name": "category_worship",
     "value": "功修"
+  },
+  {
+    "name": "background_location_title",
+    "value": "后台位置"
+  },
+  {
+    "name": "background_location_desc",
+    "value": "允许后台位置，以便在位置变化时及时准备礼拜时间和提醒。"
+  },
+  {
+    "name": "background_location_enabled_desc",
+    "value": "后台位置已启用。礼拜时间可定期更新。"
+  },
+  {
+    "name": "background_location_dialog_title",
+    "value": "保持礼拜时间就绪"
+  },
+  {
+    "name": "background_location_dialog_message",
+    "value": "Sirat Companion 大约每 15 分钟在后台使用一次您的位置，以便在移动时准备好礼拜时间和提醒。在下一个屏幕中选择“始终允许”。即使不启用，您也可以继续使用。"
+  },
+  {
+    "name": "background_location_enabled",
+    "value": "后台位置已启用"
+  },
+  {
+    "name": "background_location_not_enabled",
+    "value": "后台位置未启用"
+  },
+  {
+    "name": "not_now",
+    "value": "暂不"
+  },
+  {
+    "name": "continue_action",
+    "value": "继续"
+  },
+  {
+    "name": "enable",
+    "value": "启用"
+  },
+  {
+    "name": "current_prayer",
+    "value": "当前礼拜"
+  },
+  {
+    "name": "next_prayer",
+    "value": "下一次礼拜"
+  },
+  {
+    "name": "remaining",
+    "value": "剩余时间"
+  },
+  {
+    "name": "preferred_until",
+    "value": "宜礼至"
+  },
+  {
+    "name": "valid_until",
+    "value": "有效至"
+  },
+  {
+    "name": "tomorrow",
+    "value": "明天"
+  },
+  {
+    "name": "fasting_ends_at",
+    "value": "斋戒结束于"
+  },
+  {
+    "name": "details_view",
+    "value": "详情"
   }
 ]

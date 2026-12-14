@@ -52,6 +52,7 @@ import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.siratcompanion.android.R
+import com.siratcompanion.android.core.AppState
 import com.siratcompanion.android.core.AssetReader
 import com.siratcompanion.android.core.RawPaths
 import com.siratcompanion.android.data.prefs.PreferencesHelper
@@ -202,7 +203,14 @@ fun DuasScreen(
 
     val uiFont = remember(uiLanguage) { TypographyHelper.getFont(uiLanguage) }
     val uiFontBold = remember(uiLanguage) { TypographyHelper.getFont(uiLanguage, isBold = true) }
-    val arabicFont = remember { TypographyHelper.getFont("ar") }
+    val selectedArabicFont = AppState.arabicFont
+    val selectedQuranScript = AppState.quranScript
+    val arabicFont = remember(selectedArabicFont, selectedQuranScript, revision) {
+        TypographyHelper.getPreferredArabicFont(selectedQuranScript)
+    }
+    LaunchedEffect(selectedArabicFont, selectedQuranScript) {
+        TypographyHelper.preloadLargeFontsAsync()
+    }
     val isFriday = remember { isFridayToday() }
 
     Column(

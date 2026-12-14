@@ -12,6 +12,7 @@ import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
@@ -96,6 +97,7 @@ fun PageHeader(
         }
     }
 
+    CompositionLocalProvider(LocalLayoutDirection provides if (isRtl) LayoutDirection.Rtl else LayoutDirection.Ltr) {
     Column(
         modifier = modifier
             .fillMaxWidth()
@@ -177,6 +179,7 @@ fun PageHeader(
             )
         }
     }
+    }
 }
 
 // ============================================================
@@ -194,7 +197,7 @@ private fun HeaderIdentitySection(
 ) {
     Column(
         modifier = Modifier.fillMaxWidth(),
-        horizontalAlignment = Alignment.Start
+        horizontalAlignment = if (isRtl) Alignment.End else Alignment.Start
     ) {
         HijriDatePill(
             colors = colors,
@@ -361,6 +364,9 @@ private fun ValidityRow(
             text = label,
             color = colors.textMuted,
             fontSize = 11.sp,
+            textAlign = TextAlign.Start,
+            maxLines = 1,
+            overflow = TextOverflow.Ellipsis,
             modifier = Modifier.weight(1f)
         )
         CompositionLocalProvider(LocalLayoutDirection provides LayoutDirection.Ltr) {
@@ -402,7 +408,7 @@ private fun CurrentNextPrayerCard(
     ) {
         Column(
             modifier = Modifier.weight(1f).clip(cardShape).background(colors.cardDark)
-                .border(1.dp, colors.borderSoft, cardShape).padding(14.dp),
+                .border(1.dp, colors.borderSoft, cardShape).heightIn(min = 190.dp).padding(14.dp),
             verticalArrangement = Arrangement.spacedBy(4.dp)
         ) {
             Text(currentPrayerLabel, color = colors.textMuted, fontSize = 10.sp, fontWeight = FontWeight.Medium)
@@ -416,7 +422,7 @@ private fun CurrentNextPrayerCard(
         }
         Column(
             modifier = Modifier.weight(1f).clip(cardShape).background(colors.cardDark)
-                .border(1.dp, colors.borderSoft, cardShape).padding(14.dp),
+                .border(1.dp, colors.borderSoft, cardShape).heightIn(min = 190.dp).padding(14.dp),
             verticalArrangement = Arrangement.spacedBy(4.dp)
         ) {
             Text(nextPrayerLabel, color = colors.textMuted, fontSize = 10.sp, fontWeight = FontWeight.Medium)

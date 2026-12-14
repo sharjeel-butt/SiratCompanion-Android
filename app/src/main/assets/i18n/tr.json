@@ -1226,5 +1226,77 @@
   {
     "name": "category_worship",
     "value": "İbadet"
+  },
+  {
+    "name": "background_location_title",
+    "value": "Arka plan konumu"
+  },
+  {
+    "name": "background_location_desc",
+    "value": "Konumunuz değiştiğinde namaz vakitleri ve hatırlatıcılar hazır kalsın diye arka plan konumuna izin verin."
+  },
+  {
+    "name": "background_location_enabled_desc",
+    "value": "Arka plan konumu etkin. Namaz vakitleri düzenli olarak yenilenebilir."
+  },
+  {
+    "name": "background_location_dialog_title",
+    "value": "Namaz vakitlerini hazır tut"
+  },
+  {
+    "name": "background_location_dialog_message",
+    "value": "Sirat Companion, hareket ederken namaz vakitlerini ve hatırlatıcıları hazır tutmak için konumunuzu yaklaşık her 15 dakikada bir arka planda kullanır. Sonraki ekranda “Her zaman izin ver” seçeneğini seçin. Etkinleştirmeden de devam edebilirsiniz."
+  },
+  {
+    "name": "background_location_enabled",
+    "value": "Arka plan konumu etkin"
+  },
+  {
+    "name": "background_location_not_enabled",
+    "value": "Arka plan konumu etkinleştirilmedi"
+  },
+  {
+    "name": "not_now",
+    "value": "Şimdi değil"
+  },
+  {
+    "name": "continue_action",
+    "value": "Devam"
+  },
+  {
+    "name": "enable",
+    "value": "Etkinleştir"
+  },
+  {
+    "name": "current_prayer",
+    "value": "Mevcut namaz"
+  },
+  {
+    "name": "next_prayer",
+    "value": "Sonraki namaz"
+  },
+  {
+    "name": "remaining",
+    "value": "Kalan süre"
+  },
+  {
+    "name": "preferred_until",
+    "value": "Tercih edilen vakit"
+  },
+  {
+    "name": "valid_until",
+    "value": "Geçerli olduğu vakit"
+  },
+  {
+    "name": "tomorrow",
+    "value": "Yarın"
+  },
+  {
+    "name": "fasting_ends_at",
+    "value": "Oruç bitiş vakti"
+  },
+  {
+    "name": "details_view",
+    "value": "Ayrıntılar"
   }
 ]

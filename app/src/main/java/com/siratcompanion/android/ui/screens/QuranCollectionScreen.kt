@@ -34,6 +34,7 @@ import com.siratcompanion.android.i18n.LocalStrings
 import com.siratcompanion.android.quran.QuranContentCoordinator
 import com.siratcompanion.android.quran.QuranGraphService
 import com.siratcompanion.android.ui.theme.LocalThemeColors
+import com.siratcompanion.android.ui.theme.TypographyHelper
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
 
@@ -115,7 +116,7 @@ private fun QuranCollectionDuaCard(dua: CompleteDua, onOpenQuranReference: (Int,
     ) {
         Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
             Text(dua.translatedName.ifBlank { dua.id }, color = colors.accentGold, style = MaterialTheme.typography.titleMedium)
-            Text(dua.arabic, modifier = Modifier.fillMaxWidth(), color = colors.textWhite, textAlign = TextAlign.End, style = MaterialTheme.typography.headlineSmall)
+            Text(dua.arabic, modifier = Modifier.fillMaxWidth(), color = colors.textWhite, textAlign = TextAlign.End, style = MaterialTheme.typography.headlineSmall.copy(fontFamily = TypographyHelper.getPreferredArabicFont()))
             dua.transliteration?.takeIf(String::isNotBlank)?.let { Text(it, color = colors.textMuted, style = MaterialTheme.typography.bodyMedium) }
             dua.translatedText.takeIf(String::isNotBlank)?.let { Text(it, color = colors.textWhite, style = MaterialTheme.typography.bodyLarge) }
             ReferenceChips(

@@ -1226,5 +1226,77 @@
   {
     "name": "category_worship",
     "value": "عبادت"
+  },
+  {
+    "name": "background_location_title",
+    "value": "پس منظر کا مقام"
+  },
+  {
+    "name": "background_location_desc",
+    "value": "پس منظر میں مقام کی اجازت دیں تاکہ جگہ بدلنے پر نماز کے اوقات اور یاد دہانیاں تیار رہیں۔"
+  },
+  {
+    "name": "background_location_enabled_desc",
+    "value": "پس منظر کا مقام فعال ہے۔ نماز کے اوقات وقفے وقفے سے تازہ ہو سکتے ہیں۔"
+  },
+  {
+    "name": "background_location_dialog_title",
+    "value": "نماز کے اوقات تیار رکھیں"
+  },
+  {
+    "name": "background_location_dialog_message",
+    "value": "صراط کمپینین سفر کے دوران نماز کے اوقات اور یاد دہانیوں کو تیار رکھنے کے لیے تقریباً ہر 15 منٹ بعد پس منظر میں مقام استعمال کرتا ہے۔ اگلی اسکرین پر “ہر وقت اجازت دیں” منتخب کریں۔ آپ اسے فعال کیے بغیر بھی جاری رکھ سکتے ہیں۔"
+  },
+  {
+    "name": "background_location_enabled",
+    "value": "پس منظر کا مقام فعال ہوگیا"
+  },
+  {
+    "name": "background_location_not_enabled",
+    "value": "پس منظر کا مقام فعال نہیں ہوا"
+  },
+  {
+    "name": "not_now",
+    "value": "ابھی نہیں"
+  },
+  {
+    "name": "continue_action",
+    "value": "جاری رکھیں"
+  },
+  {
+    "name": "enable",
+    "value": "فعال کریں"
+  },
+  {
+    "name": "current_prayer",
+    "value": "موجودہ نماز"
+  },
+  {
+    "name": "next_prayer",
+    "value": "اگلی نماز"
+  },
+  {
+    "name": "remaining",
+    "value": "باقی وقت"
+  },
+  {
+    "name": "preferred_until",
+    "value": "افضل وقت تک"
+  },
+  {
+    "name": "valid_until",
+    "value": "درست وقت تک"
+  },
+  {
+    "name": "tomorrow",
+    "value": "کل"
+  },
+  {
+    "name": "fasting_ends_at",
+    "value": "روزہ ختم ہونے کا وقت"
+  },
+  {
+    "name": "details_view",
+    "value": "تفصیلات"
   }
 ]

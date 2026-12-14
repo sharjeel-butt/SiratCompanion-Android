@@ -1226,5 +1226,77 @@
   {
     "name": "category_worship",
     "value": "Ibadah"
+  },
+  {
+    "name": "background_location_title",
+    "value": "Lokasi latar belakang"
+  },
+  {
+    "name": "background_location_desc",
+    "value": "Izinkan lokasi latar belakang agar waktu salat dan pengingat tetap siap saat lokasi berubah."
+  },
+  {
+    "name": "background_location_enabled_desc",
+    "value": "Lokasi latar belakang aktif. Waktu salat dapat diperbarui secara berkala."
+  },
+  {
+    "name": "background_location_dialog_title",
+    "value": "Siapkan waktu salat"
+  },
+  {
+    "name": "background_location_dialog_message",
+    "value": "Sirat Companion menggunakan lokasi Anda di latar belakang sekitar setiap 15 menit agar waktu salat dan pengingat tetap siap saat Anda berpindah. Pada layar berikutnya, pilih “Izinkan sepanjang waktu”. Anda dapat melanjutkan tanpa mengaktifkannya."
+  },
+  {
+    "name": "background_location_enabled",
+    "value": "Lokasi latar belakang aktif"
+  },
+  {
+    "name": "background_location_not_enabled",
+    "value": "Lokasi latar belakang tidak diaktifkan"
+  },
+  {
+    "name": "not_now",
+    "value": "Nanti"
+  },
+  {
+    "name": "continue_action",
+    "value": "Lanjutkan"
+  },
+  {
+    "name": "enable",
+    "value": "Aktifkan"
+  },
+  {
+    "name": "current_prayer",
+    "value": "Salat saat ini"
+  },
+  {
+    "name": "next_prayer",
+    "value": "Salat berikutnya"
+  },
+  {
+    "name": "remaining",
+    "value": "Tersisa"
+  },
+  {
+    "name": "preferred_until",
+    "value": "Waktu utama hingga"
+  },
+  {
+    "name": "valid_until",
+    "value": "Berlaku hingga"
+  },
+  {
+    "name": "tomorrow",
+    "value": "Besok"
+  },
+  {
+    "name": "fasting_ends_at",
+    "value": "Puasa berakhir pukul"
+  },
+  {
+    "name": "details_view",
+    "value": "Detail"
   }
 ]

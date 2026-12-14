@@ -283,8 +283,22 @@ fun TasbihScreen(modifier: Modifier = Modifier, initialPrayer: String? = null) {
                     }
                 }
             }
-            Box(Modifier.width(if(tablet)170.dp else 112.dp).fillMaxHeight().padding(top=16.dp,bottom=12.dp),contentAlignment=Alignment.BottomCenter){
-                if(renderStyle=="classic") HarmonyBeadString(shownCount,dhikr.target,palette,false,pulse) else HarmonyBeadString(shownCount,dhikr.target,palette,true,pulse)
+            Box(
+                Modifier
+                    .width(if (tablet) 170.dp else 112.dp)
+                    .fillMaxHeight()
+                    // Keep the bottom bead stack above the app's floating bottom navigation bar.
+                    .padding(
+                        top = 16.dp,
+                        bottom = if (tablet) 96.dp else 88.dp
+                    ),
+                contentAlignment = Alignment.BottomCenter
+            ) {
+                if (renderStyle == "classic") {
+                    HarmonyBeadString(shownCount, dhikr.target, palette, false, pulse)
+                } else {
+                    HarmonyBeadString(shownCount, dhikr.target, palette, true, pulse)
+                }
             }
         }
     }
@@ -313,21 +327,22 @@ fun TasbihScreen(modifier: Modifier = Modifier, initialPrayer: String? = null) {
     onCancel:()->Unit,
     strings:com.siratcompanion.android.i18n.Strings
 ){
+    val colors=LocalThemeColors.current
     val green=Color(0xFF18C461)
     val orange=Color(0xFFFFA000)
-    val sheetBg=Color(0xFFF6F7F9)
-    val selectedBg=Color(0xFFE9EAEC)
-    val secondary=Color(0xFF7D8087)
+    val sheetBg=colors.cardDark
+    val selectedBg=colors.tintSoft
+    val secondary=colors.textMuted
     Column(Modifier.fillMaxWidth().background(sheetBg)){
         Text(
             strings.t("my_tasbihs"),
-            color=Color(0xFF15171B),
+            color=colors.textWhite,
             fontSize=24.sp,
             fontWeight=FontWeight.Bold,
             textAlign=TextAlign.Center,
             modifier=Modifier.fillMaxWidth().padding(top=10.dp,bottom=15.dp)
         )
-        HorizontalDivider(color=Color(0xFFD8D9DC))
+        HorizontalDivider(color=colors.borderSoft)
         LazyColumn(
             Modifier.fillMaxWidth().heightIn(max=440.dp).padding(horizontal=3.dp,vertical=11.dp),
             verticalArrangement=Arrangement.spacedBy(3.dp)
@@ -344,7 +359,7 @@ fun TasbihScreen(modifier: Modifier = Modifier, initialPrayer: String? = null) {
                     verticalAlignment=Alignment.CenterVertically
                 ){
                     Box(
-                        Modifier.size(24.dp).border(2.dp,if(selected)green else Color(0xFFCACCCE),CircleShape),
+                        Modifier.size(24.dp).border(2.dp,if(selected)green else colors.borderSoft,CircleShape),
                         contentAlignment=Alignment.Center
                     ){
                         if(selected) Box(Modifier.size(12.dp).clip(CircleShape).background(green))
@@ -353,7 +368,7 @@ fun TasbihScreen(modifier: Modifier = Modifier, initialPrayer: String? = null) {
                     Box(Modifier.size(20.dp).clip(CircleShape).background(green))
                     Spacer(Modifier.width(13.dp))
                     Column(Modifier.weight(1f)){
-                        Text(localizedName(t,strings),color=Color(0xFF17191D),fontSize=18.sp,fontWeight=FontWeight.Medium)
+                        Text(localizedName(t,strings),color=colors.textWhite,fontSize=18.sp,fontWeight=FontWeight.Medium)
                         Text(
                             "${t.dhikrs.size} $dhikrLabel · ${t.lifetimeCount} ${strings.t("total_on_tasbih")}",
                             color=secondary,
@@ -383,8 +398,8 @@ fun TasbihScreen(modifier: Modifier = Modifier, initialPrayer: String? = null) {
             onClick=onCancel,
             modifier=Modifier.fillMaxWidth().height(52.dp).padding(horizontal=20.dp),
             shape=RoundedCornerShape(14.dp),
-            colors=ButtonDefaults.buttonColors(containerColor=Color(0xFFE5E6E8))
-        ){Text(strings.t("cancel"),color=Color(0xFF17191D),fontSize=17.sp,fontWeight=FontWeight.Medium)}
+            colors=ButtonDefaults.buttonColors(containerColor=colors.tintSoft)
+        ){Text(strings.t("cancel"),color=colors.textWhite,fontSize=17.sp,fontWeight=FontWeight.Medium)}
         Spacer(Modifier.height(20.dp))
     }
 }
@@ -431,14 +446,15 @@ fun TasbihScreen(modifier: Modifier = Modifier, initialPrayer: String? = null) {
     onEdit:(Dhikr)->Unit, onDelete:(Dhikr)->Unit,
     strings:com.siratcompanion.android.i18n.Strings
 ){
+    val colors=LocalThemeColors.current
     val green=Color(0xFF18C461)
     val orange=Color(0xFFFFA000)
-    val bg=Color(0xFFF6F7F9)
-    val selectedBg=Color(0xFFE9EAEC)
-    val muted=Color(0xFF7D8087)
+    val bg=colors.cardDark
+    val selectedBg=colors.tintSoft
+    val muted=colors.textMuted
     Column(Modifier.fillMaxWidth().background(bg)){
         Text(
-            strings.t("select_dhikr"),color=Color(0xFF15171B),fontSize=24.sp,
+            strings.t("select_dhikr"),color=colors.textWhite,fontSize=24.sp,
             fontWeight=FontWeight.Bold,textAlign=TextAlign.Center,
             modifier=Modifier.fillMaxWidth().padding(top=10.dp,bottom=15.dp)
         )
@@ -463,7 +479,7 @@ fun TasbihScreen(modifier: Modifier = Modifier, initialPrayer: String? = null) {
                     Column(Modifier.weight(1f)){
                         Text(
                             d.transliterationKey?.let(strings::t)?:d.transliteration,
-                            color=Color(0xFF17191D),fontSize=18.sp,fontWeight=FontWeight.Medium,maxLines=1
+                            color=colors.textWhite,fontSize=18.sp,fontWeight=FontWeight.Medium,maxLines=1
                         )
                         Text("${d.count} / ${d.target}",color=muted,fontSize=13.sp)
                     }
@@ -485,8 +501,8 @@ fun TasbihScreen(modifier: Modifier = Modifier, initialPrayer: String? = null) {
         Spacer(Modifier.height(10.dp))
         Button(
             onClick={onSelect(active)},modifier=Modifier.fillMaxWidth().height(52.dp).padding(horizontal=20.dp),
-            shape=RoundedCornerShape(14.dp),colors=ButtonDefaults.buttonColors(containerColor=Color(0xFFE5E6E8))
-        ){Text(strings.t("cancel"),color=Color(0xFF17191D),fontSize=17.sp,fontWeight=FontWeight.Medium)}
+            shape=RoundedCornerShape(14.dp),colors=ButtonDefaults.buttonColors(containerColor=colors.tintSoft)
+        ){Text(strings.t("cancel"),color=colors.textWhite,fontSize=17.sp,fontWeight=FontWeight.Medium)}
         Spacer(Modifier.height(20.dp))
     }
 }
@@ -516,17 +532,18 @@ private val HARMONY_TASBIH_EDITOR_THEMES: List<Pair<String, String>> = listOf(
     list:List<Tasbih>, id:String?, onSave:(List<Tasbih>,String)->Unit,
     onCancel:()->Unit, strings:com.siratcompanion.android.i18n.Strings
 ){
+    val colors=LocalThemeColors.current
     val old=list.firstOrNull{it.id==id}
     var name by remember(id){mutableStateOf(old?.name?:"")}
     var preset by remember(id){mutableStateOf(old?.themePresetId?:"sirat")}
     var bound by remember(id){mutableStateOf(old?.boundPrayerIds?.toSet()?:emptySet())}
     val green=Color(0xFF18C461)
-    val bg=Color(0xFFF6F7F9)
-    val muted=Color(0xFF7D8087)
+    val bg=colors.cardDark
+    val muted=colors.textMuted
     Column(Modifier.fillMaxWidth().background(bg)){
         Text(
             if(old==null) strings.t("new_tasbih_button") else strings.t("edit"),
-            color=Color(0xFF15171B),fontSize=24.sp,fontWeight=FontWeight.Bold,
+            color=colors.textWhite,fontSize=24.sp,fontWeight=FontWeight.Bold,
             textAlign=TextAlign.Center,
             modifier=Modifier.fillMaxWidth().padding(top=10.dp,bottom=15.dp)
         )
@@ -535,13 +552,15 @@ private val HARMONY_TASBIH_EDITOR_THEMES: List<Pair<String, String>> = listOf(
             Text(strings.t("name"),color=muted,fontSize=15.sp,modifier=Modifier.padding(bottom=6.dp))
             OutlinedTextField(
                 value=name,onValueChange={name=it},
-                placeholder={Text("e.g. Evening Adhkar",color=Color(0xFFB7B8BC))},
+                placeholder={Text("e.g. Evening Adhkar",color=colors.textMuted.copy(alpha=.65f))},
                 singleLine=true,
                 modifier=Modifier.fillMaxWidth().height(52.dp),
                 shape=RoundedCornerShape(12.dp),
                 colors=OutlinedTextFieldDefaults.colors(
-                    unfocusedContainerColor=Color(0xFFE9EAEC),focusedContainerColor=Color(0xFFE9EAEC),
-                    unfocusedBorderColor=Color.Transparent,focusedBorderColor=green
+                    unfocusedContainerColor=colors.tintSoft,focusedContainerColor=colors.tintSoft,
+                    unfocusedTextColor=colors.textWhite,focusedTextColor=colors.textWhite,
+                    unfocusedBorderColor=Color.Transparent,focusedBorderColor=green,
+                    cursorColor=green
                 )
             )
             Text("Bind to Prayers",color=muted,fontSize=15.sp,modifier=Modifier.padding(top=16.dp,bottom=8.dp))
@@ -550,10 +569,10 @@ private val HARMONY_TASBIH_EDITOR_THEMES: List<Pair<String, String>> = listOf(
                     val checked=p in bound
                     Box(
                         Modifier.weight(1f).clip(RoundedCornerShape(18.dp))
-                            .background(if(checked)green else Color(0xFFE5E6E8))
+                            .background(if(checked)green else colors.tintSoft)
                             .clickable{bound=if(checked)bound-p else bound+p}
                             .padding(vertical=7.dp),contentAlignment=Alignment.Center
-                    ){Text(strings.t("prayer_$p"),color=if(checked)Color.White else Color(0xFF17191D),fontSize=14.sp,maxLines=1)}
+                    ){Text(strings.t("prayer_$p"),color=if(checked)Color.White else colors.textWhite,fontSize=14.sp,maxLines=1)}
                 }
             }
             Text("Tasbih Theme",color=muted,fontSize=15.sp,modifier=Modifier.padding(top=18.dp,bottom=10.dp))
@@ -564,7 +583,7 @@ private val HARMONY_TASBIH_EDITOR_THEMES: List<Pair<String, String>> = listOf(
                         Box(
                             Modifier.size(42.dp).clip(CircleShape)
                                 .background(Color(android.graphics.Color.parseColor(hex)))
-                                .border(if(selected)3.dp else 1.dp,if(selected)Color.White else Color(0x55000000),CircleShape)
+                                .border(if(selected)3.dp else 1.dp,if(selected)colors.textWhite else colors.borderSoft,CircleShape)
                                 .clickable{preset=themeId}
                         )
                     }
@@ -576,8 +595,8 @@ private val HARMONY_TASBIH_EDITOR_THEMES: List<Pair<String, String>> = listOf(
                 Button(
                     onClick=onCancel,modifier=Modifier.weight(1f).height(50.dp),
                     shape=RoundedCornerShape(14.dp),
-                    colors=ButtonDefaults.buttonColors(containerColor=Color(0xFFE5E6E8))
-                ){Text(strings.t("cancel"),color=Color(0xFF17191D),fontSize=17.sp,fontWeight=FontWeight.Medium)}
+                    colors=ButtonDefaults.buttonColors(containerColor=colors.tintSoft)
+                ){Text(strings.t("cancel"),color=colors.textWhite,fontSize=17.sp,fontWeight=FontWeight.Medium)}
                 Button(
                     enabled=name.trim().isNotEmpty(),modifier=Modifier.weight(1f).height(50.dp),
                     shape=RoundedCornerShape(14.dp),
@@ -600,16 +619,43 @@ private val HARMONY_TASBIH_EDITOR_THEMES: List<Pair<String, String>> = listOf(
 }
 @Composable private fun Confirm(title:String,text:String,onDismiss:()->Unit,onConfirm:()->Unit){AlertDialog(onDismissRequest=onDismiss,title={Text(title)},text={Text(text)},dismissButton={TextButton(onClick=onDismiss){Text("Cancel")}},confirmButton={Button(onClick=onConfirm){Text("OK")}})}
 
-@Composable private fun SelectorPill(modifier:Modifier,icon:String,label:String,accent:Color,onClick:()->Unit){Row(modifier.height(48.dp).clip(RoundedCornerShape(24.dp)).background(Color.White).border(1.dp,Color(0xFFE7E7E7),RoundedCornerShape(24.dp)).clickable(onClick=onClick).padding(horizontal=16.dp),verticalAlignment=Alignment.CenterVertically){if(icon.isNotEmpty())Text(icon,color=accent,fontSize=20.sp);Text(
-        text = label,
-        color = if (icon.isEmpty()) accent else Color(0xFF171A20),
-        fontSize = 12.sp,
-        lineHeight = 14.sp,
-        fontWeight = FontWeight.Medium,
-        maxLines = 2,
-        overflow = androidx.compose.ui.text.style.TextOverflow.Ellipsis,
-        modifier = Modifier.weight(1f).padding(start = if (icon.isEmpty()) 0.dp else 6.dp)
-    );Text("⌄",color=accent,fontSize=12.sp)}}
+@Composable
+private fun SelectorPill(
+    modifier: Modifier,
+    icon: String,
+    label: String,
+    accent: Color,
+    onClick: () -> Unit
+) {
+    val colors = LocalThemeColors.current
+    Row(
+        modifier
+            .height(48.dp)
+            .clip(RoundedCornerShape(24.dp))
+            .background(colors.tintSoft)
+            .border(1.dp, colors.borderSoft, RoundedCornerShape(24.dp))
+            .clickable(onClick = onClick)
+            .padding(horizontal = 16.dp),
+        verticalAlignment = Alignment.CenterVertically
+    ) {
+        if (icon.isNotEmpty()) {
+            Text(icon, color = accent, fontSize = 20.sp)
+        }
+        Text(
+            text = label,
+            color = if (icon.isEmpty()) accent else colors.textWhite,
+            fontSize = 12.sp,
+            lineHeight = 14.sp,
+            fontWeight = FontWeight.Medium,
+            maxLines = 2,
+            overflow = androidx.compose.ui.text.style.TextOverflow.Ellipsis,
+            modifier = Modifier
+                .weight(1f)
+                .padding(start = if (icon.isEmpty()) 0.dp else 6.dp)
+        )
+        Text("⌄", color = accent, fontSize = 12.sp)
+    }
+}
 @Composable private fun HarmonyBeadString(count:Int,target:Int,p:BeadColors,premium:Boolean,pulse:Int){
     var previousCount by remember { mutableIntStateOf(count) }
     var settledView by remember { mutableStateOf(TasbihManager.computeBeadView(Dhikr("","","","",target=target,count=count))) }
@@ -735,5 +781,3 @@ private fun feedback(context: android.content.Context) {
         }
     }
 }
-
-

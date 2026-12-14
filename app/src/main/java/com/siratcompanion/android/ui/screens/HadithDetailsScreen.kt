@@ -358,7 +358,7 @@ private fun ArabicCard(hadith: BilingualHadith, missingNote: String) {
             color = colors.textWhite,
             fontSize = 28.sp,
             lineHeight = 50.sp,
-            fontFamily = TypographyHelper.getGeneralArabicFont(),
+            fontFamily = TypographyHelper.getPreferredArabicFont(),
             modifier = Modifier.fillMaxWidth()
         )
     }

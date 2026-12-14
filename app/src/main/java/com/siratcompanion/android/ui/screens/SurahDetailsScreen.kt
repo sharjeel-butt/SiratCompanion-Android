@@ -49,7 +49,11 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.painterResource
+import androidx.compose.ui.text.AnnotatedString
+import androidx.compose.ui.text.SpanStyle
 import androidx.compose.ui.text.TextStyle
+import androidx.compose.ui.text.buildAnnotatedString
+import androidx.compose.ui.text.withStyle
 import androidx.compose.ui.text.font.FontFamily
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
@@ -58,6 +62,7 @@ import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.siratcompanion.android.R
+import com.siratcompanion.android.core.AppLogger
 import com.siratcompanion.android.core.AppState
 import com.siratcompanion.android.core.Breakpoints
 import com.siratcompanion.android.core.currentBreakpoint
@@ -68,6 +73,8 @@ import com.siratcompanion.android.i18n.LocalStrings
 import com.siratcompanion.android.quran.CompleteSurah
 import com.siratcompanion.android.quran.QuranContentCoordinator
 import com.siratcompanion.android.quran.QuranService
+import com.siratcompanion.android.quran.QuranScript
+import com.siratcompanion.android.quran.toEasternArabicDigits
 import com.siratcompanion.android.quran.Verse
 import com.siratcompanion.android.ui.theme.LocalThemeColors
 import com.siratcompanion.android.ui.theme.TypographyHelper
@@ -142,9 +149,7 @@ fun SurahDetailsScreen(
     val quranLanguage = remember(rawQuranLanguage, uiLanguage) {
         ContentLanguages.resolve(rawQuranLanguage, uiLanguage)
     }
-    val quranScript = remember(revision) {
-        PreferencesHelper.getString(ACTIVE_QURAN_SCRIPT_KEY, QURAN_DEFAULT_SCRIPT)
-    }
+    val quranScript = AppState.quranScript
 
     var currentId by rememberSaveable(surahId) { mutableIntStateOf(surahId) }
     var surahs by remember { mutableStateOf<List<CompleteSurah>>(emptyList()) }
@@ -205,7 +210,7 @@ fun SurahDetailsScreen(
         val verses = current?.verses.orEmpty()
         if (current?.id == 1) verses.filter { it.ayah != 1 } else verses
     }
-    val mushafText = remember(displayVerses, quranScript) { buildMushafText(displayVerses, quranScript) }
+    val mushafText = remember(displayVerses, quranScript) { buildMushafText(displayVerses, quranScript, TypographyHelper.getQuranFontByScript(quranScript), TypographyHelper.getQuranFontByScript(QuranScript.UTHMANI)) }
 
     var restoringSavedPosition by remember { mutableStateOf(false) }
 
@@ -254,6 +259,17 @@ fun SurahDetailsScreen(
 
     val quranFont = remember(quranScript) {
         TypographyHelper.getQuranFontByScript(quranScript)
+    }
+    val ayahMarkerFont = remember { TypographyHelper.getQuranFontByScript(QuranScript.UTHMANI) }
+    LaunchedEffect(quranScript, current?.id, current?.verses?.firstOrNull()?.arabic) {
+        AppLogger.info(
+            "QuranScriptDiag",
+            "screen-render script=$quranScript surah=${current?.id} firstVerse=${current?.verses?.firstOrNull()?.arabic?.take(120)} font=${quranFont.hashCode()}"
+        )
+        android.util.Log.i(
+            "QuranScriptDiag",
+            "DIRECT LOGCAT TEST: script=$quranScript"
+        )
     }
     val translationFontChoice = AppState.translationFont
     val translationFont = remember(quranLanguage, translationFontChoice) {
@@ -385,9 +401,11 @@ fun SurahDetailsScreen(
                                 ) { verse ->
                                     VerseBlock(
                                         verse = verse,
+                                        quranScript = quranScript,
                                         showTranslation = mode == ReadingMode.TRANSLATION,
                                         translation = translationFor(verse, quranLanguage),
                                         quranFont = quranFont,
+                                        ayahMarkerFont = ayahMarkerFont,
                                         uiFont = uiFont,
                                         translationFont = translationFont,
                                         uiLanguage = uiLanguage,
@@ -617,9 +635,11 @@ private fun PagerButton(
 @Composable
 private fun VerseBlock(
     verse: Verse,
+    quranScript: String,
     showTranslation: Boolean,
     translation: String,
     quranFont: FontFamily,
+    ayahMarkerFont: FontFamily,
     uiFont: FontFamily,
     translationFont: FontFamily,
     uiLanguage: String,
@@ -644,7 +664,7 @@ private fun VerseBlock(
         Spacer(Modifier.height(4.dp))
 
         Text(
-            text = stripTrailingArabicNumber(verse.arabic),
+            text = verseTextForDisplay(verse, quranScript, quranFont, ayahMarkerFont),
             style = TextStyle(
                 fontFamily = quranFont,
                 fontSize = TypographyHelper.getArabicFontSize(
@@ -873,12 +893,34 @@ private fun toArabicNumerals(number: Int): String {
    * Rendering DB text is authoritative and already carries the script-specific
    * ayah ending. Do not synthesize another marker here.
    */
-  private fun withAyahMarker(verse: Verse, script: String): String =
-      verse.arabic.trim()
+  private fun verseTextForDisplay(
+    verse: Verse,
+    scriptValue: String,
+    quranFont: FontFamily,
+    ayahMarkerFont: FontFamily
+): AnnotatedString {
+    QuranScript.fromStorage(scriptValue)
+    val cleanText = stripTrailingArabicNumber(verse.arabic)
+    return buildAnnotatedString {
+        withStyle(SpanStyle(fontFamily = quranFont)) { append(cleanText) }
+        append('\u00A0')
+        withStyle(SpanStyle(fontFamily = ayahMarkerFont)) {
+            append(verse.ayah.toEasternArabicDigits())
+        }
+    }
+}
 
-
-private fun buildMushafText(verses: List<Verse>, script: String): String =
-    verses.joinToString(" ") { verse -> withAyahMarker(verse, script) }
+private fun buildMushafText(
+    verses: List<Verse>,
+    script: String,
+    quranFont: FontFamily,
+    ayahMarkerFont: FontFamily
+): AnnotatedString = buildAnnotatedString {
+    verses.forEachIndexed { index, verse ->
+        if (index > 0) append(' ')
+        append(verseTextForDisplay(verse, script, quranFont, ayahMarkerFont))
+    }
+}
 
 /** The selected translation, falling back to English as the ArkTS page did. */
 private fun translationFor(verse: Verse, language: String): String {

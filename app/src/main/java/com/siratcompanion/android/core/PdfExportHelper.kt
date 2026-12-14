@@ -49,7 +49,30 @@ data class RamadanPdfModel(
     val isRtl: Boolean
 )
 
-/** Android-native A4 prayer and Ramadan timetable renderer. */
+
+data class HijriCalendarPdfDay(
+    val hijriDay: Int,
+    val gregorianDay: Int,
+    val weekdayIndex: Int,
+    val eventKeys: List<String>
+)
+data class HijriCalendarPdfEvent(
+    val day: Int,
+    val title: String
+)
+data class HijriCalendarPdfModel(
+    val title: String,
+    val subtitle: String,
+    val generatedBy: String,
+    val weekdayHeaders: List<String>,
+    val days: List<HijriCalendarPdfDay>,
+    val events: List<HijriCalendarPdfEvent>,
+    val importantEventsTitle: String,
+    val noEventsText: String,
+    val isRtl: Boolean
+)
+
+/** Android-native A4 prayer, Ramadan, and Hijri calendar renderer. */
 object PdfExportHelper {
     private const val PAGE_WIDTH = 595
     private const val PAGE_HEIGHT = 842
@@ -195,6 +218,109 @@ object PdfExportHelper {
                     x += widths[column]
                 }
                 y += 23f
+            }
+            document.finishPage(page)
+            resolver.openOutputStream(destination, "w")?.use { document.writeTo(it) }
+                ?: throw IOException("Unable to open the selected destination")
+        } finally {
+            document.close()
+        }
+    }
+
+
+    @Throws(IOException::class)
+    fun writeHijriCalendar(
+        resolver: ContentResolver,
+        destination: Uri,
+        model: HijriCalendarPdfModel
+    ) {
+        require(model.weekdayHeaders.size == 7) { "Seven weekday headers are required" }
+        val document = PdfDocument()
+        try {
+            val page = document.startPage(
+                PdfDocument.PageInfo.Builder(PAGE_WIDTH, PAGE_HEIGHT, 1).create()
+            )
+            val canvas = page.canvas
+            val paint = Paint(Paint.ANTI_ALIAS_FLAG)
+            canvas.drawColor(Color.rgb(247, 248, 245))
+            paint.color = Color.rgb(19, 52, 45)
+            canvas.drawRect(0f, 0f, PAGE_WIDTH.toFloat(), 76f, paint)
+            paint.color = Color.rgb(212, 175, 55)
+            canvas.drawRect(0f, 76f, PAGE_WIDTH.toFloat(), 79f, paint)
+            paint.typeface = Typeface.create(Typeface.DEFAULT, Typeface.BOLD)
+            paint.textSize = 18f
+            paint.color = Color.WHITE
+            drawAligned(canvas, model.title, 24f, 31f, paint, model.isRtl)
+            paint.typeface = Typeface.DEFAULT
+            paint.textSize = 10f
+            paint.color = Color.rgb(235, 210, 125)
+            drawAligned(canvas, model.subtitle, 24f, 52f, paint, model.isRtl)
+            paint.textSize = 8f
+            paint.color = Color.LTGRAY
+            drawOpposite(canvas, model.generatedBy, 24f, 25f, paint, model.isRtl)
+
+            val left = 28f
+            val top = 108f
+            val gridWidth = PAGE_WIDTH - 56f
+            val cellWidth = gridWidth / 7f
+            val headerHeight = 28f
+            val cellHeight = 64f
+            paint.color = Color.rgb(225, 232, 226)
+            canvas.drawRoundRect(left, top, left + gridWidth, top + headerHeight, 8f, 8f, paint)
+            paint.typeface = Typeface.create(Typeface.DEFAULT, Typeface.BOLD)
+            paint.textSize = 9f
+            paint.color = Color.rgb(125, 98, 18)
+            model.weekdayHeaders.forEachIndexed { index, text ->
+                drawCentered(canvas, text, left + index * cellWidth, cellWidth, top + 18f, paint)
+            }
+
+            val firstWeekday = model.days.firstOrNull()?.weekdayIndex ?: 0
+            model.days.forEachIndexed { index, day ->
+                val slot = firstWeekday + index
+                val row = slot / 7
+                val column = slot % 7
+                val x = left + column * cellWidth
+                val y = top + headerHeight + row * cellHeight
+                paint.style = Paint.Style.STROKE
+                paint.strokeWidth = 1f
+                paint.color = Color.rgb(218, 224, 219)
+                canvas.drawRect(x, y, x + cellWidth, y + cellHeight, paint)
+                paint.style = Paint.Style.FILL
+                paint.typeface = Typeface.create(Typeface.DEFAULT, Typeface.BOLD)
+                paint.textSize = 15f
+                paint.color = Color.rgb(28, 42, 38)
+                drawCentered(canvas, day.hijriDay.toString(), x, cellWidth, y + 25f, paint)
+                paint.typeface = Typeface.DEFAULT
+                paint.textSize = 8f
+                paint.color = Color.GRAY
+                drawCentered(canvas, day.gregorianDay.toString(), x, cellWidth, y + 41f, paint)
+                if (day.eventKeys.isNotEmpty()) {
+                    paint.color = Color.rgb(212, 175, 55)
+                    canvas.drawCircle(x + cellWidth / 2f, y + 52f, 2.5f, paint)
+                }
+            }
+
+            val rows = ((firstWeekday + model.days.size + 6) / 7).coerceAtLeast(1)
+            var y = top + headerHeight + rows * cellHeight + 34f
+            paint.typeface = Typeface.create(Typeface.DEFAULT, Typeface.BOLD)
+            paint.textSize = 12f
+            paint.color = Color.rgb(125, 98, 18)
+            drawAligned(canvas, model.importantEventsTitle, left, y, paint, model.isRtl)
+            y += 22f
+            paint.typeface = Typeface.DEFAULT
+            paint.textSize = 10f
+            if (model.events.isEmpty()) {
+                paint.color = Color.GRAY
+                drawAligned(canvas, model.noEventsText, left, y, paint, model.isRtl)
+            } else {
+                model.events.forEach { event ->
+                    paint.color = Color.rgb(212, 175, 55)
+                    canvas.drawCircle(if (model.isRtl) PAGE_WIDTH - left - 4f else left + 4f, y - 3f, 3f, paint)
+                    paint.color = Color.rgb(28, 42, 38)
+                    val text = "${event.day}  ${event.title}"
+                    drawAligned(canvas, text, left + 12f, y, paint, model.isRtl)
+                    y += 18f
+                }
             }
             document.finishPage(page)
             resolver.openOutputStream(destination, "w")?.use { document.writeTo(it) }
